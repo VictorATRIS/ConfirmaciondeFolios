@@ -1,0 +1,1440 @@
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class aaids_monitor_im
+    Inherits System.Windows.Forms.Form
+
+    'Form reemplaza a Dispose para limpiar la lista de componentes.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then
+                components.Dispose()
+            End If
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    'Requerido por el Diseñador de Windows Forms
+    Private components As System.ComponentModel.IContainer
+
+    'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
+    'Se puede modificar usando el Diseñador de Windows Forms.  
+    'No lo modifique con el editor de código.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container
+        Dim ConditionValidationRule1 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
+        Dim ConditionValidationRule2 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
+        Me.PB1 = New System.Windows.Forms.ProgressBar
+        Me.PictureBox_Foto = New System.Windows.Forms.PictureBox
+        Me.LabelControl6 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl7 = New DevExpress.XtraEditors.LabelControl
+        Me.XtraTabControl1 = New DevExpress.XtraTab.XtraTabControl
+        Me.XtraTabPage1 = New DevExpress.XtraTab.XtraTabPage
+        Me.GridControl1 = New DevExpress.XtraGrid.GridControl
+        Me.GridView1 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GroupControl5 = New DevExpress.XtraEditors.GroupControl
+        Me.CE_Actualiza_IM = New DevExpress.XtraEditors.CheckEdit
+        Me.TE_Actualiza_IM = New DevExpress.XtraEditors.TextEdit
+        Me.BarManager1 = New DevExpress.XtraBars.BarManager(Me.components)
+        Me.barDockControlTop = New DevExpress.XtraBars.BarDockControl
+        Me.barDockControlBottom = New DevExpress.XtraBars.BarDockControl
+        Me.barDockControlLeft = New DevExpress.XtraBars.BarDockControl
+        Me.barDockControlRight = New DevExpress.XtraBars.BarDockControl
+        Me.BarButtonItem1 = New DevExpress.XtraBars.BarButtonItem
+        Me.LabelControl15 = New DevExpress.XtraEditors.LabelControl
+        Me.SimpleButton3 = New DevExpress.XtraEditors.SimpleButton
+        Me.LabelControl2 = New DevExpress.XtraEditors.LabelControl
+        Me.lbl_Porcentaje = New DevExpress.XtraEditors.LabelControl
+        Me.XtraTabPage2 = New DevExpress.XtraTab.XtraTabPage
+        Me.GridControl2 = New DevExpress.XtraGrid.GridControl
+        Me.GridView3 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GridView4 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GroupControl2 = New DevExpress.XtraEditors.GroupControl
+        Me.rb_CRslt2 = New System.Windows.Forms.RadioButton
+        Me.rb_CResult = New System.Windows.Forms.RadioButton
+        Me.CB_turno = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl3 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl1 = New DevExpress.XtraEditors.LabelControl
+        Me.SimpleButton1 = New DevExpress.XtraEditors.SimpleButton
+        Me.CR_F = New DevExpress.XtraEditors.DateEdit
+        Me.lbl_IM_Estacion = New DevExpress.XtraEditors.LabelControl
+        Me.Lbl_IM_Operador = New DevExpress.XtraEditors.LabelControl
+        Me.Lbl_Mensaje = New System.Windows.Forms.Label
+        Me.PB_Stat = New System.Windows.Forms.PictureBox
+        Me.TB_Codigo_Empl = New System.Windows.Forms.TextBox
+        Me.SerialPort1 = New System.IO.Ports.SerialPort(Me.components)
+        Me.Timer_Listener = New System.Windows.Forms.Timer(Me.components)
+        Me.Bar3 = New DevExpress.XtraBars.Bar
+        Me.Bar1 = New DevExpress.XtraBars.Bar
+        Me.XtraTabPage3 = New DevExpress.XtraTab.XtraTabPage
+        Me.SimpleButton2 = New DevExpress.XtraEditors.SimpleButton
+        Me.LabelControl4 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl5 = New DevExpress.XtraEditors.LabelControl
+        Me.GridControl3 = New DevExpress.XtraGrid.GridControl
+        Me.GridView2 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.XtraTabPage4 = New DevExpress.XtraTab.XtraTabPage
+        Me.GridControl4 = New DevExpress.XtraGrid.GridControl
+        Me.GridView5 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GridView6 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GroupControl3 = New DevExpress.XtraEditors.GroupControl
+        Me.ComboBoxEdit1 = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl8 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl9 = New DevExpress.XtraEditors.LabelControl
+        Me.SimpleButton4 = New DevExpress.XtraEditors.SimpleButton
+        Me.DateEdit1 = New DevExpress.XtraEditors.DateEdit
+        Me.XtraTabControl2 = New DevExpress.XtraTab.XtraTabControl
+        Me.XtraTabPage5 = New DevExpress.XtraTab.XtraTabPage
+        Me.TB_reloj = New System.Windows.Forms.TextBox
+        Me.RB_2M = New System.Windows.Forms.RadioButton
+        Me.RB_1M = New System.Windows.Forms.RadioButton
+        Me.GC_Attend = New DevExpress.XtraGrid.GridControl
+        Me.GV_Attend = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.lbl_Estacion = New DevExpress.XtraEditors.LabelControl
+        Me.Lbl_nombre = New DevExpress.XtraEditors.LabelControl
+        Me.PictureEdit1 = New DevExpress.XtraEditors.PictureEdit
+        Me.LabelControl13 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl10 = New DevExpress.XtraEditors.LabelControl
+        Me.lbl_PorcentajeA = New DevExpress.XtraEditors.LabelControl
+        Me.XtraTabPage6 = New DevExpress.XtraTab.XtraTabPage
+        Me.Panel1 = New System.Windows.Forms.Panel
+        Me.XtraTabPage7 = New DevExpress.XtraTab.XtraTabPage
+        Me.GC_Formacion = New DevExpress.XtraGrid.GridControl
+        Me.GV_Formacion = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GroupControl6 = New DevExpress.XtraEditors.GroupControl
+        Me.GroupControl4 = New DevExpress.XtraEditors.GroupControl
+        Me.GC_Nueva_Est = New DevExpress.XtraEditors.GroupControl
+        Me.SimpleButton7 = New DevExpress.XtraEditors.SimpleButton
+        Me.LabelControl17 = New DevExpress.XtraEditors.LabelControl
+        Me.SimpleButton6 = New DevExpress.XtraEditors.SimpleButton
+        Me.TE_nueva_estacion = New DevExpress.XtraEditors.TextEdit
+        Me.CB_Fturno = New DevExpress.XtraEditors.RadioGroup
+        Me.SimpleButton5 = New DevExpress.XtraEditors.SimpleButton
+        Me.Check_insercion = New DevExpress.XtraEditors.CheckEdit
+        Me.LabelControl11 = New DevExpress.XtraEditors.LabelControl
+        Me.Btn_agregar = New DevExpress.XtraEditors.SimpleButton
+        Me.LookUp_estacion = New DevExpress.XtraEditors.LookUpEdit
+        Me.LabelControl12 = New DevExpress.XtraEditors.LabelControl
+        Me.TB_empleado = New DevExpress.XtraEditors.TextEdit
+        Me.LabelControl14 = New DevExpress.XtraEditors.LabelControl
+        Me.lbl_NoOpera = New DevExpress.XtraEditors.LabelControl
+        Me.GroupControl1 = New DevExpress.XtraEditors.GroupControl
+        Me.Btn_eliminar = New DevExpress.XtraEditors.SimpleButton
+        Me.RB_2T = New System.Windows.Forms.RadioButton
+        Me.RB_1T = New System.Windows.Forms.RadioButton
+        Me.Timer2 = New System.Windows.Forms.Timer(Me.components)
+        Me.DxVP = New DevExpress.XtraEditors.DXErrorProvider.DXValidationProvider(Me.components)
+        CType(Me.PictureBox_Foto, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.XtraTabControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabControl1.SuspendLayout()
+        Me.XtraTabPage1.SuspendLayout()
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GroupControl5, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl5.SuspendLayout()
+        CType(Me.CE_Actualiza_IM.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.TE_Actualiza_IM.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.BarManager1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage2.SuspendLayout()
+        CType(Me.GridControl2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView4, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GroupControl2, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl2.SuspendLayout()
+        CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CR_F.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CR_F.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.PB_Stat, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage3.SuspendLayout()
+        CType(Me.GridControl3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView2, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage4.SuspendLayout()
+        CType(Me.GridControl4, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView5, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView6, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GroupControl3, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl3.SuspendLayout()
+        CType(Me.ComboBoxEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DateEdit1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DateEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.XtraTabControl2, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabControl2.SuspendLayout()
+        Me.XtraTabPage5.SuspendLayout()
+        CType(Me.GC_Attend, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GV_Attend, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.PictureEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage6.SuspendLayout()
+        Me.Panel1.SuspendLayout()
+        Me.XtraTabPage7.SuspendLayout()
+        CType(Me.GC_Formacion, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GV_Formacion, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GroupControl6, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl6.SuspendLayout()
+        CType(Me.GroupControl4, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl4.SuspendLayout()
+        CType(Me.GC_Nueva_Est, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GC_Nueva_Est.SuspendLayout()
+        CType(Me.TE_nueva_estacion.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CB_Fturno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Check_insercion.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LookUp_estacion.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.TB_empleado.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GroupControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupControl1.SuspendLayout()
+        CType(Me.DxVP, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SuspendLayout()
+        '
+        'PB1
+        '
+        Me.PB1.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.PB1.Location = New System.Drawing.Point(158, 381)
+        Me.PB1.Name = "PB1"
+        Me.PB1.Size = New System.Drawing.Size(375, 43)
+        Me.PB1.TabIndex = 28
+        Me.PB1.Visible = False
+        '
+        'PictureBox_Foto
+        '
+        Me.PictureBox_Foto.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.PictureBox_Foto.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
+        Me.PictureBox_Foto.Location = New System.Drawing.Point(20, 457)
+        Me.PictureBox_Foto.Name = "PictureBox_Foto"
+        Me.PictureBox_Foto.Size = New System.Drawing.Size(128, 154)
+        Me.PictureBox_Foto.TabIndex = 27
+        Me.PictureBox_Foto.TabStop = False
+        '
+        'LabelControl6
+        '
+        Me.LabelControl6.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.LabelControl6.Appearance.Font = New System.Drawing.Font("Tahoma", 16.75!, System.Drawing.FontStyle.Bold)
+        Me.LabelControl6.Appearance.Options.UseFont = True
+        Me.LabelControl6.Location = New System.Drawing.Point(172, 584)
+        Me.LabelControl6.Name = "LabelControl6"
+        Me.LabelControl6.Size = New System.Drawing.Size(102, 27)
+        Me.LabelControl6.TabIndex = 26
+        Me.LabelControl6.Text = "Estacion:"
+        '
+        'LabelControl7
+        '
+        Me.LabelControl7.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.LabelControl7.Appearance.Font = New System.Drawing.Font("Tahoma", 16.75!, System.Drawing.FontStyle.Bold)
+        Me.LabelControl7.Appearance.Options.UseFont = True
+        Me.LabelControl7.Location = New System.Drawing.Point(172, 550)
+        Me.LabelControl7.Name = "LabelControl7"
+        Me.LabelControl7.Size = New System.Drawing.Size(97, 27)
+        Me.LabelControl7.TabIndex = 25
+        Me.LabelControl7.Text = "Nombre:"
+        '
+        'XtraTabControl1
+        '
+        Me.XtraTabControl1.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.XtraTabControl1.Location = New System.Drawing.Point(592, 3)
+        Me.XtraTabControl1.Name = "XtraTabControl1"
+        Me.XtraTabControl1.SelectedTabPage = Me.XtraTabPage1
+        Me.XtraTabControl1.Size = New System.Drawing.Size(463, 616)
+        Me.XtraTabControl1.TabIndex = 24
+        Me.XtraTabControl1.TabPages.AddRange(New DevExpress.XtraTab.XtraTabPage() {Me.XtraTabPage1, Me.XtraTabPage2})
+        '
+        'XtraTabPage1
+        '
+        Me.XtraTabPage1.Controls.Add(Me.GridControl1)
+        Me.XtraTabPage1.Controls.Add(Me.GroupControl5)
+        Me.XtraTabPage1.Controls.Add(Me.LabelControl2)
+        Me.XtraTabPage1.Controls.Add(Me.lbl_Porcentaje)
+        Me.XtraTabPage1.Name = "XtraTabPage1"
+        Me.XtraTabPage1.Size = New System.Drawing.Size(454, 585)
+        Me.XtraTabPage1.Text = "Resultados hoy"
+        '
+        'GridControl1
+        '
+        Me.GridControl1.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
+        Me.GridControl1.Location = New System.Drawing.Point(-2, 57)
+        Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Name = "GridControl1"
+        Me.GridControl1.Size = New System.Drawing.Size(456, 443)
+        Me.GridControl1.TabIndex = 29
+        Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
+        '
+        'GridView1
+        '
+        Me.GridView1.Appearance.HeaderPanel.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GridView1.Appearance.HeaderPanel.Options.UseFont = True
+        Me.GridView1.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView1.Appearance.Row.Options.UseFont = True
+        Me.GridView1.GridControl = Me.GridControl1
+        Me.GridView1.Name = "GridView1"
+        Me.GridView1.OptionsBehavior.Editable = False
+        Me.GridView1.OptionsCustomization.AllowFilter = False
+        Me.GridView1.OptionsCustomization.AllowGroup = False
+        Me.GridView1.OptionsSelection.MultiSelect = True
+        Me.GridView1.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView1.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView1.OptionsView.ShowGroupPanel = False
+        Me.GridView1.RowHeight = 30
+        '
+        'GroupControl5
+        '
+        Me.GroupControl5.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GroupControl5.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GroupControl5.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl5.Controls.Add(Me.CE_Actualiza_IM)
+        Me.GroupControl5.Controls.Add(Me.TE_Actualiza_IM)
+        Me.GroupControl5.Controls.Add(Me.LabelControl15)
+        Me.GroupControl5.Controls.Add(Me.SimpleButton3)
+        Me.GroupControl5.Location = New System.Drawing.Point(2, 505)
+        Me.GroupControl5.Name = "GroupControl5"
+        Me.GroupControl5.Size = New System.Drawing.Size(449, 79)
+        Me.GroupControl5.TabIndex = 30
+        Me.GroupControl5.Text = "Agregar/Quitar de Metodo de Insercion"
+        '
+        'CE_Actualiza_IM
+        '
+        Me.CE_Actualiza_IM.Location = New System.Drawing.Point(114, 53)
+        Me.CE_Actualiza_IM.Name = "CE_Actualiza_IM"
+        Me.CE_Actualiza_IM.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.CE_Actualiza_IM.Properties.Appearance.Options.UseFont = True
+        Me.CE_Actualiza_IM.Properties.Caption = "Realiza insercion"
+        Me.CE_Actualiza_IM.Size = New System.Drawing.Size(142, 21)
+        Me.CE_Actualiza_IM.TabIndex = 33
+        '
+        'TE_Actualiza_IM
+        '
+        Me.TE_Actualiza_IM.Location = New System.Drawing.Point(116, 26)
+        Me.TE_Actualiza_IM.MenuManager = Me.BarManager1
+        Me.TE_Actualiza_IM.Name = "TE_Actualiza_IM"
+        Me.TE_Actualiza_IM.Properties.Appearance.BackColor = System.Drawing.Color.White
+        Me.TE_Actualiza_IM.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.TE_Actualiza_IM.Properties.Appearance.Options.UseBackColor = True
+        Me.TE_Actualiza_IM.Properties.Appearance.Options.UseFont = True
+        Me.TE_Actualiza_IM.Properties.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
+        Me.TE_Actualiza_IM.Size = New System.Drawing.Size(140, 23)
+        Me.TE_Actualiza_IM.TabIndex = 31
+        '
+        'BarManager1
+        '
+        Me.BarManager1.DockControls.Add(Me.barDockControlTop)
+        Me.BarManager1.DockControls.Add(Me.barDockControlBottom)
+        Me.BarManager1.DockControls.Add(Me.barDockControlLeft)
+        Me.BarManager1.DockControls.Add(Me.barDockControlRight)
+        Me.BarManager1.Form = Me
+        Me.BarManager1.Items.AddRange(New DevExpress.XtraBars.BarItem() {Me.BarButtonItem1})
+        Me.BarManager1.MaxItemId = 1
+        '
+        'BarButtonItem1
+        '
+        Me.BarButtonItem1.Caption = "Opciones"
+        Me.BarButtonItem1.Id = 0
+        Me.BarButtonItem1.Name = "BarButtonItem1"
+        '
+        'LabelControl15
+        '
+        Me.LabelControl15.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.LabelControl15.Appearance.Options.UseFont = True
+        Me.LabelControl15.Location = New System.Drawing.Point(19, 29)
+        Me.LabelControl15.Name = "LabelControl15"
+        Me.LabelControl15.Size = New System.Drawing.Size(72, 16)
+        Me.LabelControl15.TabIndex = 32
+        Me.LabelControl15.Text = "No. de reloj:"
+        '
+        'SimpleButton3
+        '
+        Me.SimpleButton3.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.SimpleButton3.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.SimpleButton3.Appearance.Options.UseFont = True
+        Me.SimpleButton3.Enabled = False
+        Me.SimpleButton3.Location = New System.Drawing.Point(319, 39)
+        Me.SimpleButton3.Name = "SimpleButton3"
+        Me.SimpleButton3.Size = New System.Drawing.Size(125, 25)
+        Me.SimpleButton3.TabIndex = 20
+        Me.SimpleButton3.Text = "Actualizar"
+        '
+        'LabelControl2
+        '
+        Me.LabelControl2.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl2.Appearance.Font = New System.Drawing.Font("Tahoma", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl2.Appearance.Options.UseFont = True
+        Me.LabelControl2.Location = New System.Drawing.Point(21, 16)
+        Me.LabelControl2.Name = "LabelControl2"
+        Me.LabelControl2.Size = New System.Drawing.Size(150, 39)
+        Me.LabelControl2.TabIndex = 17
+        Me.LabelControl2.Text = "Asistencia:"
+        '
+        'lbl_Porcentaje
+        '
+        Me.lbl_Porcentaje.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.lbl_Porcentaje.Appearance.Font = New System.Drawing.Font("Tahoma", 42.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbl_Porcentaje.Appearance.ForeColor = System.Drawing.Color.DarkGreen
+        Me.lbl_Porcentaje.Appearance.Options.UseFont = True
+        Me.lbl_Porcentaje.Appearance.Options.UseForeColor = True
+        Me.lbl_Porcentaje.Location = New System.Drawing.Point(235, -8)
+        Me.lbl_Porcentaje.Name = "lbl_Porcentaje"
+        Me.lbl_Porcentaje.Size = New System.Drawing.Size(103, 68)
+        Me.lbl_Porcentaje.TabIndex = 18
+        Me.lbl_Porcentaje.Text = "0%"
+        '
+        'XtraTabPage2
+        '
+        Me.XtraTabPage2.Controls.Add(Me.GridControl2)
+        Me.XtraTabPage2.Controls.Add(Me.GroupControl2)
+        Me.XtraTabPage2.Name = "XtraTabPage2"
+        Me.XtraTabPage2.Size = New System.Drawing.Size(454, 585)
+        Me.XtraTabPage2.Text = "Consultas"
+        '
+        'GridControl2
+        '
+        Me.GridControl2.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom), System.Windows.Forms.AnchorStyles)
+        Me.GridControl2.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GridControl2.Location = New System.Drawing.Point(1, 132)
+        Me.GridControl2.MainView = Me.GridView3
+        Me.GridControl2.Name = "GridControl2"
+        Me.GridControl2.Size = New System.Drawing.Size(449, 452)
+        Me.GridControl2.TabIndex = 12
+        Me.GridControl2.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView3, Me.GridView4})
+        '
+        'GridView3
+        '
+        Me.GridView3.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GridView3.Appearance.Row.Options.UseFont = True
+        Me.GridView3.GridControl = Me.GridControl2
+        Me.GridView3.Name = "GridView3"
+        Me.GridView3.OptionsBehavior.Editable = False
+        Me.GridView3.OptionsSelection.MultiSelect = True
+        Me.GridView3.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView3.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView3.OptionsView.ShowGroupPanel = False
+        '
+        'GridView4
+        '
+        Me.GridView4.GridControl = Me.GridControl2
+        Me.GridView4.Name = "GridView4"
+        '
+        'GroupControl2
+        '
+        Me.GroupControl2.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GroupControl2.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GroupControl2.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl2.Controls.Add(Me.rb_CRslt2)
+        Me.GroupControl2.Controls.Add(Me.rb_CResult)
+        Me.GroupControl2.Controls.Add(Me.CB_turno)
+        Me.GroupControl2.Controls.Add(Me.LabelControl3)
+        Me.GroupControl2.Controls.Add(Me.LabelControl1)
+        Me.GroupControl2.Controls.Add(Me.SimpleButton1)
+        Me.GroupControl2.Controls.Add(Me.CR_F)
+        Me.GroupControl2.Location = New System.Drawing.Point(1, 12)
+        Me.GroupControl2.Name = "GroupControl2"
+        Me.GroupControl2.Size = New System.Drawing.Size(449, 109)
+        Me.GroupControl2.TabIndex = 11
+        Me.GroupControl2.Text = "Buscar resultados"
+        '
+        'rb_CRslt2
+        '
+        Me.rb_CRslt2.AutoSize = True
+        Me.rb_CRslt2.Font = New System.Drawing.Font("Tahoma", 8.0!)
+        Me.rb_CRslt2.Location = New System.Drawing.Point(174, 73)
+        Me.rb_CRslt2.Name = "rb_CRslt2"
+        Me.rb_CRslt2.Size = New System.Drawing.Size(75, 17)
+        Me.rb_CRslt2.TabIndex = 38
+        Me.rb_CRslt2.Text = "2° Metodo"
+        Me.rb_CRslt2.UseVisualStyleBackColor = True
+        '
+        'rb_CResult
+        '
+        Me.rb_CResult.AutoSize = True
+        Me.rb_CResult.Checked = True
+        Me.rb_CResult.Font = New System.Drawing.Font("Tahoma", 8.0!)
+        Me.rb_CResult.Location = New System.Drawing.Point(49, 73)
+        Me.rb_CResult.Name = "rb_CResult"
+        Me.rb_CResult.Size = New System.Drawing.Size(80, 17)
+        Me.rb_CResult.TabIndex = 37
+        Me.rb_CResult.TabStop = True
+        Me.rb_CResult.Text = "1er Metodo"
+        Me.rb_CResult.UseVisualStyleBackColor = True
+        '
+        'CB_turno
+        '
+        Me.CB_turno.EditValue = "1"
+        Me.CB_turno.Location = New System.Drawing.Point(339, 37)
+        Me.CB_turno.Margin = New System.Windows.Forms.Padding(4)
+        Me.CB_turno.Name = "CB_turno"
+        Me.CB_turno.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.CB_turno.Properties.Appearance.Options.UseFont = True
+        Me.CB_turno.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_turno.Properties.Items.AddRange(New Object() {"1", "2"})
+        Me.CB_turno.Size = New System.Drawing.Size(73, 21)
+        Me.CB_turno.TabIndex = 28
+        '
+        'LabelControl3
+        '
+        Me.LabelControl3.Anchor = System.Windows.Forms.AnchorStyles.Right
+        Me.LabelControl3.Location = New System.Drawing.Point(300, 41)
+        Me.LabelControl3.Name = "LabelControl3"
+        Me.LabelControl3.Size = New System.Drawing.Size(32, 13)
+        Me.LabelControl3.TabIndex = 27
+        Me.LabelControl3.Text = "Turno:"
+        '
+        'LabelControl1
+        '
+        Me.LabelControl1.Anchor = System.Windows.Forms.AnchorStyles.Right
+        Me.LabelControl1.Location = New System.Drawing.Point(10, 40)
+        Me.LabelControl1.Name = "LabelControl1"
+        Me.LabelControl1.Size = New System.Drawing.Size(33, 13)
+        Me.LabelControl1.TabIndex = 26
+        Me.LabelControl1.Text = "Fecha:"
+        '
+        'SimpleButton1
+        '
+        Me.SimpleButton1.Location = New System.Drawing.Point(287, 65)
+        Me.SimpleButton1.Name = "SimpleButton1"
+        Me.SimpleButton1.Size = New System.Drawing.Size(125, 25)
+        Me.SimpleButton1.TabIndex = 10
+        Me.SimpleButton1.Text = "Consultar"
+        '
+        'CR_F
+        '
+        Me.CR_F.EditValue = Nothing
+        Me.CR_F.Location = New System.Drawing.Point(49, 36)
+        Me.CR_F.Name = "CR_F"
+        Me.CR_F.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.CR_F.Properties.Appearance.Options.UseFont = True
+        Me.CR_F.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CR_F.Properties.Mask.EditMask = "D"
+        Me.CR_F.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.CR_F.Size = New System.Drawing.Size(200, 21)
+        Me.CR_F.TabIndex = 7
+        '
+        'lbl_IM_Estacion
+        '
+        Me.lbl_IM_Estacion.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.lbl_IM_Estacion.Appearance.Font = New System.Drawing.Font("Tahoma", 16.75!)
+        Me.lbl_IM_Estacion.Appearance.Options.UseFont = True
+        Me.lbl_IM_Estacion.Location = New System.Drawing.Point(278, 584)
+        Me.lbl_IM_Estacion.Name = "lbl_IM_Estacion"
+        Me.lbl_IM_Estacion.Size = New System.Drawing.Size(8, 27)
+        Me.lbl_IM_Estacion.TabIndex = 12
+        Me.lbl_IM_Estacion.Text = "-"
+        '
+        'Lbl_IM_Operador
+        '
+        Me.Lbl_IM_Operador.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.Lbl_IM_Operador.Appearance.Font = New System.Drawing.Font("Tahoma", 16.75!)
+        Me.Lbl_IM_Operador.Appearance.Options.UseFont = True
+        Me.Lbl_IM_Operador.Location = New System.Drawing.Point(273, 550)
+        Me.Lbl_IM_Operador.Name = "Lbl_IM_Operador"
+        Me.Lbl_IM_Operador.Size = New System.Drawing.Size(8, 27)
+        Me.Lbl_IM_Operador.TabIndex = 11
+        Me.Lbl_IM_Operador.Text = "-"
+        '
+        'Lbl_Mensaje
+        '
+        Me.Lbl_Mensaje.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.Lbl_Mensaje.AutoSize = True
+        Me.Lbl_Mensaje.BackColor = System.Drawing.Color.Transparent
+        Me.Lbl_Mensaje.Font = New System.Drawing.Font("Tahoma", 45.0!, System.Drawing.FontStyle.Bold)
+        Me.Lbl_Mensaje.ForeColor = System.Drawing.Color.MediumBlue
+        Me.Lbl_Mensaje.Location = New System.Drawing.Point(13, 0)
+        Me.Lbl_Mensaje.Name = "Lbl_Mensaje"
+        Me.Lbl_Mensaje.Size = New System.Drawing.Size(570, 72)
+        Me.Lbl_Mensaje.TabIndex = 16
+        Me.Lbl_Mensaje.Text = "Realice el metodo"
+        '
+        'PB_Stat
+        '
+        Me.PB_Stat.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.PB_Stat.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
+        Me.PB_Stat.Location = New System.Drawing.Point(158, 76)
+        Me.PB_Stat.Name = "PB_Stat"
+        Me.PB_Stat.Size = New System.Drawing.Size(375, 301)
+        Me.PB_Stat.TabIndex = 15
+        Me.PB_Stat.TabStop = False
+        '
+        'TB_Codigo_Empl
+        '
+        Me.TB_Codigo_Empl.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.TB_Codigo_Empl.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TB_Codigo_Empl.Cursor = System.Windows.Forms.Cursors.Default
+        Me.TB_Codigo_Empl.Font = New System.Drawing.Font("Tahoma", 38.0!)
+        Me.TB_Codigo_Empl.Location = New System.Drawing.Point(158, 459)
+        Me.TB_Codigo_Empl.MaxLength = 8
+        Me.TB_Codigo_Empl.Name = "TB_Codigo_Empl"
+        Me.TB_Codigo_Empl.Size = New System.Drawing.Size(375, 69)
+        Me.TB_Codigo_Empl.TabIndex = 1
+        Me.TB_Codigo_Empl.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        '
+        'SerialPort1
+        '
+        Me.SerialPort1.DtrEnable = True
+        Me.SerialPort1.Handshake = System.IO.Ports.Handshake.XOnXOff
+        Me.SerialPort1.PortName = "COM4"
+        Me.SerialPort1.RtsEnable = True
+        '
+        'Timer_Listener
+        '
+        Me.Timer_Listener.Interval = 25
+        '
+        'Bar3
+        '
+        Me.Bar3.BarName = "Status bar"
+        Me.Bar3.CanDockStyle = DevExpress.XtraBars.BarCanDockStyle.Bottom
+        Me.Bar3.DockCol = 0
+        Me.Bar3.DockRow = 0
+        Me.Bar3.DockStyle = DevExpress.XtraBars.BarDockStyle.Bottom
+        Me.Bar3.OptionsBar.AllowQuickCustomization = False
+        Me.Bar3.OptionsBar.DrawDragBorder = False
+        Me.Bar3.OptionsBar.RotateWhenVertical = False
+        Me.Bar3.OptionsBar.UseWholeRow = True
+        Me.Bar3.Text = "Status bar"
+        '
+        'Bar1
+        '
+        Me.Bar1.BarName = "Status bar"
+        Me.Bar1.CanDockStyle = DevExpress.XtraBars.BarCanDockStyle.Bottom
+        Me.Bar1.DockCol = 0
+        Me.Bar1.DockRow = 0
+        Me.Bar1.DockStyle = DevExpress.XtraBars.BarDockStyle.Bottom
+        Me.Bar1.OptionsBar.AllowQuickCustomization = False
+        Me.Bar1.OptionsBar.DrawDragBorder = False
+        Me.Bar1.OptionsBar.RotateWhenVertical = False
+        Me.Bar1.OptionsBar.UseWholeRow = True
+        Me.Bar1.Text = "Status bar"
+        '
+        'XtraTabPage3
+        '
+        Me.XtraTabPage3.Controls.Add(Me.SimpleButton2)
+        Me.XtraTabPage3.Controls.Add(Me.LabelControl4)
+        Me.XtraTabPage3.Controls.Add(Me.LabelControl5)
+        Me.XtraTabPage3.Controls.Add(Me.GridControl3)
+        Me.XtraTabPage3.Name = "XtraTabPage3"
+        Me.XtraTabPage3.Size = New System.Drawing.Size(458, 540)
+        Me.XtraTabPage3.Text = "Resultados hoy"
+        '
+        'SimpleButton2
+        '
+        Me.SimpleButton2.Anchor = System.Windows.Forms.AnchorStyles.Bottom
+        Me.SimpleButton2.Location = New System.Drawing.Point(190, 508)
+        Me.SimpleButton2.Name = "SimpleButton2"
+        Me.SimpleButton2.Size = New System.Drawing.Size(125, 23)
+        Me.SimpleButton2.TabIndex = 20
+        Me.SimpleButton2.Text = "Actualizar"
+        '
+        'LabelControl4
+        '
+        Me.LabelControl4.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl4.Appearance.Font = New System.Drawing.Font("Tahoma", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl4.Appearance.Options.UseFont = True
+        Me.LabelControl4.Location = New System.Drawing.Point(32, 35)
+        Me.LabelControl4.Name = "LabelControl4"
+        Me.LabelControl4.Size = New System.Drawing.Size(150, 39)
+        Me.LabelControl4.TabIndex = 17
+        Me.LabelControl4.Text = "Asistencia:"
+        '
+        'LabelControl5
+        '
+        Me.LabelControl5.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl5.Appearance.Font = New System.Drawing.Font("Tahoma", 42.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl5.Appearance.ForeColor = System.Drawing.Color.DarkGreen
+        Me.LabelControl5.Appearance.Options.UseFont = True
+        Me.LabelControl5.Appearance.Options.UseForeColor = True
+        Me.LabelControl5.Location = New System.Drawing.Point(237, 11)
+        Me.LabelControl5.Name = "LabelControl5"
+        Me.LabelControl5.Size = New System.Drawing.Size(103, 68)
+        Me.LabelControl5.TabIndex = 18
+        Me.LabelControl5.Text = "0%"
+        '
+        'GridControl3
+        '
+        Me.GridControl3.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
+        Me.GridControl3.Location = New System.Drawing.Point(-3, 101)
+        Me.GridControl3.MainView = Me.GridView2
+        Me.GridControl3.Name = "GridControl3"
+        Me.GridControl3.Size = New System.Drawing.Size(467, 396)
+        Me.GridControl3.TabIndex = 29
+        Me.GridControl3.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView2})
+        '
+        'GridView2
+        '
+        Me.GridView2.Appearance.HeaderPanel.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GridView2.Appearance.HeaderPanel.Options.UseFont = True
+        Me.GridView2.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView2.Appearance.Row.Options.UseFont = True
+        Me.GridView2.GridControl = Me.GridControl3
+        Me.GridView2.Name = "GridView2"
+        Me.GridView2.OptionsBehavior.Editable = False
+        Me.GridView2.OptionsCustomization.AllowFilter = False
+        Me.GridView2.OptionsCustomization.AllowGroup = False
+        Me.GridView2.OptionsCustomization.AllowSort = False
+        Me.GridView2.OptionsSelection.MultiSelect = True
+        Me.GridView2.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView2.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView2.OptionsView.ShowGroupPanel = False
+        Me.GridView2.RowHeight = 35
+        '
+        'XtraTabPage4
+        '
+        Me.XtraTabPage4.Controls.Add(Me.GridControl4)
+        Me.XtraTabPage4.Controls.Add(Me.GroupControl3)
+        Me.XtraTabPage4.Name = "XtraTabPage4"
+        Me.XtraTabPage4.Size = New System.Drawing.Size(458, 540)
+        Me.XtraTabPage4.Text = "Consultas"
+        '
+        'GridControl4
+        '
+        Me.GridControl4.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom), System.Windows.Forms.AnchorStyles)
+        Me.GridControl4.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GridControl4.Location = New System.Drawing.Point(3, 136)
+        Me.GridControl4.MainView = Me.GridView5
+        Me.GridControl4.Name = "GridControl4"
+        Me.GridControl4.Size = New System.Drawing.Size(449, 390)
+        Me.GridControl4.TabIndex = 12
+        Me.GridControl4.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView5, Me.GridView6})
+        '
+        'GridView5
+        '
+        Me.GridView5.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GridView5.Appearance.Row.Options.UseFont = True
+        Me.GridView5.GridControl = Me.GridControl4
+        Me.GridView5.Name = "GridView5"
+        Me.GridView5.OptionsBehavior.Editable = False
+        Me.GridView5.OptionsSelection.MultiSelect = True
+        Me.GridView5.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView5.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView5.OptionsView.ShowGroupPanel = False
+        '
+        'GridView6
+        '
+        Me.GridView6.GridControl = Me.GridControl4
+        Me.GridView6.Name = "GridView6"
+        '
+        'GroupControl3
+        '
+        Me.GroupControl3.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GroupControl3.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GroupControl3.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl3.Controls.Add(Me.ComboBoxEdit1)
+        Me.GroupControl3.Controls.Add(Me.LabelControl8)
+        Me.GroupControl3.Controls.Add(Me.LabelControl9)
+        Me.GroupControl3.Controls.Add(Me.SimpleButton4)
+        Me.GroupControl3.Controls.Add(Me.DateEdit1)
+        Me.GroupControl3.Location = New System.Drawing.Point(3, 13)
+        Me.GroupControl3.Name = "GroupControl3"
+        Me.GroupControl3.Size = New System.Drawing.Size(449, 109)
+        Me.GroupControl3.TabIndex = 11
+        Me.GroupControl3.Text = "Consultar Resultados"
+        '
+        'ComboBoxEdit1
+        '
+        Me.ComboBoxEdit1.EditValue = "1"
+        Me.ComboBoxEdit1.Location = New System.Drawing.Point(339, 37)
+        Me.ComboBoxEdit1.Margin = New System.Windows.Forms.Padding(4)
+        Me.ComboBoxEdit1.Name = "ComboBoxEdit1"
+        Me.ComboBoxEdit1.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.ComboBoxEdit1.Properties.Appearance.Options.UseFont = True
+        Me.ComboBoxEdit1.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.ComboBoxEdit1.Properties.Items.AddRange(New Object() {"1", "2"})
+        Me.ComboBoxEdit1.Size = New System.Drawing.Size(73, 21)
+        Me.ComboBoxEdit1.TabIndex = 28
+        '
+        'LabelControl8
+        '
+        Me.LabelControl8.Anchor = System.Windows.Forms.AnchorStyles.Right
+        Me.LabelControl8.Location = New System.Drawing.Point(300, 41)
+        Me.LabelControl8.Name = "LabelControl8"
+        Me.LabelControl8.Size = New System.Drawing.Size(32, 13)
+        Me.LabelControl8.TabIndex = 27
+        Me.LabelControl8.Text = "Turno:"
+        '
+        'LabelControl9
+        '
+        Me.LabelControl9.Anchor = System.Windows.Forms.AnchorStyles.Right
+        Me.LabelControl9.Location = New System.Drawing.Point(10, 40)
+        Me.LabelControl9.Name = "LabelControl9"
+        Me.LabelControl9.Size = New System.Drawing.Size(33, 13)
+        Me.LabelControl9.TabIndex = 26
+        Me.LabelControl9.Text = "Fecha:"
+        '
+        'SimpleButton4
+        '
+        Me.SimpleButton4.Location = New System.Drawing.Point(164, 75)
+        Me.SimpleButton4.Name = "SimpleButton4"
+        Me.SimpleButton4.Size = New System.Drawing.Size(125, 29)
+        Me.SimpleButton4.TabIndex = 10
+        Me.SimpleButton4.Text = "Consultar"
+        '
+        'DateEdit1
+        '
+        Me.DateEdit1.EditValue = Nothing
+        Me.DateEdit1.Location = New System.Drawing.Point(49, 36)
+        Me.DateEdit1.Name = "DateEdit1"
+        Me.DateEdit1.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.DateEdit1.Properties.Appearance.Options.UseFont = True
+        Me.DateEdit1.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.DateEdit1.Properties.Mask.EditMask = "D"
+        Me.DateEdit1.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.DateEdit1.Size = New System.Drawing.Size(200, 21)
+        Me.DateEdit1.TabIndex = 7
+        '
+        'XtraTabControl2
+        '
+        Me.XtraTabControl2.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.XtraTabControl2.Location = New System.Drawing.Point(1, 2)
+        Me.XtraTabControl2.Name = "XtraTabControl2"
+        Me.XtraTabControl2.SelectedTabPage = Me.XtraTabPage5
+        Me.XtraTabControl2.Size = New System.Drawing.Size(1074, 650)
+        Me.XtraTabControl2.TabIndex = 0
+        Me.XtraTabControl2.TabPages.AddRange(New DevExpress.XtraTab.XtraTabPage() {Me.XtraTabPage5, Me.XtraTabPage6, Me.XtraTabPage7})
+        '
+        'XtraTabPage5
+        '
+        Me.XtraTabPage5.Controls.Add(Me.TB_reloj)
+        Me.XtraTabPage5.Controls.Add(Me.RB_2M)
+        Me.XtraTabPage5.Controls.Add(Me.RB_1M)
+        Me.XtraTabPage5.Controls.Add(Me.GC_Attend)
+        Me.XtraTabPage5.Controls.Add(Me.lbl_Estacion)
+        Me.XtraTabPage5.Controls.Add(Me.Lbl_nombre)
+        Me.XtraTabPage5.Controls.Add(Me.PictureEdit1)
+        Me.XtraTabPage5.Controls.Add(Me.LabelControl13)
+        Me.XtraTabPage5.Controls.Add(Me.LabelControl10)
+        Me.XtraTabPage5.Controls.Add(Me.lbl_PorcentajeA)
+        Me.XtraTabPage5.Name = "XtraTabPage5"
+        Me.XtraTabPage5.Size = New System.Drawing.Size(1065, 619)
+        Me.XtraTabPage5.Text = "Asistencia"
+        '
+        'TB_reloj
+        '
+        Me.TB_reloj.Font = New System.Drawing.Font("Tahoma", 18.0!)
+        Me.TB_reloj.Location = New System.Drawing.Point(147, 446)
+        Me.TB_reloj.Name = "TB_reloj"
+        Me.TB_reloj.Size = New System.Drawing.Size(166, 36)
+        Me.TB_reloj.TabIndex = 0
+        '
+        'RB_2M
+        '
+        Me.RB_2M.AutoSize = True
+        Me.RB_2M.Checked = True
+        Me.RB_2M.Font = New System.Drawing.Font("Tahoma", 20.0!)
+        Me.RB_2M.Location = New System.Drawing.Point(231, 35)
+        Me.RB_2M.Name = "RB_2M"
+        Me.RB_2M.Size = New System.Drawing.Size(158, 37)
+        Me.RB_2M.TabIndex = 36
+        Me.RB_2M.TabStop = True
+        Me.RB_2M.Text = "2° Metodo"
+        Me.RB_2M.UseVisualStyleBackColor = True
+        '
+        'RB_1M
+        '
+        Me.RB_1M.AutoSize = True
+        Me.RB_1M.Font = New System.Drawing.Font("Tahoma", 20.0!)
+        Me.RB_1M.Location = New System.Drawing.Point(8, 35)
+        Me.RB_1M.Name = "RB_1M"
+        Me.RB_1M.Size = New System.Drawing.Size(169, 37)
+        Me.RB_1M.TabIndex = 35
+        Me.RB_1M.Text = "1er Metodo"
+        Me.RB_1M.UseVisualStyleBackColor = True
+        '
+        'GC_Attend
+        '
+        Me.GC_Attend.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.GC_Attend.Location = New System.Drawing.Point(435, 84)
+        Me.GC_Attend.MainView = Me.GV_Attend
+        Me.GC_Attend.Name = "GC_Attend"
+        Me.GC_Attend.Size = New System.Drawing.Size(630, 534)
+        Me.GC_Attend.TabIndex = 29
+        Me.GC_Attend.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GV_Attend})
+        '
+        'GV_Attend
+        '
+        Me.GV_Attend.Appearance.HeaderPanel.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GV_Attend.Appearance.HeaderPanel.Options.UseFont = True
+        Me.GV_Attend.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 11.0!)
+        Me.GV_Attend.Appearance.Row.Options.UseFont = True
+        Me.GV_Attend.GridControl = Me.GC_Attend
+        Me.GV_Attend.Name = "GV_Attend"
+        Me.GV_Attend.OptionsBehavior.Editable = False
+        Me.GV_Attend.OptionsCustomization.AllowFilter = False
+        Me.GV_Attend.OptionsCustomization.AllowGroup = False
+        Me.GV_Attend.OptionsSelection.MultiSelect = True
+        Me.GV_Attend.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GV_Attend.OptionsView.ShowGroupPanel = False
+        Me.GV_Attend.RowHeight = 25
+        '
+        'lbl_Estacion
+        '
+        Me.lbl_Estacion.Appearance.Font = New System.Drawing.Font("Tahoma", 18.0!)
+        Me.lbl_Estacion.Appearance.Options.UseFont = True
+        Me.lbl_Estacion.Location = New System.Drawing.Point(8, 573)
+        Me.lbl_Estacion.Name = "lbl_Estacion"
+        Me.lbl_Estacion.Size = New System.Drawing.Size(95, 29)
+        Me.lbl_Estacion.TabIndex = 34
+        Me.lbl_Estacion.Text = "Estacion:"
+        '
+        'Lbl_nombre
+        '
+        Me.Lbl_nombre.Appearance.Font = New System.Drawing.Font("Tahoma", 18.0!)
+        Me.Lbl_nombre.Appearance.Options.UseFont = True
+        Me.Lbl_nombre.Location = New System.Drawing.Point(8, 499)
+        Me.Lbl_nombre.Name = "Lbl_nombre"
+        Me.Lbl_nombre.Size = New System.Drawing.Size(92, 29)
+        Me.Lbl_nombre.TabIndex = 33
+        Me.Lbl_nombre.Text = "Nombre:"
+        '
+        'PictureEdit1
+        '
+        Me.PictureEdit1.Location = New System.Drawing.Point(89, 107)
+        Me.PictureEdit1.MenuManager = Me.BarManager1
+        Me.PictureEdit1.Name = "PictureEdit1"
+        Me.PictureEdit1.Properties.SizeMode = DevExpress.XtraEditors.Controls.PictureSizeMode.Stretch
+        Me.PictureEdit1.Size = New System.Drawing.Size(206, 244)
+        Me.PictureEdit1.TabIndex = 32
+        '
+        'LabelControl13
+        '
+        Me.LabelControl13.Appearance.Font = New System.Drawing.Font("Tahoma", 18.0!)
+        Me.LabelControl13.Appearance.Options.UseFont = True
+        Me.LabelControl13.Location = New System.Drawing.Point(8, 449)
+        Me.LabelControl13.Name = "LabelControl13"
+        Me.LabelControl13.Size = New System.Drawing.Size(133, 29)
+        Me.LabelControl13.TabIndex = 30
+        Me.LabelControl13.Text = "No. de reloj:"
+        '
+        'LabelControl10
+        '
+        Me.LabelControl10.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.LabelControl10.Appearance.Font = New System.Drawing.Font("Tahoma", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl10.Appearance.Options.UseFont = True
+        Me.LabelControl10.Location = New System.Drawing.Point(484, 3)
+        Me.LabelControl10.Name = "LabelControl10"
+        Me.LabelControl10.Size = New System.Drawing.Size(218, 78)
+        Me.LabelControl10.TabIndex = 17
+        Me.LabelControl10.Text = "Asistencia de la " & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "formacion:"
+        '
+        'lbl_PorcentajeA
+        '
+        Me.lbl_PorcentajeA.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.lbl_PorcentajeA.Appearance.Font = New System.Drawing.Font("Tahoma", 42.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbl_PorcentajeA.Appearance.ForeColor = System.Drawing.Color.DarkSlateGray
+        Me.lbl_PorcentajeA.Appearance.Options.UseFont = True
+        Me.lbl_PorcentajeA.Appearance.Options.UseForeColor = True
+        Me.lbl_PorcentajeA.Location = New System.Drawing.Point(844, 4)
+        Me.lbl_PorcentajeA.Name = "lbl_PorcentajeA"
+        Me.lbl_PorcentajeA.Size = New System.Drawing.Size(103, 68)
+        Me.lbl_PorcentajeA.TabIndex = 18
+        Me.lbl_PorcentajeA.Text = "0%"
+        '
+        'XtraTabPage6
+        '
+        Me.XtraTabPage6.Appearance.PageClient.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.XtraTabPage6.Appearance.PageClient.Options.UseBackColor = True
+        Me.XtraTabPage6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.XtraTabPage6.Controls.Add(Me.Panel1)
+        Me.XtraTabPage6.Name = "XtraTabPage6"
+        Me.XtraTabPage6.Size = New System.Drawing.Size(1065, 619)
+        Me.XtraTabPage6.Text = "Metodo de Insercion"
+        '
+        'Panel1
+        '
+        Me.Panel1.BackColor = System.Drawing.Color.White
+        Me.Panel1.Controls.Add(Me.TB_Codigo_Empl)
+        Me.Panel1.Controls.Add(Me.PB1)
+        Me.Panel1.Controls.Add(Me.Lbl_Mensaje)
+        Me.Panel1.Controls.Add(Me.XtraTabControl1)
+        Me.Panel1.Controls.Add(Me.PB_Stat)
+        Me.Panel1.Controls.Add(Me.lbl_IM_Estacion)
+        Me.Panel1.Controls.Add(Me.LabelControl7)
+        Me.Panel1.Controls.Add(Me.Lbl_IM_Operador)
+        Me.Panel1.Controls.Add(Me.PictureBox_Foto)
+        Me.Panel1.Controls.Add(Me.LabelControl6)
+        Me.Panel1.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Panel1.Location = New System.Drawing.Point(0, 0)
+        Me.Panel1.Name = "Panel1"
+        Me.Panel1.Size = New System.Drawing.Size(1065, 619)
+        Me.Panel1.TabIndex = 29
+        '
+        'XtraTabPage7
+        '
+        Me.XtraTabPage7.Controls.Add(Me.GC_Formacion)
+        Me.XtraTabPage7.Controls.Add(Me.GroupControl6)
+        Me.XtraTabPage7.Name = "XtraTabPage7"
+        Me.XtraTabPage7.Size = New System.Drawing.Size(1065, 619)
+        Me.XtraTabPage7.Text = "Administrar Formacion"
+        '
+        'GC_Formacion
+        '
+        Me.GC_Formacion.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.GC_Formacion.Location = New System.Drawing.Point(0, -3)
+        Me.GC_Formacion.MainView = Me.GV_Formacion
+        Me.GC_Formacion.Name = "GC_Formacion"
+        Me.GC_Formacion.Size = New System.Drawing.Size(630, 608)
+        Me.GC_Formacion.TabIndex = 30
+        Me.GC_Formacion.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GV_Formacion})
+        '
+        'GV_Formacion
+        '
+        Me.GV_Formacion.Appearance.HeaderPanel.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.GV_Formacion.Appearance.HeaderPanel.Options.UseFont = True
+        Me.GV_Formacion.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 11.0!)
+        Me.GV_Formacion.Appearance.Row.Options.UseFont = True
+        Me.GV_Formacion.GridControl = Me.GC_Formacion
+        Me.GV_Formacion.Name = "GV_Formacion"
+        Me.GV_Formacion.OptionsBehavior.Editable = False
+        Me.GV_Formacion.OptionsCustomization.AllowFilter = False
+        Me.GV_Formacion.OptionsCustomization.AllowGroup = False
+        Me.GV_Formacion.OptionsSelection.MultiSelect = True
+        Me.GV_Formacion.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GV_Formacion.OptionsView.ShowGroupPanel = False
+        Me.GV_Formacion.RowHeight = 26
+        '
+        'GroupControl6
+        '
+        Me.GroupControl6.Appearance.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GroupControl6.Appearance.Options.UseFont = True
+        Me.GroupControl6.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GroupControl6.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl6.Controls.Add(Me.GroupControl4)
+        Me.GroupControl6.Controls.Add(Me.lbl_NoOpera)
+        Me.GroupControl6.Controls.Add(Me.GroupControl1)
+        Me.GroupControl6.Controls.Add(Me.RB_2T)
+        Me.GroupControl6.Controls.Add(Me.RB_1T)
+        Me.GroupControl6.Location = New System.Drawing.Point(671, 3)
+        Me.GroupControl6.Name = "GroupControl6"
+        Me.GroupControl6.Size = New System.Drawing.Size(359, 590)
+        Me.GroupControl6.TabIndex = 6
+        Me.GroupControl6.Text = "Mostrar formacion de"
+        '
+        'GroupControl4
+        '
+        Me.GroupControl4.Appearance.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GroupControl4.Appearance.Options.UseFont = True
+        Me.GroupControl4.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GroupControl4.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl4.Controls.Add(Me.GC_Nueva_Est)
+        Me.GroupControl4.Controls.Add(Me.CB_Fturno)
+        Me.GroupControl4.Controls.Add(Me.SimpleButton5)
+        Me.GroupControl4.Controls.Add(Me.Check_insercion)
+        Me.GroupControl4.Controls.Add(Me.LabelControl11)
+        Me.GroupControl4.Controls.Add(Me.Btn_agregar)
+        Me.GroupControl4.Controls.Add(Me.LookUp_estacion)
+        Me.GroupControl4.Controls.Add(Me.LabelControl12)
+        Me.GroupControl4.Controls.Add(Me.TB_empleado)
+        Me.GroupControl4.Controls.Add(Me.LabelControl14)
+        Me.GroupControl4.Location = New System.Drawing.Point(5, 136)
+        Me.GroupControl4.Name = "GroupControl4"
+        Me.GroupControl4.Size = New System.Drawing.Size(349, 316)
+        Me.GroupControl4.TabIndex = 4
+        Me.GroupControl4.Text = "Agregar empleado"
+        '
+        'GC_Nueva_Est
+        '
+        Me.GC_Nueva_Est.Appearance.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.GC_Nueva_Est.Appearance.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GC_Nueva_Est.Appearance.Options.UseBackColor = True
+        Me.GC_Nueva_Est.Appearance.Options.UseFont = True
+        Me.GC_Nueva_Est.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GC_Nueva_Est.AppearanceCaption.Options.UseFont = True
+        Me.GC_Nueva_Est.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.Office2003
+        Me.GC_Nueva_Est.Controls.Add(Me.SimpleButton7)
+        Me.GC_Nueva_Est.Controls.Add(Me.LabelControl17)
+        Me.GC_Nueva_Est.Controls.Add(Me.SimpleButton6)
+        Me.GC_Nueva_Est.Controls.Add(Me.TE_nueva_estacion)
+        Me.GC_Nueva_Est.Location = New System.Drawing.Point(5, 32)
+        Me.GC_Nueva_Est.Name = "GC_Nueva_Est"
+        Me.GC_Nueva_Est.Size = New System.Drawing.Size(339, 279)
+        Me.GC_Nueva_Est.TabIndex = 8
+        Me.GC_Nueva_Est.Text = "Agregar nueva estacion"
+        Me.GC_Nueva_Est.Visible = False
+        '
+        'SimpleButton7
+        '
+        Me.SimpleButton7.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.SimpleButton7.Appearance.Options.UseFont = True
+        Me.SimpleButton7.Location = New System.Drawing.Point(114, 215)
+        Me.SimpleButton7.Name = "SimpleButton7"
+        Me.SimpleButton7.Size = New System.Drawing.Size(125, 25)
+        Me.SimpleButton7.TabIndex = 10
+        Me.SimpleButton7.Text = "Cancelar"
+        '
+        'LabelControl17
+        '
+        Me.LabelControl17.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl17.Appearance.Options.UseFont = True
+        Me.LabelControl17.Location = New System.Drawing.Point(83, 48)
+        Me.LabelControl17.Name = "LabelControl17"
+        Me.LabelControl17.Size = New System.Drawing.Size(175, 23)
+        Me.LabelControl17.TabIndex = 9
+        Me.LabelControl17.Text = "Nombre de estacion:"
+        '
+        'SimpleButton6
+        '
+        Me.SimpleButton6.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.SimpleButton6.Appearance.Options.UseFont = True
+        Me.SimpleButton6.Location = New System.Drawing.Point(114, 184)
+        Me.SimpleButton6.Name = "SimpleButton6"
+        Me.SimpleButton6.Size = New System.Drawing.Size(125, 25)
+        Me.SimpleButton6.TabIndex = 8
+        Me.SimpleButton6.Text = "Agregar"
+        '
+        'TE_nueva_estacion
+        '
+        Me.TE_nueva_estacion.Location = New System.Drawing.Point(59, 109)
+        Me.TE_nueva_estacion.Name = "TE_nueva_estacion"
+        Me.TE_nueva_estacion.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TE_nueva_estacion.Properties.Appearance.Options.UseFont = True
+        Me.TE_nueva_estacion.Size = New System.Drawing.Size(228, 29)
+        Me.TE_nueva_estacion.TabIndex = 3
+        '
+        'CB_Fturno
+        '
+        Me.CB_Fturno.Location = New System.Drawing.Point(161, 164)
+        Me.CB_Fturno.MenuManager = Me.BarManager1
+        Me.CB_Fturno.Name = "CB_Fturno"
+        Me.CB_Fturno.Properties.Appearance.BackColor = System.Drawing.Color.Transparent
+        Me.CB_Fturno.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!)
+        Me.CB_Fturno.Properties.Appearance.Options.UseBackColor = True
+        Me.CB_Fturno.Properties.Appearance.Options.UseFont = True
+        Me.CB_Fturno.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
+        Me.CB_Fturno.Properties.Columns = 2
+        Me.CB_Fturno.Properties.Items.AddRange(New DevExpress.XtraEditors.Controls.RadioGroupItem() {New DevExpress.XtraEditors.Controls.RadioGroupItem(Nothing, "1°"), New DevExpress.XtraEditors.Controls.RadioGroupItem(Nothing, "2°")})
+        Me.CB_Fturno.Size = New System.Drawing.Size(155, 35)
+        Me.CB_Fturno.TabIndex = 8
+        '
+        'SimpleButton5
+        '
+        Me.SimpleButton5.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.SimpleButton5.Appearance.Options.UseFont = True
+        Me.SimpleButton5.Location = New System.Drawing.Point(308, 104)
+        Me.SimpleButton5.Name = "SimpleButton5"
+        Me.SimpleButton5.Size = New System.Drawing.Size(25, 28)
+        Me.SimpleButton5.TabIndex = 7
+        Me.SimpleButton5.Tag = "Agregar estacion"
+        Me.SimpleButton5.Text = "+"
+        '
+        'Check_insercion
+        '
+        Me.Check_insercion.Location = New System.Drawing.Point(159, 216)
+        Me.Check_insercion.Name = "Check_insercion"
+        Me.Check_insercion.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Check_insercion.Properties.Appearance.Options.UseFont = True
+        Me.Check_insercion.Properties.Caption = "Realiza insercion"
+        Me.Check_insercion.Size = New System.Drawing.Size(215, 28)
+        Me.Check_insercion.TabIndex = 5
+        '
+        'LabelControl11
+        '
+        Me.LabelControl11.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl11.Appearance.Options.UseFont = True
+        Me.LabelControl11.Location = New System.Drawing.Point(81, 168)
+        Me.LabelControl11.Name = "LabelControl11"
+        Me.LabelControl11.Size = New System.Drawing.Size(57, 23)
+        Me.LabelControl11.TabIndex = 5
+        Me.LabelControl11.Text = "Turno:"
+        '
+        'Btn_agregar
+        '
+        Me.Btn_agregar.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.Btn_agregar.Appearance.Options.UseFont = True
+        Me.Btn_agregar.Location = New System.Drawing.Point(117, 270)
+        Me.Btn_agregar.Name = "Btn_agregar"
+        Me.Btn_agregar.Size = New System.Drawing.Size(125, 25)
+        Me.Btn_agregar.TabIndex = 6
+        Me.Btn_agregar.Text = "Agregar"
+        '
+        'LookUp_estacion
+        '
+        Me.LookUp_estacion.Location = New System.Drawing.Point(161, 103)
+        Me.LookUp_estacion.Name = "LookUp_estacion"
+        Me.LookUp_estacion.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LookUp_estacion.Properties.Appearance.Options.UseFont = True
+        Me.LookUp_estacion.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup
+        Me.LookUp_estacion.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.LookUp_estacion.Properties.NullText = ""
+        Me.LookUp_estacion.Size = New System.Drawing.Size(140, 29)
+        Me.LookUp_estacion.TabIndex = 3
+        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule1.ErrorText = "Seleccione la estacion"
+        Me.DxVP.SetValidationRule(Me.LookUp_estacion, ConditionValidationRule1)
+        '
+        'LabelControl12
+        '
+        Me.LabelControl12.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl12.Appearance.Options.UseFont = True
+        Me.LabelControl12.Location = New System.Drawing.Point(62, 106)
+        Me.LabelControl12.Name = "LabelControl12"
+        Me.LabelControl12.Size = New System.Drawing.Size(76, 23)
+        Me.LabelControl12.TabIndex = 2
+        Me.LabelControl12.Text = "Estacion:"
+        '
+        'TB_empleado
+        '
+        Me.TB_empleado.Location = New System.Drawing.Point(161, 51)
+        Me.TB_empleado.Name = "TB_empleado"
+        Me.TB_empleado.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TB_empleado.Properties.Appearance.Options.UseFont = True
+        Me.TB_empleado.Size = New System.Drawing.Size(172, 29)
+        Me.TB_empleado.TabIndex = 1
+        ConditionValidationRule2.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule2.ErrorText = "Capture el numero de empleado"
+        Me.DxVP.SetValidationRule(Me.TB_empleado, ConditionValidationRule2)
+        '
+        'LabelControl14
+        '
+        Me.LabelControl14.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LabelControl14.Appearance.Options.UseFont = True
+        Me.LabelControl14.Location = New System.Drawing.Point(14, 54)
+        Me.LabelControl14.Name = "LabelControl14"
+        Me.LabelControl14.Size = New System.Drawing.Size(124, 23)
+        Me.LabelControl14.TabIndex = 0
+        Me.LabelControl14.Text = "No. empleado:"
+        '
+        'lbl_NoOpera
+        '
+        Me.lbl_NoOpera.Appearance.Font = New System.Drawing.Font("Tahoma", 13.25!)
+        Me.lbl_NoOpera.Appearance.ForeColor = System.Drawing.Color.Gray
+        Me.lbl_NoOpera.Appearance.Options.UseFont = True
+        Me.lbl_NoOpera.Appearance.Options.UseForeColor = True
+        Me.lbl_NoOpera.Location = New System.Drawing.Point(40, 108)
+        Me.lbl_NoOpera.Name = "lbl_NoOpera"
+        Me.lbl_NoOpera.Size = New System.Drawing.Size(87, 22)
+        Me.lbl_NoOpera.TabIndex = 6
+        Me.lbl_NoOpera.Text = "operadores"
+        '
+        'GroupControl1
+        '
+        Me.GroupControl1.AppearanceCaption.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        Me.GroupControl1.AppearanceCaption.Options.UseFont = True
+        Me.GroupControl1.Controls.Add(Me.Btn_eliminar)
+        Me.GroupControl1.Location = New System.Drawing.Point(5, 458)
+        Me.GroupControl1.Name = "GroupControl1"
+        Me.GroupControl1.Size = New System.Drawing.Size(349, 109)
+        Me.GroupControl1.TabIndex = 5
+        Me.GroupControl1.Text = "Eliminar empleado"
+        '
+        'Btn_eliminar
+        '
+        Me.Btn_eliminar.Appearance.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        Me.Btn_eliminar.Appearance.Options.UseFont = True
+        Me.Btn_eliminar.Location = New System.Drawing.Point(117, 64)
+        Me.Btn_eliminar.Name = "Btn_eliminar"
+        Me.Btn_eliminar.Size = New System.Drawing.Size(125, 25)
+        Me.Btn_eliminar.TabIndex = 7
+        Me.Btn_eliminar.Text = "Eliminar"
+        '
+        'RB_2T
+        '
+        Me.RB_2T.AutoSize = True
+        Me.RB_2T.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.0!)
+        Me.RB_2T.Location = New System.Drawing.Point(221, 55)
+        Me.RB_2T.Name = "RB_2T"
+        Me.RB_2T.Size = New System.Drawing.Size(100, 28)
+        Me.RB_2T.TabIndex = 1
+        Me.RB_2T.Text = "2° Turno"
+        Me.RB_2T.UseVisualStyleBackColor = True
+        '
+        'RB_1T
+        '
+        Me.RB_1T.AutoSize = True
+        Me.RB_1T.Checked = True
+        Me.RB_1T.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.0!)
+        Me.RB_1T.Location = New System.Drawing.Point(40, 55)
+        Me.RB_1T.Name = "RB_1T"
+        Me.RB_1T.Size = New System.Drawing.Size(111, 28)
+        Me.RB_1T.TabIndex = 0
+        Me.RB_1T.TabStop = True
+        Me.RB_1T.Text = "1er Turno"
+        Me.RB_1T.UseVisualStyleBackColor = True
+        '
+        'Timer2
+        '
+        Me.Timer2.Interval = 1500
+        '
+        'aaids_monitor_im
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(1075, 652)
+        Me.Controls.Add(Me.XtraTabControl2)
+        Me.Controls.Add(Me.barDockControlLeft)
+        Me.Controls.Add(Me.barDockControlRight)
+        Me.Controls.Add(Me.barDockControlBottom)
+        Me.Controls.Add(Me.barDockControlTop)
+        Me.DoubleBuffered = True
+        Me.MaximizeBox = False
+        Me.Name = "aaids_monitor_im"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "AAIDS - Metodo de Insercion"
+        CType(Me.PictureBox_Foto, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.XtraTabControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabControl1.ResumeLayout(False)
+        Me.XtraTabPage1.ResumeLayout(False)
+        Me.XtraTabPage1.PerformLayout()
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GroupControl5, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl5.ResumeLayout(False)
+        Me.GroupControl5.PerformLayout()
+        CType(Me.CE_Actualiza_IM.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.TE_Actualiza_IM.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.BarManager1, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage2.ResumeLayout(False)
+        CType(Me.GridControl2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView4, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GroupControl2, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl2.ResumeLayout(False)
+        Me.GroupControl2.PerformLayout()
+        CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CR_F.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CR_F.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.PB_Stat, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage3.ResumeLayout(False)
+        Me.XtraTabPage3.PerformLayout()
+        CType(Me.GridControl3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView2, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage4.ResumeLayout(False)
+        CType(Me.GridControl4, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView5, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView6, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GroupControl3, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl3.ResumeLayout(False)
+        Me.GroupControl3.PerformLayout()
+        CType(Me.ComboBoxEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.DateEdit1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.DateEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.XtraTabControl2, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabControl2.ResumeLayout(False)
+        Me.XtraTabPage5.ResumeLayout(False)
+        Me.XtraTabPage5.PerformLayout()
+        CType(Me.GC_Attend, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GV_Attend, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.PictureEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage6.ResumeLayout(False)
+        Me.Panel1.ResumeLayout(False)
+        Me.Panel1.PerformLayout()
+        Me.XtraTabPage7.ResumeLayout(False)
+        CType(Me.GC_Formacion, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GV_Formacion, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GroupControl6, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl6.ResumeLayout(False)
+        Me.GroupControl6.PerformLayout()
+        CType(Me.GroupControl4, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl4.ResumeLayout(False)
+        Me.GroupControl4.PerformLayout()
+        CType(Me.GC_Nueva_Est, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GC_Nueva_Est.ResumeLayout(False)
+        Me.GC_Nueva_Est.PerformLayout()
+        CType(Me.TE_nueva_estacion.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CB_Fturno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Check_insercion.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LookUp_estacion.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.TB_empleado.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GroupControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupControl1.ResumeLayout(False)
+        CType(Me.DxVP, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.ResumeLayout(False)
+
+    End Sub
+    Friend WithEvents GroupControl2 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents SimpleButton1 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents CR_F As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents TB_Codigo_Empl As System.Windows.Forms.TextBox
+    Friend WithEvents Lbl_IM_Operador As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents lbl_IM_Estacion As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents PB_Stat As System.Windows.Forms.PictureBox
+    Friend WithEvents SerialPort1 As System.IO.Ports.SerialPort
+    Friend WithEvents TextBox1 As System.Windows.Forms.TextBox
+    Friend WithEvents Lbl_Mensaje As System.Windows.Forms.Label
+    Protected WithEvents Bar3 As DevExpress.XtraBars.Bar
+    Protected WithEvents Bar1 As DevExpress.XtraBars.Bar
+    Friend WithEvents lbl_Porcentaje As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents LabelControl2 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents BarManager1 As DevExpress.XtraBars.BarManager
+    Friend WithEvents BarButtonItem1 As DevExpress.XtraBars.BarButtonItem
+    Friend WithEvents barDockControlTop As DevExpress.XtraBars.BarDockControl
+    Friend WithEvents barDockControlBottom As DevExpress.XtraBars.BarDockControl
+    Friend WithEvents barDockControlLeft As DevExpress.XtraBars.BarDockControl
+    Friend WithEvents barDockControlRight As DevExpress.XtraBars.BarDockControl
+    Friend WithEvents XtraTabControl1 As DevExpress.XtraTab.XtraTabControl
+    Friend WithEvents XtraTabPage1 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents XtraTabPage2 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents GridControl2 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView3 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GridView4 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents LabelControl6 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents LabelControl7 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents SimpleButton3 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents LabelControl1 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Timer_Listener As System.Windows.Forms.Timer
+    Friend WithEvents PictureBox_Foto As System.Windows.Forms.PictureBox
+    Friend WithEvents LabelControl3 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents CB_turno As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents GridControl1 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView1 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents PB1 As System.Windows.Forms.ProgressBar
+    Friend WithEvents XtraTabControl2 As DevExpress.XtraTab.XtraTabControl
+    Friend WithEvents XtraTabPage5 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents LabelControl10 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents lbl_PorcentajeA As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GC_Attend As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GV_Attend As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents XtraTabPage6 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents XtraTabPage3 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents SimpleButton2 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents LabelControl4 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents LabelControl5 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GridControl3 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView2 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents XtraTabPage4 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents GridControl4 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView5 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GridView6 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GroupControl3 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents ComboBoxEdit1 As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents LabelControl8 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents LabelControl9 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents SimpleButton4 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents DateEdit1 As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents lbl_Estacion As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Lbl_nombre As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents PictureEdit1 As DevExpress.XtraEditors.PictureEdit
+    Friend WithEvents LabelControl13 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents XtraTabPage7 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents GroupControl1 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents Btn_eliminar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents GroupControl4 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents Check_insercion As DevExpress.XtraEditors.CheckEdit
+    Friend WithEvents LabelControl11 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Btn_agregar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents LookUp_estacion As DevExpress.XtraEditors.LookUpEdit
+    Friend WithEvents LabelControl12 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents TB_empleado As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents LabelControl14 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GroupControl5 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents TE_Actualiza_IM As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents LabelControl15 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents CE_Actualiza_IM As DevExpress.XtraEditors.CheckEdit
+    Friend WithEvents GroupControl6 As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents RB_2T As System.Windows.Forms.RadioButton
+    Friend WithEvents RB_1T As System.Windows.Forms.RadioButton
+    Friend WithEvents GC_Formacion As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GV_Formacion As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents lbl_NoOpera As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GC_Nueva_Est As DevExpress.XtraEditors.GroupControl
+    Friend WithEvents SimpleButton6 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents TE_nueva_estacion As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents SimpleButton5 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents LabelControl17 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Panel1 As System.Windows.Forms.Panel
+    Friend WithEvents Timer2 As System.Windows.Forms.Timer
+    Friend WithEvents RB_1M As System.Windows.Forms.RadioButton
+    Friend WithEvents RB_2M As System.Windows.Forms.RadioButton
+    Friend WithEvents rb_CRslt2 As System.Windows.Forms.RadioButton
+    Friend WithEvents rb_CResult As System.Windows.Forms.RadioButton
+    Friend WithEvents TB_reloj As System.Windows.Forms.TextBox
+    Friend WithEvents DxVP As DevExpress.XtraEditors.DXErrorProvider.DXValidationProvider
+    Friend WithEvents SimpleButton7 As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents CB_Fturno As DevExpress.XtraEditors.RadioGroup
+End Class

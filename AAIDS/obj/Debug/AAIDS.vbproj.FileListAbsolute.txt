@@ -1,0 +1,1125 @@
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_byhour.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Documents and Settings\jesus.piedra\My Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\office.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Office.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\sergio.barron.TORREON\Desktop\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Office.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS JULIO\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Office.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS AGOSTO\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Office.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AAIDS.exe.config
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\Interop.WMPLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.exe
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.xml
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.pdb
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AAIDS.exe
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AAIDS.pdb
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AAIDS.xml
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Office.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\Interop.WMPLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.Resources.resources
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+\\atrerp\CodigosFuente\Ensamble\AAIDS\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\jesus.piedra\Documents\Visual Studio 2008\Projects\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\sergio.barron.TORREON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+C:\Users\SERGIO.BARRON\Desktop\DESARROLLOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+\\vatrstore2\Sistemas(CC)\CodigosFuente\Ensamble\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+D:\CODIGOS ACTUALES\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_analysis.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_analysis.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_puntos_cambio.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_defectos.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_analisis_tiempo_muerto.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_menu.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_anormalidades.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_anormalidades.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_formt_abnormal.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_registro_coms_prod.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_tabla_resultados.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_actualiza_metas_ipd.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_registro_coms_prod.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_tabla_resultados.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_actualiza_metas_ipd.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_analisis_tiempo_muerto.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_anormalidades.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_anormalidades.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_defectos.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_puntos_cambio.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_menu.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_analysis.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_formt_abnormal.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments_report.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_operator_details.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_confirm_folios.resources
+C:\Users\juan.romo\Desktop\Sistemas\AAIDS_DEFINITIVO\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_tactime.resources
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_tactime.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_operator_details.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_registro_coms_prod.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_tabla_resultados.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_confirm_folios.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_actualiza_metas_ipd.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_analisis_tiempo_muerto.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_anormalidades.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_anormalidades.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_defectos.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_puntos_cambio.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_menu.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments_report.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_analysis.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_formt_abnormal.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitos_elimina_anormalidades.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_QA_AdministraTableros.resources
+D:\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_lockline_dtl.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe.config
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.AcroPDFLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\Interop.WMPLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.ResolveComReference.cache
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.xml
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.pdb
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.exe
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.pdb
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AAIDS.xml
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Office.Interop.PowerPoint.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Office.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\Interop.WMPLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_solicitud_materiales.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_checklist_mst.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_ckecklist.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_templates_registro.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absence_rpt.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_point_confirm.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_checklist_layout.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_flex_matrix.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_pass.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_admin_station.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_tactime.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitos_elimina_anormalidades.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_operator_details.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_registro_coms_prod.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_tabla_resultados.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_confirm_folios.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_lockline_dtl.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_actualiza_metas_ipd.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_analisis_tiempo_muerto.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_anormalidades.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_anormalidades.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_defectos.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_graficas_puntos_cambio.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_menu.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments_report.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_analysis.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_formt_abnormal.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_special_reg.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_critica.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_line.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defects_dtl.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_defect_day_img.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_im.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_countermeasure.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_preview.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_line.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_production_dtl.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_productivity.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_hour.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_prod_vs_plan.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_puntos_checklist.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_target_by_hour.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_skill_practices.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_standards.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_tv.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_issues_login.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_unlock_line.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_users.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_clave.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_main.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_absences.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_change_points.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_detail.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_reasons.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_downtime_setup.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_set_goals.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_production_detail.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_startuptime.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byday_detail.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_bydefect_detail.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_byline.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_counter.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_detail.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_picture.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_defects_total_advanced_search.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_circuits_defects.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_qa_estaciones_criticas.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_QA_AdministraTableros.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_SP.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.spaaids_admin.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.Resources.resources
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.vbproj.GenerateResource.Cache
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.exe.licenses
+C:\Users\martin.flores\Desktop\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_layout_tactime.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_operator_details.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_confirm_folios.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_lockline_dtl.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments_report.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.frm_QA_AdministraTableros.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_cambia_rango.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_elimina_anormalidades.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_comments_downtime.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_seguimiento_contramedidas.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_picas.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.uc_menu_picas.resources
+D:\CodigosActuales\AAIDS_LAYOUT\AAIDS\obj\Debug\AAIDS.aaids_monitor_contramedidas_libera.resources

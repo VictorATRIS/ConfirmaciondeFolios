@@ -1,0 +1,147 @@
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class aaids_monitor_downtime_setup
+    Inherits DevExpress.XtraEditors.XtraForm
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        If disposing AndAlso components IsNot Nothing Then
+            components.Dispose()
+        End If
+        MyBase.Dispose(disposing)
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container
+        Me.GridControl1 = New DevExpress.XtraGrid.GridControl
+        Me.GridView1 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.Btn_aceptar = New DevExpress.XtraEditors.SimpleButton
+        Me.btn_asing = New DevExpress.XtraEditors.SimpleButton
+        Me.te_codigo = New DevExpress.XtraEditors.TextEdit
+        Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
+        Me.Panel1 = New System.Windows.Forms.Panel
+        Me.Label1 = New System.Windows.Forms.Label
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.te_codigo.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.Panel1.SuspendLayout()
+        Me.SuspendLayout()
+        '
+        'GridControl1
+        '
+        Me.GridControl1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.GridControl1.Location = New System.Drawing.Point(0, 0)
+        Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Name = "GridControl1"
+        Me.GridControl1.Size = New System.Drawing.Size(977, 257)
+        Me.GridControl1.TabIndex = 0
+        Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
+        '
+        'GridView1
+        '
+        Me.GridView1.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.GridView1.Appearance.Row.Options.UseFont = True
+        Me.GridView1.AppearancePrint.Row.Font = New System.Drawing.Font("Tahoma", 9.25!)
+        Me.GridView1.AppearancePrint.Row.Options.UseFont = True
+        Me.GridView1.GridControl = Me.GridControl1
+        Me.GridView1.Name = "GridView1"
+        Me.GridView1.OptionsCustomization.AllowFilter = False
+        Me.GridView1.OptionsCustomization.AllowGroup = False
+        Me.GridView1.OptionsCustomization.AllowSort = False
+        Me.GridView1.OptionsSelection.MultiSelect = True
+        Me.GridView1.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView1.OptionsView.ShowGroupPanel = False
+        '
+        'Btn_aceptar
+        '
+        Me.Btn_aceptar.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Btn_aceptar.Location = New System.Drawing.Point(837, 263)
+        Me.Btn_aceptar.Name = "Btn_aceptar"
+        Me.Btn_aceptar.Size = New System.Drawing.Size(128, 32)
+        Me.Btn_aceptar.TabIndex = 1
+        Me.Btn_aceptar.Text = "Registrar"
+        '
+        'btn_asing
+        '
+        Me.btn_asing.Location = New System.Drawing.Point(12, 263)
+        Me.btn_asing.Name = "btn_asing"
+        Me.btn_asing.Size = New System.Drawing.Size(128, 32)
+        Me.btn_asing.TabIndex = 2
+        Me.btn_asing.Text = "Asignar TM Sistemas"
+        '
+        'te_codigo
+        '
+        Me.te_codigo.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.te_codigo.Location = New System.Drawing.Point(698, 271)
+        Me.te_codigo.Name = "te_codigo"
+        Me.te_codigo.Properties.Mask.EditMask = "d"
+        Me.te_codigo.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
+        Me.te_codigo.Properties.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
+        Me.te_codigo.Size = New System.Drawing.Size(119, 20)
+        Me.te_codigo.TabIndex = 3
+        '
+        'Timer1
+        '
+        Me.Timer1.Interval = 750
+        '
+        'Panel1
+        '
+        Me.Panel1.Controls.Add(Me.btn_asing)
+        Me.Panel1.Controls.Add(Me.te_codigo)
+        Me.Panel1.Controls.Add(Me.Btn_aceptar)
+        Me.Panel1.Controls.Add(Me.Label1)
+        Me.Panel1.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Panel1.Location = New System.Drawing.Point(0, 0)
+        Me.Panel1.Name = "Panel1"
+        Me.Panel1.Size = New System.Drawing.Size(977, 303)
+        Me.Panel1.TabIndex = 4
+        '
+        'Label1
+        '
+        Me.Label1.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label1.AutoSize = True
+        Me.Label1.Location = New System.Drawing.Point(629, 274)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Size = New System.Drawing.Size(63, 13)
+        Me.Label1.TabIndex = 0
+        Me.Label1.Text = "Clave dpto:"
+        '
+        'aaids_monitor_downtime_setup
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(977, 303)
+        Me.Controls.Add(Me.GridControl1)
+        Me.Controls.Add(Me.Panel1)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D
+        Me.MaximizeBox = False
+        Me.MinimizeBox = False
+        Me.Name = "aaids_monitor_downtime_setup"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "Asignacion de tiempo muerto"
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.te_codigo.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.Panel1.ResumeLayout(False)
+        Me.Panel1.PerformLayout()
+        Me.ResumeLayout(False)
+
+    End Sub
+    Friend WithEvents GridControl1 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView1 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents Btn_aceptar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents btn_asing As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents te_codigo As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents Timer1 As System.Windows.Forms.Timer
+    Friend WithEvents Panel1 As System.Windows.Forms.Panel
+    Friend WithEvents Label1 As System.Windows.Forms.Label
+End Class

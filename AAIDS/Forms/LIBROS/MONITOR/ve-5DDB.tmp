@@ -1,0 +1,712 @@
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class aaids_monitor_prod_vs_plan
+    Inherits DevExpress.XtraEditors.XtraForm
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        If disposing AndAlso components IsNot Nothing Then
+            components.Dispose()
+        End If
+        MyBase.Dispose(disposing)
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Dim XyDiagram1 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions1 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel1 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim PointOverlappingOptions1 As DevExpress.XtraCharts.PointOverlappingOptions = New DevExpress.XtraCharts.PointOverlappingOptions
+        Dim LineSeriesView1 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim Series2 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel2 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView2 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim PointSeriesLabel3 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView3 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim ChartTitle1 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Me.ChartControl1 = New DevExpress.XtraCharts.ChartControl
+        Me.XtraTabControl1 = New DevExpress.XtraTab.XtraTabControl
+        Me.XtraTabPage3 = New DevExpress.XtraTab.XtraTabPage
+        Me.Btn_plan_consultar = New DevExpress.XtraEditors.SimpleButton
+        Me.CB_plan_turno = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl9 = New DevExpress.XtraEditors.LabelControl
+        Me.Date_plan_ini = New DevExpress.XtraEditors.DateEdit
+        Me.LabelControl8 = New DevExpress.XtraEditors.LabelControl
+        Me.GridControl_plan = New DevExpress.XtraGrid.GridControl
+        Me.GridView_plan = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.XtraTabPage1 = New DevExpress.XtraTab.XtraTabPage
+        Me.Date_inicial = New DevExpress.XtraEditors.DateEdit
+        Me.Btn_consultar = New DevExpress.XtraEditors.SimpleButton
+        Me.Date_final = New DevExpress.XtraEditors.DateEdit
+        Me.LabelControl2 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl1 = New DevExpress.XtraEditors.LabelControl
+        Me.CB_turno = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl3 = New DevExpress.XtraEditors.LabelControl
+        Me.XtraTabPage2 = New DevExpress.XtraTab.XtraTabPage
+        Me.GridControl5 = New DevExpress.XtraGrid.GridControl
+        Me.GridView5 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GridControl4 = New DevExpress.XtraGrid.GridControl
+        Me.GridView4 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GridControl3 = New DevExpress.XtraGrid.GridControl
+        Me.GridView3 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.GridControl2 = New DevExpress.XtraGrid.GridControl
+        Me.GridView2 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.CB_sem_turno = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl7 = New DevExpress.XtraEditors.LabelControl
+        Me.LabelControl6 = New DevExpress.XtraEditors.LabelControl
+        Me.CB_año = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.Btn_sem_consultar = New DevExpress.XtraEditors.SimpleButton
+        Me.LabelControl4 = New DevExpress.XtraEditors.LabelControl
+        Me.CB_mes = New DevExpress.XtraEditors.ComboBoxEdit
+        Me.LabelControl5 = New DevExpress.XtraEditors.LabelControl
+        Me.TB_atraso = New DevExpress.XtraEditors.TextEdit
+        Me.GridControl1 = New DevExpress.XtraGrid.GridControl
+        Me.GridView1 = New DevExpress.XtraGrid.Views.Grid.GridView
+        Me.DateEdit1 = New DevExpress.XtraEditors.DateEdit
+        Me.LabelControl10 = New DevExpress.XtraEditors.LabelControl
+        CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointOverlappingOptions1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.XtraTabControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabControl1.SuspendLayout()
+        Me.XtraTabPage3.SuspendLayout()
+        CType(Me.CB_plan_turno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Date_plan_ini.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Date_plan_ini.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridControl_plan, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView_plan, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage1.SuspendLayout()
+        CType(Me.Date_inicial.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Date_inicial.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Date_final.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Date_final.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.XtraTabPage2.SuspendLayout()
+        CType(Me.GridControl5, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView5, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridControl4, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView4, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridControl3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridControl2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CB_sem_turno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CB_año.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CB_mes.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.TB_atraso.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DateEdit1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DateEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SuspendLayout()
+        '
+        'ChartControl1
+        '
+        Me.ChartControl1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        XyDiagram1.AxisX.Label.Staggered = True
+        XyDiagram1.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram1.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram1.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram1.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram1.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram1.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram1.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram1.AxisY.VisibleInPanesSerializable = "-1"
+        Me.ChartControl1.Diagram = XyDiagram1
+        Me.ChartControl1.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
+        RectangleGradientFillOptions1.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl1.FillStyle.Options = RectangleGradientFillOptions1
+        Me.ChartControl1.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
+        Me.ChartControl1.Location = New System.Drawing.Point(0, 28)
+        Me.ChartControl1.Name = "ChartControl1"
+        Me.ChartControl1.PaletteName = "Palette 1"
+        Me.ChartControl1.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
+        PointSeriesLabel1.LineVisible = True
+        PointOverlappingOptions1.Indent = 5
+        PointOverlappingOptions1.ResolveOverlapping = True
+        PointSeriesLabel1.OverlappingOptions = PointOverlappingOptions1
+        PointSeriesLabel1.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series1.Label = PointSeriesLabel1
+        Series1.Name = "Plan"
+        Series1.View = LineSeriesView1
+        PointSeriesLabel2.LineVisible = True
+        PointSeriesLabel2.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series2.Label = PointSeriesLabel2
+        Series2.Name = "Real"
+        Series2.View = LineSeriesView2
+        Me.ChartControl1.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series1, Series2}
+        PointSeriesLabel3.LineVisible = True
+        PointSeriesLabel3.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Me.ChartControl1.SeriesTemplate.Label = PointSeriesLabel3
+        Me.ChartControl1.SeriesTemplate.View = LineSeriesView3
+        Me.ChartControl1.Size = New System.Drawing.Size(1116, 563)
+        Me.ChartControl1.TabIndex = 0
+        ChartTitle1.Text = "Plan vs Produccion"
+        Me.ChartControl1.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle1})
+        '
+        'XtraTabControl1
+        '
+        Me.XtraTabControl1.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.XtraTabControl1.Location = New System.Drawing.Point(0, 0)
+        Me.XtraTabControl1.Name = "XtraTabControl1"
+        Me.XtraTabControl1.SelectedTabPage = Me.XtraTabPage3
+        Me.XtraTabControl1.Size = New System.Drawing.Size(802, 718)
+        Me.XtraTabControl1.TabIndex = 8
+        Me.XtraTabControl1.TabPages.AddRange(New DevExpress.XtraTab.XtraTabPage() {Me.XtraTabPage3, Me.XtraTabPage1, Me.XtraTabPage2})
+        '
+        'XtraTabPage3
+        '
+        Me.XtraTabPage3.Controls.Add(Me.DateEdit1)
+        Me.XtraTabPage3.Controls.Add(Me.LabelControl10)
+        Me.XtraTabPage3.Controls.Add(Me.Btn_plan_consultar)
+        Me.XtraTabPage3.Controls.Add(Me.CB_plan_turno)
+        Me.XtraTabPage3.Controls.Add(Me.LabelControl9)
+        Me.XtraTabPage3.Controls.Add(Me.Date_plan_ini)
+        Me.XtraTabPage3.Controls.Add(Me.LabelControl8)
+        Me.XtraTabPage3.Controls.Add(Me.GridControl_plan)
+        Me.XtraTabPage3.Name = "XtraTabPage3"
+        Me.XtraTabPage3.Size = New System.Drawing.Size(793, 687)
+        Me.XtraTabPage3.Text = "Plan"
+        '
+        'Btn_plan_consultar
+        '
+        Me.Btn_plan_consultar.Location = New System.Drawing.Point(616, 3)
+        Me.Btn_plan_consultar.Name = "Btn_plan_consultar"
+        Me.Btn_plan_consultar.Size = New System.Drawing.Size(107, 23)
+        Me.Btn_plan_consultar.TabIndex = 5
+        Me.Btn_plan_consultar.Text = "Consultar"
+        '
+        'CB_plan_turno
+        '
+        Me.CB_plan_turno.Location = New System.Drawing.Point(488, 3)
+        Me.CB_plan_turno.Name = "CB_plan_turno"
+        Me.CB_plan_turno.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_plan_turno.Properties.Items.AddRange(New Object() {"1", "2"})
+        Me.CB_plan_turno.Size = New System.Drawing.Size(100, 20)
+        Me.CB_plan_turno.TabIndex = 4
+        '
+        'LabelControl9
+        '
+        Me.LabelControl9.Location = New System.Drawing.Point(450, 6)
+        Me.LabelControl9.Name = "LabelControl9"
+        Me.LabelControl9.Size = New System.Drawing.Size(32, 13)
+        Me.LabelControl9.TabIndex = 3
+        Me.LabelControl9.Text = "Turno:"
+        '
+        'Date_plan_ini
+        '
+        Me.Date_plan_ini.EditValue = Nothing
+        Me.Date_plan_ini.Location = New System.Drawing.Point(100, 3)
+        Me.Date_plan_ini.Name = "Date_plan_ini"
+        Me.Date_plan_ini.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.Date_plan_ini.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.Date_plan_ini.Size = New System.Drawing.Size(114, 20)
+        Me.Date_plan_ini.TabIndex = 2
+        '
+        'LabelControl8
+        '
+        Me.LabelControl8.Location = New System.Drawing.Point(61, 6)
+        Me.LabelControl8.Name = "LabelControl8"
+        Me.LabelControl8.Size = New System.Drawing.Size(33, 13)
+        Me.LabelControl8.TabIndex = 1
+        Me.LabelControl8.Text = "Fecha:"
+        '
+        'GridControl_plan
+        '
+        Me.GridControl_plan.Location = New System.Drawing.Point(-3, 30)
+        Me.GridControl_plan.MainView = Me.GridView_plan
+        Me.GridControl_plan.Name = "GridControl_plan"
+        Me.GridControl_plan.Size = New System.Drawing.Size(796, 492)
+        Me.GridControl_plan.TabIndex = 0
+        Me.GridControl_plan.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView_plan})
+        '
+        'GridView_plan
+        '
+        Me.GridView_plan.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 11.0!, System.Drawing.FontStyle.Bold)
+        Me.GridView_plan.Appearance.Row.Options.UseFont = True
+        Me.GridView_plan.GridControl = Me.GridControl_plan
+        Me.GridView_plan.Name = "GridView_plan"
+        Me.GridView_plan.OptionsBehavior.Editable = False
+        Me.GridView_plan.OptionsCustomization.AllowFilter = False
+        Me.GridView_plan.OptionsCustomization.AllowGroup = False
+        Me.GridView_plan.OptionsCustomization.AllowSort = False
+        Me.GridView_plan.OptionsSelection.MultiSelect = True
+        Me.GridView_plan.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView_plan.OptionsView.ColumnAutoWidth = False
+        Me.GridView_plan.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView_plan.OptionsView.ShowGroupPanel = False
+        Me.GridView_plan.RowHeight = 30
+        '
+        'XtraTabPage1
+        '
+        Me.XtraTabPage1.Controls.Add(Me.Date_inicial)
+        Me.XtraTabPage1.Controls.Add(Me.Btn_consultar)
+        Me.XtraTabPage1.Controls.Add(Me.ChartControl1)
+        Me.XtraTabPage1.Controls.Add(Me.Date_final)
+        Me.XtraTabPage1.Controls.Add(Me.LabelControl2)
+        Me.XtraTabPage1.Controls.Add(Me.LabelControl1)
+        Me.XtraTabPage1.Controls.Add(Me.CB_turno)
+        Me.XtraTabPage1.Controls.Add(Me.LabelControl3)
+        Me.XtraTabPage1.Name = "XtraTabPage1"
+        Me.XtraTabPage1.Size = New System.Drawing.Size(793, 687)
+        Me.XtraTabPage1.Text = "Tendencia"
+        '
+        'Date_inicial
+        '
+        Me.Date_inicial.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.Date_inicial.EditValue = Nothing
+        Me.Date_inicial.Location = New System.Drawing.Point(344, 6)
+        Me.Date_inicial.Name = "Date_inicial"
+        Me.Date_inicial.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.Date_inicial.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.Date_inicial.Size = New System.Drawing.Size(100, 20)
+        Me.Date_inicial.TabIndex = 2
+        '
+        'Btn_consultar
+        '
+        Me.Btn_consultar.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.Btn_consultar.Location = New System.Drawing.Point(812, 3)
+        Me.Btn_consultar.Name = "Btn_consultar"
+        Me.Btn_consultar.Size = New System.Drawing.Size(75, 23)
+        Me.Btn_consultar.TabIndex = 5
+        Me.Btn_consultar.Text = "Consultar"
+        '
+        'Date_final
+        '
+        Me.Date_final.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.Date_final.EditValue = Nothing
+        Me.Date_final.Location = New System.Drawing.Point(536, 6)
+        Me.Date_final.Name = "Date_final"
+        Me.Date_final.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.Date_final.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.Date_final.Size = New System.Drawing.Size(100, 20)
+        Me.Date_final.TabIndex = 4
+        '
+        'LabelControl2
+        '
+        Me.LabelControl2.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl2.Appearance.BackColor = System.Drawing.Color.Transparent
+        Me.LabelControl2.Appearance.Options.UseBackColor = True
+        Me.LabelControl2.Location = New System.Drawing.Point(472, 9)
+        Me.LabelControl2.Name = "LabelControl2"
+        Me.LabelControl2.Size = New System.Drawing.Size(58, 13)
+        Me.LabelControl2.TabIndex = 3
+        Me.LabelControl2.Text = "Fecha Final:"
+        '
+        'LabelControl1
+        '
+        Me.LabelControl1.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl1.Appearance.BackColor = System.Drawing.Color.Transparent
+        Me.LabelControl1.Appearance.Options.UseBackColor = True
+        Me.LabelControl1.Location = New System.Drawing.Point(275, 9)
+        Me.LabelControl1.Name = "LabelControl1"
+        Me.LabelControl1.Size = New System.Drawing.Size(63, 13)
+        Me.LabelControl1.TabIndex = 1
+        Me.LabelControl1.Text = "Fecha Inicial:"
+        '
+        'CB_turno
+        '
+        Me.CB_turno.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.CB_turno.EditValue = "1"
+        Me.CB_turno.Location = New System.Drawing.Point(705, 6)
+        Me.CB_turno.Name = "CB_turno"
+        Me.CB_turno.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_turno.Properties.Items.AddRange(New Object() {"1", "2"})
+        Me.CB_turno.Size = New System.Drawing.Size(45, 20)
+        Me.CB_turno.TabIndex = 7
+        '
+        'LabelControl3
+        '
+        Me.LabelControl3.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl3.Appearance.BackColor = System.Drawing.Color.Transparent
+        Me.LabelControl3.Appearance.Options.UseBackColor = True
+        Me.LabelControl3.Location = New System.Drawing.Point(667, 9)
+        Me.LabelControl3.Name = "LabelControl3"
+        Me.LabelControl3.Size = New System.Drawing.Size(32, 13)
+        Me.LabelControl3.TabIndex = 6
+        Me.LabelControl3.Text = "Turno:"
+        '
+        'XtraTabPage2
+        '
+        Me.XtraTabPage2.Controls.Add(Me.GridControl5)
+        Me.XtraTabPage2.Controls.Add(Me.GridControl4)
+        Me.XtraTabPage2.Controls.Add(Me.GridControl3)
+        Me.XtraTabPage2.Controls.Add(Me.GridControl2)
+        Me.XtraTabPage2.Controls.Add(Me.CB_sem_turno)
+        Me.XtraTabPage2.Controls.Add(Me.LabelControl7)
+        Me.XtraTabPage2.Controls.Add(Me.LabelControl6)
+        Me.XtraTabPage2.Controls.Add(Me.CB_año)
+        Me.XtraTabPage2.Controls.Add(Me.Btn_sem_consultar)
+        Me.XtraTabPage2.Controls.Add(Me.LabelControl4)
+        Me.XtraTabPage2.Controls.Add(Me.CB_mes)
+        Me.XtraTabPage2.Controls.Add(Me.LabelControl5)
+        Me.XtraTabPage2.Controls.Add(Me.TB_atraso)
+        Me.XtraTabPage2.Controls.Add(Me.GridControl1)
+        Me.XtraTabPage2.Name = "XtraTabPage2"
+        Me.XtraTabPage2.Size = New System.Drawing.Size(793, 687)
+        Me.XtraTabPage2.Text = "Analisis Semanal"
+        '
+        'GridControl5
+        '
+        Me.GridControl5.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GridControl5.Location = New System.Drawing.Point(552, 247)
+        Me.GridControl5.MainView = Me.GridView5
+        Me.GridControl5.Name = "GridControl5"
+        Me.GridControl5.Size = New System.Drawing.Size(526, 216)
+        Me.GridControl5.TabIndex = 17
+        Me.GridControl5.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView5})
+        '
+        'GridView5
+        '
+        Me.GridView5.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView5.Appearance.Row.Options.UseFont = True
+        Me.GridView5.GridControl = Me.GridControl5
+        Me.GridView5.GroupPanelText = "Semana 5"
+        Me.GridView5.Name = "GridView5"
+        Me.GridView5.OptionsBehavior.Editable = False
+        Me.GridView5.OptionsCustomization.AllowFilter = False
+        Me.GridView5.OptionsCustomization.AllowGroup = False
+        Me.GridView5.OptionsCustomization.AllowRowSizing = True
+        Me.GridView5.OptionsCustomization.AllowSort = False
+        Me.GridView5.OptionsSelection.MultiSelect = True
+        Me.GridView5.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView5.OptionsView.ColumnAutoWidth = False
+        Me.GridView5.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView5.RowHeight = 28
+        '
+        'GridControl4
+        '
+        Me.GridControl4.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GridControl4.Location = New System.Drawing.Point(552, 25)
+        Me.GridControl4.MainView = Me.GridView4
+        Me.GridControl4.Name = "GridControl4"
+        Me.GridControl4.Size = New System.Drawing.Size(526, 216)
+        Me.GridControl4.TabIndex = 16
+        Me.GridControl4.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView4})
+        '
+        'GridView4
+        '
+        Me.GridView4.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView4.Appearance.Row.Options.UseFont = True
+        Me.GridView4.GridControl = Me.GridControl4
+        Me.GridView4.GroupPanelText = "Semana 4"
+        Me.GridView4.Name = "GridView4"
+        Me.GridView4.OptionsBehavior.Editable = False
+        Me.GridView4.OptionsCustomization.AllowFilter = False
+        Me.GridView4.OptionsCustomization.AllowGroup = False
+        Me.GridView4.OptionsCustomization.AllowRowSizing = True
+        Me.GridView4.OptionsCustomization.AllowSort = False
+        Me.GridView4.OptionsSelection.MultiSelect = True
+        Me.GridView4.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView4.OptionsView.ColumnAutoWidth = False
+        Me.GridView4.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView4.RowHeight = 28
+        '
+        'GridControl3
+        '
+        Me.GridControl3.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GridControl3.Location = New System.Drawing.Point(9, 465)
+        Me.GridControl3.MainView = Me.GridView3
+        Me.GridControl3.Name = "GridControl3"
+        Me.GridControl3.Size = New System.Drawing.Size(526, 216)
+        Me.GridControl3.TabIndex = 15
+        Me.GridControl3.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView3})
+        '
+        'GridView3
+        '
+        Me.GridView3.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView3.Appearance.Row.Options.UseFont = True
+        Me.GridView3.GridControl = Me.GridControl3
+        Me.GridView3.GroupPanelText = "Semana 3"
+        Me.GridView3.Name = "GridView3"
+        Me.GridView3.OptionsBehavior.Editable = False
+        Me.GridView3.OptionsCustomization.AllowFilter = False
+        Me.GridView3.OptionsCustomization.AllowGroup = False
+        Me.GridView3.OptionsCustomization.AllowRowSizing = True
+        Me.GridView3.OptionsCustomization.AllowSort = False
+        Me.GridView3.OptionsSelection.MultiSelect = True
+        Me.GridView3.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView3.OptionsView.ColumnAutoWidth = False
+        Me.GridView3.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView3.RowHeight = 25
+        '
+        'GridControl2
+        '
+        Me.GridControl2.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GridControl2.Location = New System.Drawing.Point(9, 247)
+        Me.GridControl2.MainView = Me.GridView2
+        Me.GridControl2.Name = "GridControl2"
+        Me.GridControl2.Size = New System.Drawing.Size(526, 216)
+        Me.GridControl2.TabIndex = 14
+        Me.GridControl2.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView2})
+        '
+        'GridView2
+        '
+        Me.GridView2.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView2.Appearance.Row.Options.UseFont = True
+        Me.GridView2.GridControl = Me.GridControl2
+        Me.GridView2.GroupPanelText = "Semana 2"
+        Me.GridView2.Name = "GridView2"
+        Me.GridView2.OptionsBehavior.Editable = False
+        Me.GridView2.OptionsCustomization.AllowFilter = False
+        Me.GridView2.OptionsCustomization.AllowGroup = False
+        Me.GridView2.OptionsCustomization.AllowRowSizing = True
+        Me.GridView2.OptionsCustomization.AllowSort = False
+        Me.GridView2.OptionsSelection.MultiSelect = True
+        Me.GridView2.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView2.OptionsView.ColumnAutoWidth = False
+        Me.GridView2.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView2.RowHeight = 25
+        '
+        'CB_sem_turno
+        '
+        Me.CB_sem_turno.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.CB_sem_turno.EditValue = "1"
+        Me.CB_sem_turno.Location = New System.Drawing.Point(590, 3)
+        Me.CB_sem_turno.Name = "CB_sem_turno"
+        Me.CB_sem_turno.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_sem_turno.Properties.Items.AddRange(New Object() {"1", "2"})
+        Me.CB_sem_turno.Size = New System.Drawing.Size(45, 20)
+        Me.CB_sem_turno.TabIndex = 13
+        '
+        'LabelControl7
+        '
+        Me.LabelControl7.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl7.Appearance.BackColor = System.Drawing.Color.Transparent
+        Me.LabelControl7.Appearance.Options.UseBackColor = True
+        Me.LabelControl7.Location = New System.Drawing.Point(552, 6)
+        Me.LabelControl7.Name = "LabelControl7"
+        Me.LabelControl7.Size = New System.Drawing.Size(32, 13)
+        Me.LabelControl7.TabIndex = 12
+        Me.LabelControl7.Text = "Turno:"
+        '
+        'LabelControl6
+        '
+        Me.LabelControl6.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl6.Location = New System.Drawing.Point(232, 6)
+        Me.LabelControl6.Name = "LabelControl6"
+        Me.LabelControl6.Size = New System.Drawing.Size(23, 13)
+        Me.LabelControl6.TabIndex = 10
+        Me.LabelControl6.Text = "Año:"
+        '
+        'CB_año
+        '
+        Me.CB_año.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.CB_año.EditValue = "2014"
+        Me.CB_año.Location = New System.Drawing.Point(261, 3)
+        Me.CB_año.Name = "CB_año"
+        Me.CB_año.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_año.Properties.Items.AddRange(New Object() {"2014", "2013"})
+        Me.CB_año.Size = New System.Drawing.Size(79, 20)
+        Me.CB_año.TabIndex = 11
+        '
+        'Btn_sem_consultar
+        '
+        Me.Btn_sem_consultar.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.Btn_sem_consultar.Location = New System.Drawing.Point(829, 0)
+        Me.Btn_sem_consultar.Name = "Btn_sem_consultar"
+        Me.Btn_sem_consultar.Size = New System.Drawing.Size(75, 23)
+        Me.Btn_sem_consultar.TabIndex = 9
+        Me.Btn_sem_consultar.Text = "Consultar"
+        '
+        'LabelControl4
+        '
+        Me.LabelControl4.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl4.Location = New System.Drawing.Point(385, 6)
+        Me.LabelControl4.Name = "LabelControl4"
+        Me.LabelControl4.Size = New System.Drawing.Size(23, 13)
+        Me.LabelControl4.TabIndex = 0
+        Me.LabelControl4.Text = "Mes:"
+        '
+        'CB_mes
+        '
+        Me.CB_mes.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.CB_mes.Location = New System.Drawing.Point(414, 3)
+        Me.CB_mes.Name = "CB_mes"
+        Me.CB_mes.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CB_mes.Properties.Items.AddRange(New Object() {"Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"})
+        Me.CB_mes.Size = New System.Drawing.Size(109, 20)
+        Me.CB_mes.TabIndex = 1
+        '
+        'LabelControl5
+        '
+        Me.LabelControl5.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.LabelControl5.Location = New System.Drawing.Point(657, 6)
+        Me.LabelControl5.Name = "LabelControl5"
+        Me.LabelControl5.Size = New System.Drawing.Size(36, 13)
+        Me.LabelControl5.TabIndex = 2
+        Me.LabelControl5.Text = "Atraso:"
+        '
+        'TB_atraso
+        '
+        Me.TB_atraso.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.TB_atraso.EditValue = "0"
+        Me.TB_atraso.Location = New System.Drawing.Point(699, 3)
+        Me.TB_atraso.Name = "TB_atraso"
+        Me.TB_atraso.Size = New System.Drawing.Size(78, 20)
+        Me.TB_atraso.TabIndex = 3
+        '
+        'GridControl1
+        '
+        Me.GridControl1.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.GridControl1.Location = New System.Drawing.Point(9, 25)
+        Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Name = "GridControl1"
+        Me.GridControl1.Size = New System.Drawing.Size(526, 216)
+        Me.GridControl1.TabIndex = 4
+        Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
+        '
+        'GridView1
+        '
+        Me.GridView1.Appearance.Row.Font = New System.Drawing.Font("Tahoma", 12.0!)
+        Me.GridView1.Appearance.Row.Options.UseFont = True
+        Me.GridView1.GridControl = Me.GridControl1
+        Me.GridView1.GroupPanelText = "Semana 1"
+        Me.GridView1.Name = "GridView1"
+        Me.GridView1.OptionsBehavior.Editable = False
+        Me.GridView1.OptionsCustomization.AllowFilter = False
+        Me.GridView1.OptionsCustomization.AllowGroup = False
+        Me.GridView1.OptionsCustomization.AllowRowSizing = True
+        Me.GridView1.OptionsCustomization.AllowSort = False
+        Me.GridView1.OptionsSelection.MultiSelect = True
+        Me.GridView1.OptionsSelection.MultiSelectMode = DevExpress.XtraGrid.Views.Grid.GridMultiSelectMode.CellSelect
+        Me.GridView1.OptionsView.ColumnAutoWidth = False
+        Me.GridView1.OptionsView.EnableAppearanceEvenRow = True
+        Me.GridView1.RowHeight = 25
+        '
+        'DateEdit1
+        '
+        Me.DateEdit1.EditValue = Nothing
+        Me.DateEdit1.Location = New System.Drawing.Point(298, 3)
+        Me.DateEdit1.Name = "DateEdit1"
+        Me.DateEdit1.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.DateEdit1.Properties.VistaTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton})
+        Me.DateEdit1.Size = New System.Drawing.Size(114, 20)
+        Me.DateEdit1.TabIndex = 7
+        '
+        'LabelControl10
+        '
+        Me.LabelControl10.Location = New System.Drawing.Point(259, 6)
+        Me.LabelControl10.Name = "LabelControl10"
+        Me.LabelControl10.Size = New System.Drawing.Size(33, 13)
+        Me.LabelControl10.TabIndex = 6
+        Me.LabelControl10.Text = "Fecha:"
+        '
+        'aaids_monitor_prod_vs_plan
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(802, 718)
+        Me.Controls.Add(Me.XtraTabControl1)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D
+        Me.MaximizeBox = False
+        Me.Name = "aaids_monitor_prod_vs_plan"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "AAIDS"
+        Me.WindowState = System.Windows.Forms.FormWindowState.Maximized
+        CType(XyDiagram1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointOverlappingOptions1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.XtraTabControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabControl1.ResumeLayout(False)
+        Me.XtraTabPage3.ResumeLayout(False)
+        Me.XtraTabPage3.PerformLayout()
+        CType(Me.CB_plan_turno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Date_plan_ini.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Date_plan_ini.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridControl_plan, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView_plan, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage1.ResumeLayout(False)
+        Me.XtraTabPage1.PerformLayout()
+        CType(Me.Date_inicial.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Date_inicial.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Date_final.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Date_final.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.XtraTabPage2.ResumeLayout(False)
+        Me.XtraTabPage2.PerformLayout()
+        CType(Me.GridControl5, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView5, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridControl4, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView4, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridControl3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridControl2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CB_sem_turno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CB_año.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CB_mes.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.TB_atraso.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GridView1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.DateEdit1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.DateEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.ResumeLayout(False)
+
+    End Sub
+    Friend WithEvents ChartControl1 As DevExpress.XtraCharts.ChartControl
+    Friend WithEvents XtraTabControl1 As DevExpress.XtraTab.XtraTabControl
+    Friend WithEvents XtraTabPage1 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents Btn_consultar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents CB_turno As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents LabelControl1 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents LabelControl3 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Date_inicial As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents LabelControl2 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Date_final As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents XtraTabPage2 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents GridControl1 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView1 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents TB_atraso As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents LabelControl5 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents CB_mes As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents LabelControl4 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents Btn_sem_consultar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents LabelControl6 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents CB_año As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents CB_sem_turno As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents LabelControl7 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GridControl4 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView4 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GridControl3 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView3 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GridControl2 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView2 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents GridControl5 As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView5 As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents XtraTabPage3 As DevExpress.XtraTab.XtraTabPage
+    Friend WithEvents LabelControl8 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents GridControl_plan As DevExpress.XtraGrid.GridControl
+    Friend WithEvents GridView_plan As DevExpress.XtraGrid.Views.Grid.GridView
+    Friend WithEvents Date_plan_ini As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents Btn_plan_consultar As DevExpress.XtraEditors.SimpleButton
+    Friend WithEvents CB_plan_turno As DevExpress.XtraEditors.ComboBoxEdit
+    Friend WithEvents LabelControl9 As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents DateEdit1 As DevExpress.XtraEditors.DateEdit
+    Friend WithEvents LabelControl10 As DevExpress.XtraEditors.LabelControl
+End Class

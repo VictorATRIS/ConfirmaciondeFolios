@@ -1,0 +1,75 @@
+Public Class aaids_monitor_attend_admin 
+
+    Private Sub aaids_monitor_attend_admin_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
+        Try
+            conexionERP = Configuration.ConfigurationManager.ConnectionStrings("ERP_cnn").ConnectionString
+            conexionTRESS = Configuration.ConfigurationManager.ConnectionStrings("TRESS_cnn").ConnectionString
+            CargaOperadores()
+            CargaEstaciones()
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Public Sub CargaOperadores()
+        Dim ds As New DataSet
+        sql = "select operator_no as NoEmpl, operator_nm as Nombre, station as Estacion, insertion as Ins from erp_aaids_operators where line = '" & _var_monitor_line & "'"
+        ds = Consulta_Datos(sql, conexionERP)
+        GridControl1.DataSource = ds.Tables(0)
+    End Sub
+
+    Public Sub CargaEstaciones()
+        Dim ds As New DataSet
+        sql = "select rtrim(ltrim(station)) as station from erp_aaids_stations order by station"
+        ds = Consulta_Datos(sql, conexionERP)
+        LookUp_estacion.Properties.DisplayMember = "station"
+        LookUp_estacion.Properties.DataSource = ds.Tables(0)
+    End Sub
+
+    Private Sub Btn_agregar_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Btn_agregar.Click
+        Dim nombre, inserta As String
+        Try
+            sql = "select * from erp_aaids_operators where operator_no = '" & TB_empleado.Text & "' and line = '" & _var_monitor_line & "'"
+            If Existe_Dato(sql, conexionERP) Then
+                DevExpress.XtraEditors.XtraMessageBox.Show("El operador ya ha sido dado de alta en la linea", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+                TB_empleado.Text = ""
+                Exit Sub
+            End If
+            sql = "select prettyname from erp_aaids_colabora where cb_codigo = '" & TB_empleado.Text & "'"
+            If Existe_Dato(sql, conexionERP) Then
+                nombre = Consulta_Dato(sql, conexionERP)
+                If Check_insercion.Checked Then
+                    inserta = "S"
+                Else
+                    inserta = "N"
+                End If
+                sql = "insert into erp_aaids_operators values('" & _var_monitor_line & "','" & TB_empleado.Text & "','" & nombre & "','" & LookUp_estacion.Text.Trim & "','" & CB_turno.Text.Trim & "','" & inserta & "')"
+                Executa_Query(sql, conexionERP)
+                CargaOperadores()
+                Check_insercion.Checked = False
+                TB_empleado.Text = ""
+                TB_empleado.Focus()
+            Else
+                DevExpress.XtraEditors.XtraMessageBox.Show("Operador no existe. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+                TB_empleado.Text = ""
+            End If
+
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Private Sub Btn_eliminar_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Btn_eliminar.Click
+        Dim cod_empl As String = GridView1.GetRowCellValue(GridView1.FocusedRowHandle, "NoEmpl").ToString.Trim
+        Try
+            If DevExpress.XtraEditors.XtraMessageBox.Show("Desea eliminar al empleado " & cod_empl, "AAIDS", MessageBoxButtons.YesNo, MessageBoxIcon.Question) = Windows.Forms.DialogResult.Yes Then
+                sql = "delete erp_aaids_operators where operator_no = '" & cod_empl & "' and line = '" & _var_monitor_line & "'"
+                Executa_Query(sql, conexionERP)
+                CargaOperadores()
+                DevExpress.XtraEditors.XtraMessageBox.Show("Registro actualizado", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            End If
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+End Class
