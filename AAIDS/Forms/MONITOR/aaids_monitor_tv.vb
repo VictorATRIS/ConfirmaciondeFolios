@@ -210,7 +210,7 @@ Public Class aaids_monitor_tv
                 BarButtonItem9.Visibility = DevExpress.XtraBars.BarItemVisibility.Never
             End If
 
-            If Existe_Dato("select * FROM            ERP_AAIDS_SETTINGS where parametro = 'GraficosTodos' and valor = 'Nf'", conexionERP) Then
+            If Existe_Dato("select * FROM            ERP_AAIDS_SETTINGS where parametro = 'GraficosTodos' and valor = 'N'", conexionERP) Then
                 BarCheckItem1.Visibility = DevExpress.XtraBars.BarItemVisibility.Never
                 BarCheckItem2.Visibility = DevExpress.XtraBars.BarItemVisibility.Never
             End If

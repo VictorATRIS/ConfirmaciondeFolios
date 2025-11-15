@@ -232,22 +232,22 @@
     <Compile Include="Forms\LIBROS\CONTRAMEDIDAS\aaids_monitor_comments.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_downtime.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_comments_downtime.Designer.vb">
       <DependentUpon>aaids_monitor_comments_downtime.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_downtime.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_comments_downtime.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_confirm_folios.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_confirm_folios.Designer.vb">
       <DependentUpon>aaids_monitor_confirm_folios.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_confirm_folios.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_confirm_folios.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_lockline_dtl.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_lockline_dtl.Designer.vb">
       <DependentUpon>aaids_monitor_lockline_dtl.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_lockline_dtl.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_lockline_dtl.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\LIBROS\CONTRAMEDIDAS\aaids_monitor_seguimiento_contramedidas.Designer.vb">
@@ -298,28 +298,28 @@
     <Compile Include="Forms\LIBROS\uc_menu.vb">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_report.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_comments_report.Designer.vb">
       <DependentUpon>aaids_monitor_comments_report.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_report.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_comments_report.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_analysis.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_analysis.Designer.vb">
       <DependentUpon>aaids_monitor_downtime_analysis.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_analysis.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_analysis.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_formt_abnormal.designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_formt_abnormal.designer.vb">
       <DependentUpon>aaids_monitor_formt_abnormal.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_formt_abnormal.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_formt_abnormal.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_special_reg.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_skill_special_reg.Designer.vb">
       <DependentUpon>aaids_monitor_skill_special_reg.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_special_reg.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_skill_special_reg.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\QA\aaids_monitor_picas.Designer.vb">
@@ -334,58 +334,58 @@
     <Compile Include="Forms\QA\frm_critica.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_change_line.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_change_line.Designer.vb">
       <DependentUpon>aaids_monitor_change_line.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_change_line.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_change_line.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defects.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defects.Designer.vb">
       <DependentUpon>aaids_monitor_defects.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defects.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defects.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defects_dtl.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defects_dtl.Designer.vb">
       <DependentUpon>aaids_monitor_defects_dtl.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defects_dtl.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defects_dtl.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defect_day.Designer.vb">
       <DependentUpon>aaids_monitor_defect_day.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defect_day.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day_img.designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defect_day_img.designer.vb">
       <DependentUpon>aaids_monitor_defect_day_img.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day_img.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_defect_day_img.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_im.designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_im.designer.vb">
       <DependentUpon>aaids_monitor_im.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_im.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_im.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues.Designer.vb">
       <DependentUpon>aaids_monitor_issues.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_countermeasure.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues_countermeasure.Designer.vb">
       <DependentUpon>aaids_monitor_issues_countermeasure.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_countermeasure.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues_countermeasure.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_layout.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_layout.Designer.vb">
       <DependentUpon>aaids_monitor_layout.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_layout.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_layout.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\LAYOUT\aaids_monitor_layout_preview.Designer.vb">
@@ -400,28 +400,28 @@
     <Compile Include="Forms\LAYOUT\aaids_monitor_layout_line.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_production_dtl.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_production_dtl.Designer.vb">
       <DependentUpon>aaids_monitor_production_dtl.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_production_dtl.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_production_dtl.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_productivity.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_productivity.Designer.vb">
       <DependentUpon>aaids_monitor_productivity.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_productivity.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_productivity.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_hour.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_prod_hour.Designer.vb">
       <DependentUpon>aaids_monitor_prod_hour.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_hour.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_prod_hour.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_vs_plan.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_prod_vs_plan.Designer.vb">
       <DependentUpon>aaids_monitor_prod_vs_plan.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_vs_plan.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_prod_vs_plan.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\CHECKLIST\aaids_monitor_puntos_checklist.Designer.vb">
@@ -430,46 +430,46 @@
     <Compile Include="Forms\CHECKLIST\aaids_monitor_puntos_checklist.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_set_target_by_hour.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_set_target_by_hour.Designer.vb">
       <DependentUpon>aaids_monitor_set_target_by_hour.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_set_target_by_hour.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_set_target_by_hour.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_practices.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_skill_practices.Designer.vb">
       <DependentUpon>aaids_monitor_skill_practices.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_practices.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_skill_practices.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_standards.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_standards.Designer.vb">
       <DependentUpon>aaids_monitor_standards.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_standards.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_standards.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_tv.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_tv.Designer.vb">
       <DependentUpon>aaids_monitor_tv.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_tv.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_tv.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_login.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues_login.Designer.vb">
       <DependentUpon>aaids_monitor_issues_login.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_login.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_issues_login.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_unlock_line.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_unlock_line.Designer.vb">
       <DependentUpon>aaids_monitor_unlock_line.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_unlock_line.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_unlock_line.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_users.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_users.Designer.vb">
       <DependentUpon>aaids_monitor_users.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_users.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_users.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\CHECKLIST\frm_clave.Designer.vb">
@@ -485,52 +485,52 @@
       <DependentUpon>aaids_main.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor.Designer.vb">
       <DependentUpon>aaids_monitor.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_absences.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_absences.Designer.vb">
       <DependentUpon>aaids_monitor_absences.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_absences.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_absences.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_change_points.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_change_points.Designer.vb">
       <DependentUpon>aaids_monitor_change_points.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_change_points.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_change_points.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime.Designer.vb">
       <DependentUpon>aaids_monitor_downtime.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_detail.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_detail.Designer.vb">
       <DependentUpon>aaids_monitor_downtime_detail.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_detail.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_detail.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_reasons.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_reasons.Designer.vb">
       <DependentUpon>aaids_monitor_downtime_reasons.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_reasons.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_reasons.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_setup.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_setup.Designer.vb">
       <DependentUpon>aaids_monitor_downtime_setup.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_setup.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_downtime_setup.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_set_goals.Designer.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_set_goals.Designer.vb">
       <DependentUpon>aaids_monitor_set_goals.vb</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LIBROS\MONITOR\aaids_monitor_set_goals.vb">
+    <Compile Include="Forms\MONITOR\aaids_monitor_set_goals.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\ASSEMBLY\aaids_production.Designer.vb">
@@ -749,15 +749,15 @@
       <DependentUpon>aaids_monitor_comments.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_downtime.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_comments_downtime.resx">
       <DependentUpon>aaids_monitor_comments_downtime.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_confirm_folios.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_confirm_folios.resx">
       <DependentUpon>aaids_monitor_confirm_folios.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_lockline_dtl.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_lockline_dtl.resx">
       <DependentUpon>aaids_monitor_lockline_dtl.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -793,19 +793,19 @@
       <DependentUpon>uc_menu.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_comments_report.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_comments_report.resx">
       <DependentUpon>aaids_monitor_comments_report.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_analysis.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_downtime_analysis.resx">
       <DependentUpon>aaids_monitor_downtime_analysis.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_formt_abnormal.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_formt_abnormal.resx">
       <DependentUpon>aaids_monitor_formt_abnormal.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_special_reg.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_skill_special_reg.resx">
       <DependentUpon>aaids_monitor_skill_special_reg.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -817,39 +817,39 @@
       <DependentUpon>frm_critica.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_change_line.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_change_line.resx">
       <DependentUpon>aaids_monitor_change_line.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_defects.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_defects.resx">
       <DependentUpon>aaids_monitor_defects.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_defects_dtl.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_defects_dtl.resx">
       <DependentUpon>aaids_monitor_defects_dtl.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_defect_day.resx">
       <DependentUpon>aaids_monitor_defect_day.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_defect_day_img.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_defect_day_img.resx">
       <DependentUpon>aaids_monitor_defect_day_img.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_im.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_im.resx">
       <DependentUpon>aaids_monitor_im.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_issues.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_issues.resx">
       <DependentUpon>aaids_monitor_issues.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_countermeasure.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_issues_countermeasure.resx">
       <DependentUpon>aaids_monitor_issues_countermeasure.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_layout.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_layout.resx">
       <DependentUpon>aaids_monitor_layout.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -861,19 +861,19 @@
       <DependentUpon>aaids_monitor_layout_line.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_production_dtl.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_production_dtl.resx">
       <DependentUpon>aaids_monitor_production_dtl.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_productivity.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_productivity.resx">
       <DependentUpon>aaids_monitor_productivity.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_hour.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_prod_hour.resx">
       <DependentUpon>aaids_monitor_prod_hour.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_prod_vs_plan.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_prod_vs_plan.resx">
       <DependentUpon>aaids_monitor_prod_vs_plan.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -881,31 +881,31 @@
       <DependentUpon>aaids_monitor_puntos_checklist.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_set_target_by_hour.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_set_target_by_hour.resx">
       <DependentUpon>aaids_monitor_set_target_by_hour.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_skill_practices.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_skill_practices.resx">
       <DependentUpon>aaids_monitor_skill_practices.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_standards.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_standards.resx">
       <DependentUpon>aaids_monitor_standards.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_tv.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_tv.resx">
       <DependentUpon>aaids_monitor_tv.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_issues_login.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_issues_login.resx">
       <DependentUpon>aaids_monitor_issues_login.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_unlock_line.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_unlock_line.resx">
       <DependentUpon>aaids_monitor_unlock_line.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_users.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_users.resx">
       <DependentUpon>aaids_monitor_users.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
@@ -917,35 +917,35 @@
       <DependentUpon>aaids_main.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor.resx">
       <DependentUpon>aaids_monitor.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_absences.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_absences.resx">
       <DependentUpon>aaids_monitor_absences.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_change_points.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_change_points.resx">
       <DependentUpon>aaids_monitor_change_points.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_downtime.resx">
       <DependentUpon>aaids_monitor_downtime.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_detail.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_downtime_detail.resx">
       <DependentUpon>aaids_monitor_downtime_detail.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_reasons.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_downtime_reasons.resx">
       <DependentUpon>aaids_monitor_downtime_reasons.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_downtime_setup.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_downtime_setup.resx">
       <DependentUpon>aaids_monitor_downtime_setup.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LIBROS\MONITOR\aaids_monitor_set_goals.resx">
+    <EmbeddedResource Include="Forms\MONITOR\aaids_monitor_set_goals.resx">
       <DependentUpon>aaids_monitor_set_goals.vb</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>

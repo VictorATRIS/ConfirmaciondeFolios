@@ -889,9 +889,47 @@ Public Class aaids_monitor_im
     End Sub
 
     Private Sub XtraTabControl2_SelectedPageChanged(ByVal sender As System.Object, ByVal e As DevExpress.XtraTab.TabPageChangedEventArgs) Handles XtraTabControl2.SelectedPageChanged
+        Dim HoraActual As DateTime
         Try
 
             pnl_admin.Visible = True
+
+            If XtraTabControl2.SelectedTabPageIndex = 4 Then
+
+                HoraActual = Consulta_Dato("select getdate()", conexionERP)
+
+                If HoraActual.Hour = 16 Then
+                    If HoraActual.Minute < 30 Then
+                        lbl_turnAct.Text = "1"
+                    Else
+                        lbl_turnAct.Text = "2"
+                    End If
+                Else
+                    If HoraActual.Hour > 15 Then
+                        lbl_turnAct.Text = "2"
+                    Else
+                        If HoraActual.Hour = 6 Then
+                            If HoraActual.Minute < 30 Then
+                                lbl_turnAct.Text = "2"
+                            Else
+                                lbl_turnAct.Text = "1"
+                            End If
+                        Else
+                            If HoraActual.Hour < 6 Then
+                                lbl_turnAct.Text = "2"
+                            Else
+                                lbl_turnAct.Text = "1"
+
+                            End If
+                        End If
+                    End If
+
+                End If
+
+
+            End If
+
+
 
             If XtraTabControl2.SelectedTabPageIndex = 0 Then
                 TB_reloj.Text = ""
@@ -912,7 +950,7 @@ Public Class aaids_monitor_im
                 te_eNoReloj.Enabled = False
 
                 te_meLider.Focus()
-            
+
             End If
 
 
@@ -2399,9 +2437,7 @@ Public Class aaids_monitor_im
         Dim ds As DataSet
         Try
             btn_dGuardar.Enabled = False
-            sql = "select * from ERP_AAIDS_OPERATORS A LEFT JOIN ERP_AAIDS_CHANGE_POINTS_CERTIF B ON A.Line = B.line " & _
-            " AND A.Station = B.Station AND A.Operator_no = B.Operator_ant AND B.Operator_nm = 'Trabajar sin estacion' AND B.Date = '" & FechaServer.ToShortDateString & "'" & _
-            " where A.station like '" & lu_dEstacion.Text & "%' and A.line = '" & _Cod_Linea_Seleccionada & "' and A.shift = '" & Det_Turno & "' AND B.line IS NULL  "
+            sql = "SP_AAIDS_CARGA_OPERADORES_ESCANEO_DYNALISTENER '" & FechaServer.ToShortDateString & "','" & _Cod_Linea_Seleccionada & "' , '" & lu_dEstacion.Text.Trim & "' ,'" & lbl_turnAct.Text & "'  "
             ds = Consulta_Datos(sql, conexionERP)
             If ds.Tables(0).Rows.Count > 0 Then
                 lbl_dTotal.Text = ds.Tables(0).Rows.Count
@@ -2421,16 +2457,26 @@ Public Class aaids_monitor_im
 
     Private Sub ConsultaEscaneosDynaHoy()
         Dim ds As DataSet
-        Dim HoraInicioRpt As String
+        Dim HoraInicioRpt, FinRpt As String
         Try
-            If Det_Turno = 1 Then
-                HoraInicioRpt = "06"
+            If lbl_turnAct.Text = "1" Then
+                HoraInicioRpt = FechaServer.ToShortDateString & " 06:30:00" 'PRIMER TURNO
+                FinRpt = FechaServer.ToShortDateString & " 16:30:00" 'PRIMER TURNO
             Else
-                HoraInicioRpt = "16"
+                If Now.Hour > 15 Then 'SEGUNDO TURNO MISMO DIA
+                    HoraInicioRpt = FechaServer.ToShortDateString & " 16:30:00" 'PRIMER TURNO
+                    FinRpt = FechaServer.AddDays(1).ToShortDateString & " 06:30:00" 'PRIMER TURNO
+
+                Else 'SEGUNDO TURNO SIGUIENTE DIA
+                    HoraInicioRpt = FechaServer.AddDays(-1).ToShortDateString & " 16:30:00" 'PRIMER TURNO
+                    FinRpt = FechaServer.ToShortDateString & " 06:30:00" 'PRIMER TURNO
+
+                End If
+
             End If
-            sql = " select estatus,rtrim( Station) Estacion,Operator Operador, Operator_nm NombreOp, convert(varchar(20),crtd_datetime,120) Fecha  " & _
+            sql = " select Shift Turno, estatus,rtrim( Station) Estacion,Operator Operador, Operator_nm NombreOp, convert(varchar(20),crtd_datetime,120) Fecha  " & _
             " from ERP_AAIDS_STATIONS_DYNALISTENER_DTL where line_c = '" & _Cod_Linea_Seleccionada & _
-            "' and crtd_Datetime > '" & FechaServer.ToShortDateString & " " & HoraInicioRpt & ":00:00' and station like '" & lu_dEstacion.Text & "%' and estatus >= 0  order by fecha"
+            "' and crtd_Datetime between '" & HoraInicioRpt & "' and '" & FinRpt & "' and station like '" & lu_dEstacion.Text & "%' and estatus >= 0  order by fecha"
 
 
 

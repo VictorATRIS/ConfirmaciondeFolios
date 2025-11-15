@@ -196,6 +196,8 @@ Partial Class aaids_monitor_im
         Me.RB_2T = New System.Windows.Forms.RadioButton
         Me.RB_1T = New System.Windows.Forms.RadioButton
         Me.XtraTabPage11 = New DevExpress.XtraTab.XtraTabPage
+        Me.lbl_turnAct = New DevExpress.XtraEditors.LabelControl
+        Me.lbl_turnoActual = New DevExpress.XtraEditors.LabelControl
         Me.GroupControl10 = New DevExpress.XtraEditors.GroupControl
         Me.GroupControl11 = New DevExpress.XtraEditors.GroupControl
         Me.gc_Dyna = New DevExpress.XtraGrid.GridControl
@@ -2197,10 +2199,34 @@ Partial Class aaids_monitor_im
         '
         'XtraTabPage11
         '
+        Me.XtraTabPage11.Controls.Add(Me.lbl_turnAct)
+        Me.XtraTabPage11.Controls.Add(Me.lbl_turnoActual)
         Me.XtraTabPage11.Controls.Add(Me.GroupControl10)
         Me.XtraTabPage11.Name = "XtraTabPage11"
         Me.XtraTabPage11.Size = New System.Drawing.Size(1341, 721)
         Me.XtraTabPage11.Text = "Escaneo gafete Dynalistener"
+        '
+        'lbl_turnAct
+        '
+        Me.lbl_turnAct.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.lbl_turnAct.Appearance.Font = New System.Drawing.Font("Tahoma", 20.25!, System.Drawing.FontStyle.Bold)
+        Me.lbl_turnAct.Appearance.Options.UseFont = True
+        Me.lbl_turnAct.Location = New System.Drawing.Point(1035, 17)
+        Me.lbl_turnAct.Name = "lbl_turnAct"
+        Me.lbl_turnAct.Size = New System.Drawing.Size(17, 33)
+        Me.lbl_turnAct.TabIndex = 11
+        Me.lbl_turnAct.Text = "1"
+        '
+        'lbl_turnoActual
+        '
+        Me.lbl_turnoActual.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.lbl_turnoActual.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbl_turnoActual.Appearance.Options.UseFont = True
+        Me.lbl_turnoActual.Location = New System.Drawing.Point(880, 27)
+        Me.lbl_turnoActual.Name = "lbl_turnoActual"
+        Me.lbl_turnoActual.Size = New System.Drawing.Size(127, 23)
+        Me.lbl_turnoActual.TabIndex = 10
+        Me.lbl_turnoActual.Text = "Turno actual:"
         '
         'GroupControl10
         '
@@ -2533,6 +2559,7 @@ Partial Class aaids_monitor_im
         Me.GroupControl6.ResumeLayout(False)
         Me.GroupControl6.PerformLayout()
         Me.XtraTabPage11.ResumeLayout(False)
+        Me.XtraTabPage11.PerformLayout()
         CType(Me.GroupControl10, System.ComponentModel.ISupportInitialize).EndInit()
         Me.GroupControl10.ResumeLayout(False)
         Me.GroupControl10.PerformLayout()
@@ -2738,4 +2765,6 @@ Partial Class aaids_monitor_im
     Friend WithEvents pnl_admin As System.Windows.Forms.Panel
     Friend WithEvents LabelControl31 As DevExpress.XtraEditors.LabelControl
     Friend WithEvents te_clave_admin As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents lbl_turnAct As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents lbl_turnoActual As DevExpress.XtraEditors.LabelControl
 End Class
