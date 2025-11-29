@@ -28,7 +28,7 @@ Public Class aaids_monitor_production_dtl
 
             _FechaActual = Consulta_Dato("select getdate()", conexionERP)
 
-            If _FechaActual.Hour < 7 And hora_ini Then 'turno 2 siguiente dia
+            If _FechaActual.Hour < 7 Then 'turno 2 siguiente dia
                 _FechaInicio = _FechaActual.AddDays(-1)
             Else
 

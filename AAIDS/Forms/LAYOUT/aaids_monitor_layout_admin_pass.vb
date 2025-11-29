@@ -25,6 +25,9 @@ Public Class aaids_monitor_layout_admin_pass
                     sql = "select user_id from ERP_AAIDS_USERS where  pass = '" & te_Pass.Text & "' AND USER_LEVEL =0 "
                 Case 5
                     sql = "select user_id from ERP_AAIDS_USERS where  pass = '" & te_Pass.Text & "' AND USER_LEVEL =0 "
+                Case 20
+                    sql = "select user_id from ERP_AAIDS_USERS where  pass = '" & te_Pass.Text & "' AND USER_LEVEL =30 "
+
                 Case 100, 101
                     sql = "select user_id from ERP_AAIDS_USERS where  pass = '" & te_Pass.Text & "' AND USER_LEVEL =100 "
 
@@ -62,6 +65,11 @@ Public Class aaids_monitor_layout_admin_pass
                     forma.ShowDialog()
 
                 End If
+                If NoForm = 20 Then
+                    Dim forma As New aaids_monitor_set_target_by_hour
+                    forma.ShowDialog()
+                End If
+
                 If NoForm = 100 Then ' para administrar metas
                     Dim forma As New aaids_monitor_elimina_anormalidades
                     var_adm_usr_abnormal = usuario

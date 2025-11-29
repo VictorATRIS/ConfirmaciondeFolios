@@ -1506,46 +1506,71 @@ Public Class aaids_monitor_tv
     End Sub
 
     Private Sub ProdPorNoParte()
-        Dim F1 As DateTime
-        Dim F2 As DateTime
-        Dim FRpt = de_FRpt.DateTime
-        If rb_Turno1.Checked Then
-            F1 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 7, 0, 0)
-            F2 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 16, 59, 59)
-        Else
-            F1 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 17, 0, 0)
-            FRpt = FRpt.AddDays(1)
-            F2 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 6, 59, 59)
+        Try
+            Dim F1 As DateTime
+            Dim F2 As DateTime
+            Dim FRpt = de_FRpt.DateTime
+            If rb_Turno1.Checked Then
+                F1 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 7, 0, 0)
+                F2 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 16, 59, 59)
+            Else
+                F1 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 17, 0, 0)
+                FRpt = FRpt.AddDays(1)
+                F2 = New DateTime(FRpt.Year, FRpt.Month, FRpt.Day, 6, 59, 59)
 
-        End If
+            End If
 
-        If _var_monitor_line_BK <> "N" And _var_monitor_line_BK <> "" Then
-            sql = "select product_no, count(prodlbl_no) as Piezas from insp_res where line_c = '" & _var_monitor_line_BK & _
-          "' and insp_dt between '" & F1 & "' and '" & F2 & "' and  wrkproc_c = '" & _var_monitor_station_BK & "' group by product_no, wrkproc_c"
-        Else
-            sql = "select product_no, count(prodlbl_no) as Piezas        from insp_res where line_c = '" & _var_monitor_line & _
-                     "' and insp_dt between '" & F1 & "' and '" & F2 & "' and caselbl_no is not null group by product_no"
-        End If
+            If _var_monitor_line_BK <> "N" And _var_monitor_line_BK <> "" Then
+                sql = "select product_no, count(prodlbl_no) as Piezas from insp_res where line_c = '" & _var_monitor_line_BK & _
+              "' and insp_dt between '" & F1 & "' and '" & F2 & "' and  wrkproc_c = '" & _var_monitor_station_BK & "' group by product_no, wrkproc_c"
+            Else
+                sql = "select product_no, count(prodlbl_no) as Piezas        from insp_res where line_c = '" & _var_monitor_line & _
+                         "' and insp_dt between '" & F1 & "' and '" & F2 & "' and caselbl_no is not null group by product_no"
+            End If
 
 
-        Dim ds As DataSet
-        If conexionGACS <> "" And _var_monitor_line <> "" Then
-            ds = Consulta_Datos(sql, conexionGACS) ' conexionERP)  atrgacs.gacs_db.dbo.
-            GC_Produccion.DataSource = ds.Tables(0)
-        End If
+            Dim ds As DataSet
+            If conexionGACS <> "" And _var_monitor_line <> "" Then
+                ds = Consulta_Datos(sql, conexionGACS) ' conexionERP)  atrgacs.gacs_db.dbo.
+                GC_Produccion.DataSource = ds.Tables(0)
+            End If
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+
+
     End Sub
 
     Private Sub DateEdit1_EditValueChanged(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles de_FRpt.EditValueChanged
-        ProdPorNoParte()
+        Try
+            ProdPorNoParte()
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+
 
     End Sub
 
     Private Sub rb_Turno2_CheckedChanged(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles rb_Turno2.CheckedChanged
-        ProdPorNoParte()
+        Try
+            ProdPorNoParte()
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+
     End Sub
 
     Private Sub aaids_monitor_tv_Activated(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Activated
-        ActualizaAsistencia()
+        Try
+            ActualizaAsistencia()
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+
     End Sub
 
     Private Sub BarButtonItem5_ItemClick(ByVal sender As System.Object, ByVal e As DevExpress.XtraBars.ItemClickEventArgs) Handles BarButtonItem5.ItemClick
@@ -1561,8 +1586,12 @@ Public Class aaids_monitor_tv
     End Sub
 
     Private Sub BarButtonItem7_ItemClick(ByVal sender As System.Object, ByVal e As DevExpress.XtraBars.ItemClickEventArgs) Handles BarButtonItem7.ItemClick
-        Dim forma As New aaids_monitor_set_target_by_hour
-        forma.Show()
+       
+
+        Dim forma As New aaids_monitor_layout_admin_pass(20, _var_monitor_line)
+        _var_flag_form = False
+        forma.ShowDialog()
+
     End Sub
 
     Private Sub CambiarLinea()
