@@ -21,6 +21,19 @@ Public Class uc_anormalidades
         End Try
     End Sub
 
+    Public Sub consultaDepartamentos()
+        Try
+            sql = "SELECT RTRIM(Department) Dpto FROM ERP_ABNORMALITY_DPTS"
+            If Existe_Dato(sql, conexionERP) Then
+                cb_dpto.Properties.Items.Clear()
+                Carga_ComboDX(cb_dpto, sql, conexionERP)
+
+            End If
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
     Public Sub consultaContramedida()
         Dim ds As DataSet
         Try
@@ -115,6 +128,7 @@ Public Class uc_anormalidades
 
             de1.Text = Date.Today.AddDays(-1)
             de2.Text = Date.Today
+            consultaDepartamentos()
             Timer1.Start()
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)

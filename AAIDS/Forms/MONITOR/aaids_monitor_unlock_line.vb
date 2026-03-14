@@ -84,7 +84,8 @@ Public Class aaids_monitor_unlock_line
 
     Private Sub Consulta_Defectos_Pend()
         Try
-            sql = String.Format("select * from ERP_QA_ASEG_REINSPECTION_DEFECTREPORT where line_c = '{0}' and status = '1' and datediff(hh, crtd_datetime,  getdate()) > 23   ", Linea_seleccionada)
+            '' sql = String.Format("select * from ERP_QA_ASEG_REINSPECTION_DEFECTREPORT where line_c = '{0}' and status = '1' and datediff(hh, crtd_datetime,  getdate()) > 23   ", Linea_seleccionada)
+            sql = " [SP_AAIDS_BLOQUEO_DEFECTOS_REINSPECCION_PENDIENTES] '" & Linea_seleccionada & "'  "
             Dim ds As DataSet
             ds = Consulta_Datos(sql, conexionERP)
 

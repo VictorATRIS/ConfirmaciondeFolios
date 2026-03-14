@@ -93,7 +93,12 @@ Public Class aaids_monitor_tv
                 Close()
                 Exit Sub
             End If
-            lbl_rev.Text = "Rev. " & _RevisionSISTEMA
+            If _RevisionPrueba = 1 Then
+                lbl_rev.Text = "**Pruebas** Rev. " & _RevisionSISTEMA
+                Lbl_linea_nm.BackColor = Color.Orange
+            Else
+                lbl_rev.Text = "Rev. " & _RevisionSISTEMA
+            End If
 
             _turno = DeterminaTurno()
             _Fecha_Hora_Actual = Consulta_Dato("select getdate()", conexionERP)
