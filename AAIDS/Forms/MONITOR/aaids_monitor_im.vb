@@ -533,12 +533,15 @@ Public Class aaids_monitor_im
             ValidaFoto()
             Det_Turno = Determina_Turno_IM()
 
-            _var_monitor_Server_dt = Consulta_Dato("SELECT GETDATE()", conexionERP)
-            FechaServer = _var_monitor_Server_dt
 
-            If FechaServer.Hour < 6 Then
+            _var_monitor_Server_dt = Consulta_Dato("SELECT GETDATE()", conexionERP) ' obtenemos la fecha actual
+            FechaServer = _var_monitor_Server_dt 'la asignamos a una variable que esta activa mientras el form este abierto
+
+            If FechaServer.Hour < 6 Then  ' si la hora actual es menor a las 6 AM, la fecha se le quita un dia 
                 FechaServer = FechaServer.AddDays(-1)
             End If
+            lbl_fechaTurno.Text = FechaServer.ToShortDateString
+
             mETODOPTOC = False
             ' conexionTRESS = Configuration.ConfigurationManager.ConnectionStrings("TRESS_cnn").ConnectionString
 
@@ -563,7 +566,7 @@ Public Class aaids_monitor_im
                     SerialPort1.Open()
                 Catch ex As Exception
                     DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message & " No se podra realizar el metodo de insercion", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
-                    XtraTabControl2.TabPages(1).PageEnabled = False
+                    ' XtraTabControl2.TabPages(1).PageEnabled = False
                 End Try
             End If
 
@@ -2390,34 +2393,39 @@ Public Class aaids_monitor_im
     Private Sub Dobleclick_Falta(ByVal sender As System.Object, ByVal e As System.EventArgs)
 
         Dim PictureBoxX As PictureBox = DirectCast(sender, PictureBox)
+        Try
+            Dim NoRelojSeleccionado = PictureBoxX.Name.Split("-")(0)
+            Dim Estacion_sel = PictureBoxX.Name.Split("-")(1)
+            _var_monitor_ChangeP = NoRelojSeleccionado
 
-        Dim NoRelojSeleccionado = PictureBoxX.Name.Split("-")(0)
-        Dim Estacion_sel = PictureBoxX.Name.Split("-")(1)
-        _var_monitor_ChangeP = NoRelojSeleccionado
+            Dim forma As New aaids_monitor_absence_rpt()
+            forma.ShowDialog()
 
-        Dim forma As New aaids_monitor_absence_rpt()
-        forma.ShowDialog()
-
-
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
     End Sub
 
 
     Private Sub Consulta_faltas()
+        Try
+            sql = "SP_AAIDS_MONITOR_CHANGE_POINTS_ABSENCE '" & _Cod_Linea_Seleccionada & "', '" & FechaServer.ToShortDateString & "','" & Det_Turno & "'"
 
-        sql = "SP_AAIDS_MONITOR_CHANGE_POINTS_ABSENCE '" & _Cod_Linea_Seleccionada & "', '" & FechaServer.ToShortDateString & "','" & Det_Turno & "'"
+            pan_Listado.Controls.Clear()
 
-        pan_Listado.Controls.Clear()
+            Dim Column = 5
+            ren = 5
 
-        Dim Column = 5
-        ren = 5
+            Dim ds As DataSet
 
-        Dim ds As DataSet
-
-        ds = Consulta_Datos(sql, conexionERP)
-        For i = 0 To ds.Tables(0).Rows.Count - 1
-            AgregarIcono(ds.Tables(0).Rows(i)("Station").ToString.Trim, Column, ds.Tables(0).Rows(i)("Operator_no"), ds.Tables(0).Rows(i)("IM_BLOB"))
-            Column = Column + 75
-        Next
+            ds = Consulta_Datos(sql, conexionERP)
+            For i = 0 To ds.Tables(0).Rows.Count - 1
+                AgregarIcono(ds.Tables(0).Rows(i)("Station").ToString.Trim, Column, ds.Tables(0).Rows(i)("Operator_no"), ds.Tables(0).Rows(i)("IM_BLOB"))
+                Column = Column + 75
+            Next
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
     End Sub
 
     Private Sub AgregarPuntoDeCambioToolStripMenuItem_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles AgregarPuntoDeCambioToolStripMenuItem.Click
@@ -2460,18 +2468,18 @@ Public Class aaids_monitor_im
         Dim HoraInicioRpt, FinRpt As String
         Try
             If lbl_turnAct.Text = "1" Then
-                HoraInicioRpt = FechaServer.ToShortDateString & " 06:30:00" 'PRIMER TURNO
+                HoraInicioRpt = FechaServer.ToShortDateString & " 06:29:00" 'PRIMER TURNO
                 FinRpt = FechaServer.ToShortDateString & " 16:30:00" 'PRIMER TURNO
             Else
-                If Now.Hour > 15 Then 'SEGUNDO TURNO MISMO DIA
-                    HoraInicioRpt = FechaServer.ToShortDateString & " 16:30:00" 'PRIMER TURNO
-                    FinRpt = FechaServer.AddDays(1).ToShortDateString & " 06:30:00" 'PRIMER TURNO
+                ' If Now.Hour > 15 Then 'SEGUNDO TURNO MISMO DIA
+                HoraInicioRpt = FechaServer.ToShortDateString & " 16:30:00" 'PRIMER TURNO
+                FinRpt = FechaServer.AddDays(1).ToShortDateString & " 06:59:00" 'PRIMER TURNO
 
-                Else 'SEGUNDO TURNO SIGUIENTE DIA
-                    HoraInicioRpt = FechaServer.AddDays(-1).ToShortDateString & " 16:30:00" 'PRIMER TURNO
-                    FinRpt = FechaServer.ToShortDateString & " 06:30:00" 'PRIMER TURNO
+                'Else 'SEGUNDO TURNO SIGUIENTE DIA
+                '    HoraInicioRpt = FechaServer.AddDays(-1).ToShortDateString & " 16:30:00" 'PRIMER TURNO
+                '    FinRpt = FechaServer.ToShortDateString & " 06:30:00" 'PRIMER TURNO
 
-                End If
+                'End If
 
             End If
             sql = " select Shift Turno, estatus,rtrim( Station) Estacion,Operator Operador, Operator_nm NombreOp, convert(varchar(20),crtd_datetime,120) Fecha  " & _

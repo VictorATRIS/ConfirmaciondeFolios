@@ -45,7 +45,11 @@ Partial Class aaids_monitor_unlock_line
         Me.lbl_rojos = New DevExpress.XtraEditors.LabelControl
         Me.btn_Actualizar = New DevExpress.XtraEditors.SimpleButton
         Me.SimpleButton1 = New DevExpress.XtraEditors.SimpleButton
+        Me.te_pass = New DevExpress.XtraEditors.TextEdit
+        Me.lbl_descAnalisis = New DevExpress.XtraEditors.LabelControl
+        Me.lbl_analisisPend = New DevExpress.XtraEditors.LabelControl
         CType(Me.lu_linea.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.te_pass.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'LabelControl_titulo
@@ -147,6 +151,7 @@ Partial Class aaids_monitor_unlock_line
         Me.lu_linea.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 20.0!)
         Me.lu_linea.Properties.Appearance.Options.UseFont = True
         Me.lu_linea.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.lu_linea.Properties.DropDownRows = 15
         Me.lu_linea.Properties.NullText = ""
         Me.lu_linea.Size = New System.Drawing.Size(611, 39)
         Me.lu_linea.TabIndex = 12
@@ -176,7 +181,8 @@ Partial Class aaids_monitor_unlock_line
         Me.LBL_BLOQ.Name = "LBL_BLOQ"
         Me.LBL_BLOQ.Size = New System.Drawing.Size(860, 72)
         Me.LBL_BLOQ.TabIndex = 14
-        Me.LBL_BLOQ.Text = "*Linea bloqueada por puntos de cambio, defectos o tiempo " & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "muerto sin asignar "
+        Me.LBL_BLOQ.Text = "*Linea bloqueada por puntos de cambio, defectos o tiempo " & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "muerto sin asignar, me" & _
+            "todos o tarjetas "
         Me.LBL_BLOQ.Visible = False
         '
         'lbl_Tiempos
@@ -408,11 +414,54 @@ Partial Class aaids_monitor_unlock_line
         Me.SimpleButton1.Appearance.Font = New System.Drawing.Font("Tahoma", 16.25!)
         Me.SimpleButton1.Appearance.Options.UseFont = True
         Me.SimpleButton1.Image = CType(resources.GetObject("SimpleButton1.Image"), System.Drawing.Image)
-        Me.SimpleButton1.Location = New System.Drawing.Point(625, 597)
+        Me.SimpleButton1.Location = New System.Drawing.Point(625, 614)
         Me.SimpleButton1.Name = "SimpleButton1"
-        Me.SimpleButton1.Size = New System.Drawing.Size(251, 61)
+        Me.SimpleButton1.Size = New System.Drawing.Size(251, 44)
         Me.SimpleButton1.TabIndex = 6
         Me.SimpleButton1.Text = "Desbloquear linea"
+        '
+        'te_pass
+        '
+        Me.te_pass.Location = New System.Drawing.Point(459, 626)
+        Me.te_pass.Name = "te_pass"
+        Me.te_pass.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.te_pass.Properties.Appearance.Options.UseFont = True
+        Me.te_pass.Properties.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
+        Me.te_pass.Size = New System.Drawing.Size(160, 29)
+        Me.te_pass.TabIndex = 43
+        Me.te_pass.ToolTip = "Clave IS"
+        Me.te_pass.Visible = False
+        '
+        'lbl_descAnalisis
+        '
+        Me.lbl_descAnalisis.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom), System.Windows.Forms.AnchorStyles)
+        Me.lbl_descAnalisis.Appearance.Font = New System.Drawing.Font("Tahoma", 20.0!, System.Drawing.FontStyle.Bold)
+        Me.lbl_descAnalisis.Appearance.Options.UseFont = True
+        Me.lbl_descAnalisis.Appearance.Options.UseTextOptions = True
+        Me.lbl_descAnalisis.Appearance.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Top
+        Me.lbl_descAnalisis.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
+        Me.lbl_descAnalisis.Location = New System.Drawing.Point(15, 543)
+        Me.lbl_descAnalisis.Name = "lbl_descAnalisis"
+        Me.lbl_descAnalisis.Size = New System.Drawing.Size(694, 42)
+        Me.lbl_descAnalisis.TabIndex = 45
+        Me.lbl_descAnalisis.Text = "Analisis de incumplimiento Tiempo Muerto/IPD:"
+        '
+        'lbl_analisisPend
+        '
+        Me.lbl_analisisPend.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom), System.Windows.Forms.AnchorStyles)
+        Me.lbl_analisisPend.Appearance.Font = New System.Drawing.Font("Tahoma", 28.0!, System.Drawing.FontStyle.Bold)
+        Me.lbl_analisisPend.Appearance.ForeColor = System.Drawing.Color.Black
+        Me.lbl_analisisPend.Appearance.Options.UseFont = True
+        Me.lbl_analisisPend.Appearance.Options.UseForeColor = True
+        Me.lbl_analisisPend.Appearance.Options.UseTextOptions = True
+        Me.lbl_analisisPend.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center
+        Me.lbl_analisisPend.Appearance.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Top
+        Me.lbl_analisisPend.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
+        Me.lbl_analisisPend.Location = New System.Drawing.Point(715, 533)
+        Me.lbl_analisisPend.Name = "lbl_analisisPend"
+        Me.lbl_analisisPend.Size = New System.Drawing.Size(80, 40)
+        Me.lbl_analisisPend.TabIndex = 44
+        Me.lbl_analisisPend.Text = "0"
         '
         'aaids_monitor_unlock_line
         '
@@ -421,6 +470,9 @@ Partial Class aaids_monitor_unlock_line
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(890, 670)
+        Me.Controls.Add(Me.lbl_descAnalisis)
+        Me.Controls.Add(Me.lbl_analisisPend)
+        Me.Controls.Add(Me.te_pass)
         Me.Controls.Add(Me.lbl_rojos_dtl)
         Me.Controls.Add(Me.lbl_rojos)
         Me.Controls.Add(Me.LabelControl9)
@@ -452,6 +504,7 @@ Partial Class aaids_monitor_unlock_line
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "AAIDS - Desbloquear linea"
         CType(Me.lu_linea.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.te_pass.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 
     End Sub
@@ -480,4 +533,7 @@ Partial Class aaids_monitor_unlock_line
     Friend WithEvents btn_Actualizar As DevExpress.XtraEditors.SimpleButton
     Friend WithEvents lbl_rojos_dtl As DevExpress.XtraEditors.LabelControl
     Friend WithEvents lbl_rojos As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents te_pass As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents lbl_descAnalisis As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents lbl_analisisPend As DevExpress.XtraEditors.LabelControl
 End Class

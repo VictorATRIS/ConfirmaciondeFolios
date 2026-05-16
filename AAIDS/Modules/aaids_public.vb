@@ -1,7 +1,7 @@
 ﻿Module aaids_public
     Public sql, conexionERP, conexionGACS, conexionPlanta As String
 
-    Public _RevisionSISTEMA As String = "26.03" '
+    Public _RevisionSISTEMA As String = "26.04" '
     Public _RevisionPrueba As Integer = 0
 
 
