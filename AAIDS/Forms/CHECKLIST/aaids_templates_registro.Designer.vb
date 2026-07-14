@@ -20,7 +20,7 @@ Partial Class aaids_templates_registro
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container
-        Dim ConditionValidationRule1 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
+        Dim ConditionValidationRule2 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Me.P1 = New System.Windows.Forms.Panel
         Me.GroupControl4 = New DevExpress.XtraEditors.GroupControl
         Me.lbl_nombre = New System.Windows.Forms.Label
@@ -135,7 +135,6 @@ Partial Class aaids_templates_registro
         Me.pnlCont.Controls.Add(Me.lblTablero)
         Me.pnlCont.Controls.Add(Me.btn_limpia)
         Me.pnlCont.Controls.Add(Me.btn_guarda)
-        Me.pnlCont.Dock = System.Windows.Forms.DockStyle.Fill
         Me.pnlCont.Location = New System.Drawing.Point(0, 0)
         Me.pnlCont.Name = "pnlCont"
         Me.pnlCont.Size = New System.Drawing.Size(1350, 729)
@@ -151,9 +150,9 @@ Partial Class aaids_templates_registro
         Me.cbx_Ubicacion.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.cbx_Ubicacion.Size = New System.Drawing.Size(265, 34)
         Me.cbx_Ubicacion.TabIndex = 83
-        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule1.ErrorText = "Capture la ubicacion"
-        Me.DxValidationProvider1.SetValidationRule(Me.cbx_Ubicacion, ConditionValidationRule1)
+        ConditionValidationRule2.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule2.ErrorText = "Capture la ubicacion"
+        Me.DxValidationProvider1.SetValidationRule(Me.cbx_Ubicacion, ConditionValidationRule2)
         '
         'LabelControl3
         '

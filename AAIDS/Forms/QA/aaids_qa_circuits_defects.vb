@@ -53,21 +53,21 @@ Public Class aaids_qa_circuits_defects
                 Exit Sub
             End If
             sql = "select * from ERP_AAIDS_QA_CIRCUITS_DEFECT where kanban ='" & te_tadif.Text.Substring(0, 8) & "' and tadif_no ='" & Convert.ToInt16(te_tadif.Text.Substring(8, 3)) & "'  "
-            If Not Existe_Dato(sql, conexionERP) Then
-                If DxValidationProvider1.Validate Then
-                    sql = "insert into ERP_AAIDS_QA_CIRCUITS_DEFECT values ('" & _var_monitor_line & "','" & te_estacion.Text & "','" & _
-                     turno & "','" & te_tadif.Text.Substring(0, 8) & "','" & Convert.ToInt16(te_tadif.Text.Substring(8, 3)) & "','" & te_cant.Text & "','" & lu_clasif.Text.Trim & "',getdate()) "
-                    Executa_Query(sql, conexionERP)
-                    te_estacion.Text = ""
-                    te_tadif.Text = ""
-                    te_cant.Text = ""
-                    lu_clasif.EditValue = Nothing
-                    ConsultaRegistrosDia(de_fecha.Text)
-                    te_estacion.Focus()
-                End If
-            Else
-                DevExpress.XtraEditors.XtraMessageBox.Show("Ya se habia registrado este tadif", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            'If Not Existe_Dato(sql, conexionERP) Then
+            If DxValidationProvider1.Validate Then
+                sql = "insert into ERP_AAIDS_QA_CIRCUITS_DEFECT values ('" & _var_monitor_line & "','" & te_estacion.Text & "','" & _
+                 turno & "','" & te_tadif.Text.Substring(0, 8) & "','" & Convert.ToInt16(te_tadif.Text.Substring(8, 3)) & "','" & te_cant.Text & "','" & lu_clasif.Text.Trim & "',getdate()) "
+                Executa_Query(sql, conexionERP)
+                te_estacion.Text = ""
+                te_tadif.Text = ""
+                te_cant.Text = ""
+                lu_clasif.EditValue = Nothing
+                ConsultaRegistrosDia(de_fecha.Text)
+                te_estacion.Focus()
             End If
+            'Else
+            '   DevExpress.XtraEditors.XtraMessageBox.Show("Ya se habia registrado este tadif", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            'End If
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
