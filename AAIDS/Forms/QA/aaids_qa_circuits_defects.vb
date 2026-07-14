@@ -21,7 +21,7 @@ Public Class aaids_qa_circuits_defects
         Dim ds As DataSet
         Try
             If de_fecha.Text <> "" Then
-                sql = "Select station Estacion,shift Turno,Kanban,Tadif_No,Qty,clasification Tipo,convert(varchar(16),crtd_Datetime,120) FechaRegistro from ERP_AAIDS_QA_CIRCUITS_DEFECT where line_c='" & _var_monitor_line & "' and crtd_datetime between '" & fecha & "' and '" & fecha.AddDays(1) & "'"
+                sql = "Select station Estacion,shift Turno,Kanban,Tadif_No,Qty,clasification Tipo,convert(varchar(19),crtd_Datetime,120) FechaRegistro from ERP_AAIDS_QA_CIRCUITS_DEFECT where line_c='" & _var_monitor_line & "' and crtd_datetime between '" & fecha & "' and '" & fecha.AddDays(1) & "'"
 
                 ds = Consulta_Datos(sql, conexionERP)
                 gc_a.DataSource = ds.Tables(0)

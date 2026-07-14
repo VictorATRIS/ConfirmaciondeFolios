@@ -475,7 +475,7 @@ Public Class aaids_monitor_unlock_line
             FechaProd = Consulta_Dato("select getdate()", conexionERP)
             CargaLineas()
 
-           
+            LabelControl_titulo.Text = "Modulo para desbloqueo de linea (T" & _TurnoBloq.ToString & ")"
 
             If FechaProd.Hour < 7 Then
                 FechaProd = FechaProd.AddDays(-1)

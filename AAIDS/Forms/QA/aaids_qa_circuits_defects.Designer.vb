@@ -20,10 +20,10 @@ Partial Class aaids_qa_circuits_defects
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container
+        Dim ConditionValidationRule1 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
+        Dim ConditionValidationRule2 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Dim ConditionValidationRule3 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Dim ConditionValidationRule4 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
-        Dim ConditionValidationRule5 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
-        Dim ConditionValidationRule1 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Me.GroupControl6 = New DevExpress.XtraEditors.GroupControl
         Me.LabelControl3 = New DevExpress.XtraEditors.LabelControl
         Me.te_cant = New DevExpress.XtraEditors.TextEdit
@@ -68,9 +68,9 @@ Partial Class aaids_qa_circuits_defects
         '
         'GroupControl6
         '
+        Me.GroupControl6.Controls.Add(Me.Panel1)
         Me.GroupControl6.Controls.Add(Me.LabelControl3)
         Me.GroupControl6.Controls.Add(Me.te_cant)
-        Me.GroupControl6.Controls.Add(Me.Panel1)
         Me.GroupControl6.Controls.Add(Me.LabelControl1)
         Me.GroupControl6.Controls.Add(Me.te_linea)
         Me.GroupControl6.Controls.Add(Me.te_estacion)
@@ -109,9 +109,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_cant.Properties.MaxLength = 2
         Me.te_cant.Size = New System.Drawing.Size(48, 25)
         Me.te_cant.TabIndex = 48
-        ConditionValidationRule3.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule3.ErrorText = "Escanee el tadif"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_cant, ConditionValidationRule3)
+        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule1.ErrorText = "Escanee el tadif"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_cant, ConditionValidationRule1)
         '
         'Panel1
         '
@@ -172,9 +172,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_estacion.Properties.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
         Me.te_estacion.Size = New System.Drawing.Size(238, 25)
         Me.te_estacion.TabIndex = 0
-        ConditionValidationRule4.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule4.ErrorText = "Escanee la tarjeta"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_estacion, ConditionValidationRule4)
+        ConditionValidationRule2.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule2.ErrorText = "Escanee la tarjeta"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_estacion, ConditionValidationRule2)
         '
         'btn_guardar
         '
@@ -195,9 +195,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_tadif.Properties.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
         Me.te_tadif.Size = New System.Drawing.Size(143, 25)
         Me.te_tadif.TabIndex = 1
-        ConditionValidationRule5.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule5.ErrorText = "Escanee el tadif"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_tadif, ConditionValidationRule5)
+        ConditionValidationRule3.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule3.ErrorText = "Escanee el tadif"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_tadif, ConditionValidationRule3)
         '
         'LabelControl18
         '
@@ -232,9 +232,9 @@ Partial Class aaids_qa_circuits_defects
         Me.lu_clasif.Properties.NullText = ""
         Me.lu_clasif.Size = New System.Drawing.Size(238, 25)
         Me.lu_clasif.TabIndex = 2
-        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule1.ErrorText = "Seleccione"
-        Me.DxValidationProvider1.SetValidationRule(Me.lu_clasif, ConditionValidationRule1)
+        ConditionValidationRule4.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule4.ErrorText = "Seleccione"
+        Me.DxValidationProvider1.SetValidationRule(Me.lu_clasif, ConditionValidationRule4)
         '
         'LabelControl20
         '

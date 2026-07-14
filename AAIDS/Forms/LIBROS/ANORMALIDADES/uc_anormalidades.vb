@@ -523,12 +523,24 @@ Public Class uc_anormalidades
         Try
             Folio = gv_anormalidades.GetRowCellValue(gv_anormalidades.FocusedRowHandle, "Folio")
             sql = "select * from OTHERS_ABNORMALITIES_RECORD where confirmacion <> '' and folio = '" & Folio & "'"
+
+            If dtp_fechaCierre.Text = "" Then
+                DevExpress.XtraEditors.XtraMessageBox.Show("Seleccione una fecha", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                dtp_fechaCierre.Focus()
+                Exit Sub
+            End If
+            If txt_cierre.Text = "" Then
+                DevExpress.XtraEditors.XtraMessageBox.Show("Capture quien realiza la confirmacion", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                txt_cierre.Focus()
+                Exit Sub
+            End If
+
             If Existe_Dato(sql, conexionERP) Then
                 sql = "Update OTHERS_ABNORMALITIES_RECORD set ConfirmQA = '" & txt_cierre.Text.Trim & "', Confirm_datetime = '" & dtp_fechaCierre.Text.Trim & "' where Folio = '" & Folio & "'"
                 Executa_Query(sql, conexionERP)
                 DevExpress.XtraEditors.XtraMessageBox.Show("Anormalidad Cerrada", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Information)
                 txt_contra.Text = ""
-                dtp_fechaCierre.Text = ""
+                'dtp_fechaCierre.Text = ""
                 txt_cierre.Text = ""
 
                 gpc_Contramedida.Visible = False
