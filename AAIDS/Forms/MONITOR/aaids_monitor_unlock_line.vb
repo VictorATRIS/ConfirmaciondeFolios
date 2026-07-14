@@ -31,6 +31,7 @@ Public Class aaids_monitor_unlock_line
     Private Sub Consulta_Puntos_Cambio_pend()
         Try
             Dim turno As String
+            lbl_pts_Cambio.Text = "0"
 
             If FechaProd.Hour > 6 And FechaProd.Hour < 16 Then
                 turno = "1"
@@ -57,6 +58,7 @@ Public Class aaids_monitor_unlock_line
     Private Sub Consulta_Practica_WP050_Pend()
         Try
             Dim turno As String
+            lbl_tarjetas.Text = "0"
 
             If FechaProd.Hour > 6 And FechaProd.Hour < 16 Then
                 turno = "1"
@@ -84,7 +86,9 @@ Public Class aaids_monitor_unlock_line
 
     Private Sub Consulta_Defectos_Pend()
         Try
-            sql = String.Format("select * from ERP_QA_ASEG_REINSPECTION_DEFECTREPORT where line_c = '{0}' and status = '1' and datediff(hh, crtd_datetime,  getdate()) > 23   ", Linea_seleccionada)
+            '' sql = String.Format("select * from ERP_QA_ASEG_REINSPECTION_DEFECTREPORT where line_c = '{0}' and status = '1' and datediff(hh, crtd_datetime,  getdate()) > 23   ", Linea_seleccionada)
+            lbl_dfct.Text = "0"
+            sql = " [SP_AAIDS_BLOQUEO_DEFECTOS_REINSPECCION_PENDIENTES] '" & Linea_seleccionada & "'  "
             Dim ds As DataSet
             ds = Consulta_Datos(sql, conexionERP)
 
@@ -105,16 +109,17 @@ Public Class aaids_monitor_unlock_line
     Private Sub Consulta_TiemposMuertos_Pend()
         Try
 
+            lbl_Tiempos.Text = "0"
 
             If _TurnoBloq = "1" Then
-                sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                 "and department = '' and down_time_start between convert(char(15), getdate(), 101) + ' 07:00' and convert(char(15), getdate(), 101) + ' 16:59' order by crtd_datetime"
             Else
                 If FechaProd.Hour > 16 Then ' segundo turno despues de las 5pm
-                    sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                    sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                     " and department = '' and down_time_start between convert(char(15), getdate(), 101) + ' 16:59' and convert(char(15), dateadd(dd, 1, getdate()), 101) + ' 02:30' order by crtd_datetime"
                 Else 'segundo turno al dia siguiente 1 o 2 am
-                    sql = "select '' Estacion,  '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                    sql = "select '' Estacion,  '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                     " and department = '' and down_time_start between convert(char(15), dateadd(dd, -1, getdate()), 101) + ' 16:59' and convert(char(15), getdate(), 101) + ' 02:30' order by crtd_datetime"
                 End If
             End If
@@ -138,6 +143,7 @@ Public Class aaids_monitor_unlock_line
     Private Sub Consulta_Checklist_Pend()
         Try
             If BloqCheckList = "S" Then
+                lbl_cheklist.Text = "0"
 
                 If _TurnoBloq = "1" Then
                     sql = "SP_AAIDS_CHECKLIST_PENDIENTES_POR_LINEA '" & Linea_seleccionada & "','" & FechaProd & "','1' "
@@ -171,13 +177,14 @@ Public Class aaids_monitor_unlock_line
     End Sub
 
     Private Sub Consulta_tarjetas_Pend()
-        Dim ds As DataSet
         Try
+            lbl_tarjetas.Text = "0"
             If _BloqueoTarjetas = "S" Then
+                Dim dsT As DataSet
                 sql = "SP_AAIDS_BLOQUEO_TARJETAS_PENDIENTES_POR_LINEA '" & Linea_seleccionada & "','" & _TurnoBloq & "' "
-                ds = Consulta_Datos(sql, conexionERP)
-                If ds.Tables(0).Rows.Count > 0 Then
-                    lbl_tarjetas.Text = ds.Tables(0).Rows.Count
+                dsT = Consulta_Datos(sql, conexionERP)
+                If dsT.Tables(0).Rows.Count > 0 Then
+                    lbl_tarjetas.Text = dsT.Tables(0).Rows.Count
                     lbl_tarjetas.ForeColor = Color.Red
                 Else
                     lbl_tarjetas.Text = "0"
@@ -198,6 +205,7 @@ Public Class aaids_monitor_unlock_line
         Dim dsInserciones, dsEncintes As DataSet
         Try
             If _BloqueoEncintes = "S" Then
+                lbl_encintes.Text = "0"
                 sql = "SP_AAIDS_BLOQUEO_ENCINTES_PENDIENTES_POR_LINEA '" & Linea_seleccionada & "','" & _TurnoBloq & "'"
                 dsEncintes = Consulta_Datos(sql, conexionERP)
                 If dsEncintes.Tables(0).Rows.Count > 0 Then
@@ -214,6 +222,7 @@ Public Class aaids_monitor_unlock_line
             End If
 
             If _BloqueoInserciones = "S" Then
+                lbl_inserciones.Text = "0"
                 sql = "SP_AAIDS_BLOQUEO_INSERCIONES_PENDIENTES_POR_LINEA '" & Linea_seleccionada & "','" & _TurnoBloq & "'"
                 dsInserciones = Consulta_Datos(sql, conexionERP)
                 If dsInserciones.Tables(0).Rows.Count > 0 Then
@@ -237,6 +246,7 @@ Public Class aaids_monitor_unlock_line
         Dim dsInserciones As DataSet
         Try
             If _BloqueoRojos = "S" Then
+                lbl_rojos.Text = "0"
                 sql = "SP_AAIDS_BLOQUEO_CONTRAMEDIDAS_PENDIENTES_POR_LINEA '" & Linea_seleccionada & "','" & _TurnoBloq & "'"
                 dsInserciones = Consulta_Datos(sql, conexionERP)
                 If dsInserciones.Tables(0).Rows.Count > 0 Then
@@ -261,57 +271,88 @@ Public Class aaids_monitor_unlock_line
         End Try
     End Sub
 
+    Private Sub Consulta_AnalisisWeb_pendientes()
+        Dim dsw As DataSet
+        Try
+
+            lbl_analisisPend.Text = "0"
+            sql = "PROC_AAIDS_BLOQUEO_ANALISIS_PENDIENTES_LINEA '" & Linea_seleccionada & "','" & FechaProd.ToShortDateString & "','" & _TurnoBloq & "'"
+            dsw = Consulta_Datos(sql, conexionERP)
+            If dsw.Tables(0).Rows.Count > 0 Then
+                lbl_analisisPend.Text = dsw.Tables(0).Rows.Count
+                lbl_analisisPend.ForeColor = Color.Red
+            Else
+                lbl_analisisPend.Text = "0"
+                lbl_analisisPend.ForeColor = Color.Green
+
+            End If
+
+
+           
+        Catch ex As Exception
+            Throw New Exception(ex.Message)
+        End Try
+    End Sub
 
 
     Private Sub SimpleButton1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles SimpleButton1.Click
         Dim ds As New DataSet
         Try
-            If lbl_dfct.Text <> "0" Then
-                DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene una notificacion de rechazo pendiente. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                Exit Sub
-            End If
-
-            If lbl_pts_Cambio.Text <> "0" Then
-                DevExpress.XtraEditors.XtraMessageBox.Show("Aun no se completa la formacion de la linea. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                Exit Sub
-            End If
-
-            If lbl_Tiempos.Text <> "0" Then
-                DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene una tiempos muertos sin asignar." & vbCrLf & "Deberá asignarlos para poder desbloquear", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                Exit Sub
-            End If
-
-            If BloqCheckList = "S" Then
-                If lbl_cheklist.Text <> "0" Then
-                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene checklist pendientes de registrar." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                    Exit Sub
-                End If
-            End If
-
-            If _BloqueoTarjetas = "S" Then
-                If lbl_tarjetas.Text <> "0" Then
-                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene tarjetas de rechazo sin liberar." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                    Exit Sub
-                End If
-            End If
-
-            If _BloqueoInserciones = "S" Then
-                If lbl_inserciones.Text <> "0" Then
-                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene inserciones pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            If SimpleButton1.Text = "Desbloquear linea" Then
+                
+                If lbl_dfct.Text <> "0" Then
+                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene una notificacion de rechazo pendiente. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                     Exit Sub
                 End If
 
-                If lbl_encintes.Text <> "0" Then
-                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene encintes pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                If lbl_pts_Cambio.Text <> "0" Then
+                    DevExpress.XtraEditors.XtraMessageBox.Show("Aun no se completa la formacion de la linea. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                     Exit Sub
                 End If
-            End If
 
-            If _BloqueoRojos = "S" Then
-                If lbl_rojos.Text <> "0" Then
-                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene contramedidas de produccion pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                If lbl_Tiempos.Text <> "0" Then
+                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene una tiempos muertos sin asignar." & vbCrLf & "Deberá asignarlos para poder desbloquear", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                     Exit Sub
                 End If
+
+                If BloqCheckList = "S" Then
+                    If lbl_cheklist.Text <> "0" Then
+                        DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene checklist pendientes de registrar." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        Exit Sub
+                    End If
+                End If
+
+                If _BloqueoTarjetas = "S" Then
+                    If lbl_tarjetas.Text <> "0" Then
+                        DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene tarjetas de rechazo sin liberar." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        Exit Sub
+                    End If
+                End If
+
+                If _BloqueoInserciones = "S" Then
+                    If lbl_inserciones.Text <> "0" Then
+                        DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene inserciones pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        Exit Sub
+                    End If
+
+                    If lbl_encintes.Text <> "0" Then
+                        DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene encintes pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        Exit Sub
+                    End If
+                End If
+
+                If _BloqueoRojos = "S" Then
+                    If lbl_rojos.Text <> "0" Then
+                        DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene contramedidas de produccion pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        Exit Sub
+                    End If
+                End If
+
+                If lbl_analisisPend.Text <> "0" And lbl_analisisPend.Visible Then ' agregado Abril 2026 
+                    DevExpress.XtraEditors.XtraMessageBox.Show("La linea tiene analisis de Tiempo Muerto o IPD pendientes." & vbCrLf & "Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                    Exit Sub
+                End If
+
             End If
 
             sql = "SP_OTHERS_DEFECT_ACTIVA_LINEA '" & Linea_seleccionada & "'"
@@ -434,7 +475,7 @@ Public Class aaids_monitor_unlock_line
             FechaProd = Consulta_Dato("select getdate()", conexionERP)
             CargaLineas()
 
-           
+            LabelControl_titulo.Text = "Modulo para desbloqueo de linea (T" & _TurnoBloq.ToString & ")"
 
             If FechaProd.Hour < 7 Then
                 FechaProd = FechaProd.AddDays(-1)
@@ -447,13 +488,19 @@ Public Class aaids_monitor_unlock_line
             LabelControl6.Visible = False
             '  End If
 
-            'Consulta_Defectos_Pend()
-            'Consulta_Puntos_Cambio_pend()
-            'Consulta_TiemposMuertos_Pend()
-            'Consulta_Checklist_Pend()
-            'Consulta_tarjetas_Pend()
-            'Consulta_inserciones_pendientes()
-            'Consulta_Rojos_pendientes()
+            
+
+            If _TurnoBloq = 1 Then
+                If Now.Hour < 10 Then
+                    lbl_analisisPend.Visible = False
+                    lbl_descAnalisis.Visible = False
+                End If
+            Else
+                If Now.Hour < 20 Then
+                    lbl_analisisPend.Visible = False
+                    lbl_descAnalisis.Visible = False
+                End If
+            End If
           
 
             If lu_linea.Text = "" Then
@@ -473,6 +520,8 @@ Public Class aaids_monitor_unlock_line
         Try
             Linea_seleccionada = lu_linea.Text.Split("-")(0)
             If conexionERP <> "" Then
+                te_pass.Visible = False
+                te_pass.Text = ""
                 Consulta_Defectos_Pend()
                 Consulta_Puntos_Cambio_pend()
                 ' Consulta_Practica_WP050_Pend()
@@ -481,6 +530,7 @@ Public Class aaids_monitor_unlock_line
                 Consulta_tarjetas_Pend()
                 Consulta_inserciones_pendientes()
                 Consulta_Rojos_pendientes()
+                Consulta_AnalisisWeb_pendientes()
 
                 lu_linea.Enabled = False
 
@@ -524,6 +574,7 @@ Public Class aaids_monitor_unlock_line
             Consulta_tarjetas_Pend()
             Consulta_inserciones_pendientes()
             Consulta_Rojos_pendientes()
+            Consulta_AnalisisWeb_pendientes()
 
             If lu_linea.Text = "" Then
                 DevExpress.XtraEditors.XtraMessageBox.Show("Linea sin registros en los ultimos 60 dias. Favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
@@ -571,14 +622,14 @@ Public Class aaids_monitor_unlock_line
         Try
             If lbl_Tiempos.ForeColor = Color.Red Then
                 If _TurnoBloq = "1" Then
-                    sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                    sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                     "and department = '' and down_time_start between convert(char(15), getdate(), 101) + ' 07:00' and convert(char(15), getdate(), 101) + ' 16:59' order by crtd_datetime"
                 Else
                     If FechaProd.Hour > 16 Then ' segundo turno despues de las 5pm
-                        sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                        sql = "select  '' Estacion, '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                         " and department = '' and down_time_start between convert(char(15), getdate(), 101) + ' 16:59' and convert(char(15), dateadd(dd, 1, getdate()), 101) + ' 02:30' order by crtd_datetime"
                     Else 'segundo turno al dia siguiente 1 o 2 am
-                        sql = "select '' Estacion,  '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & _var_monitor_line & "' " & _
+                        sql = "select '' Estacion,  '' as Motivo, isnull(down_time, 0) as TpoMuerto, convert(char(25), down_time_start, 120)as HoraInicio, convert(char(25), down_time_end, 120)as HoraFin FROM ERP_AAIDS_DOWNTIME where line_c = '" & Linea_seleccionada & "' " & _
                         " and department = '' and down_time_start between convert(char(15), dateadd(dd, -1, getdate()), 101) + ' 16:59' and convert(char(15), getdate(), 101) + ' 02:30' order by crtd_datetime"
                     End If
                 End If
@@ -671,6 +722,59 @@ Public Class aaids_monitor_unlock_line
 
                 Dim FRM_DTL As New aaids_monitor_lockline_dtl
                 FRM_DTL.Tipo = " [Contramedidas produccion por hora]"
+                FRM_DTL.sql = sql
+                FRM_DTL.ShowDialog()
+            End If
+        Catch ex As Exception
+            Me.Cursor = Cursors.Default
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Private Sub LBL_BLOQ_DoubleClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles LBL_BLOQ.DoubleClick
+        Try
+            If te_pass.Visible = False Then
+                te_pass.Visible = True
+                te_pass.BackColor = Color.PaleGreen
+            Else
+                te_pass.Visible = False
+            End If
+        Catch ex As Exception
+            DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+    End Sub
+
+    Private Sub te_pass_KeyPress(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyPressEventArgs) Handles te_pass.KeyPress
+        Try
+            If e.KeyChar = Chr(13) Then
+
+                sql = "SELECT DESCRIPCION FROM  ERP_AAIDS_SETTINGS WHERE PARAMETRO = 'ClaveISDesbloqueo' AND VALOR = '" & te_pass.Text.ToUpper.Trim & "'"
+                If Existe_Dato(sql, conexionERP) Then
+                    te_pass.Text = ""
+                    te_pass.BackColor = Color.PaleGreen
+                    SimpleButton1.Text = "Desbloqueo Esp"
+                    sql = "insert into ERP_AAIDS_UNLOCKLINE_LOG VALUES ('E" & Linea_seleccionada & "',GETDATE())"
+                    Executa_Query(sql, conexionERP)
+                Else
+                    SimpleButton1.Text = "Desbloquear linea"
+                    te_pass.BackColor = Color.Red
+                    te_pass.Text = ""
+
+                End If
+            End If
+        Catch ex As Exception
+
+        End Try
+    End Sub
+
+    Private Sub lbl_descAnalisis_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles lbl_descAnalisis.Click
+        Try
+            If lbl_analisisPend.ForeColor = Color.Red Then
+                sql = "PROC_AAIDS_BLOQUEO_ANALISIS_PENDIENTES_LINEA '" & Linea_seleccionada & "','" & FechaProd.ToShortDateString & "','" & _TurnoBloq & "'"
+
+                Dim FRM_DTL As New aaids_monitor_lockline_dtl
+                FRM_DTL.Tipo = " [Analisis Tiempo Muerto / IPD]"
                 FRM_DTL.sql = sql
                 FRM_DTL.ShowDialog()
             End If

@@ -196,6 +196,7 @@ Partial Class aaids_monitor_im
         Me.RB_2T = New System.Windows.Forms.RadioButton
         Me.RB_1T = New System.Windows.Forms.RadioButton
         Me.XtraTabPage11 = New DevExpress.XtraTab.XtraTabPage
+        Me.lbl_fechaTurno = New DevExpress.XtraEditors.LabelControl
         Me.lbl_turnAct = New DevExpress.XtraEditors.LabelControl
         Me.lbl_turnoActual = New DevExpress.XtraEditors.LabelControl
         Me.GroupControl10 = New DevExpress.XtraEditors.GroupControl
@@ -573,7 +574,7 @@ Partial Class aaids_monitor_im
         Me.GroupControl2.Name = "GroupControl2"
         Me.GroupControl2.Size = New System.Drawing.Size(599, 83)
         Me.GroupControl2.TabIndex = 11
-        Me.GroupControl2.Text = "Buscar resultados"
+        Me.GroupControl2.Text = "Buscar resultados Inserciones"
         '
         'lbl_lider_insercion
         '
@@ -2199,6 +2200,7 @@ Partial Class aaids_monitor_im
         '
         'XtraTabPage11
         '
+        Me.XtraTabPage11.Controls.Add(Me.lbl_fechaTurno)
         Me.XtraTabPage11.Controls.Add(Me.lbl_turnAct)
         Me.XtraTabPage11.Controls.Add(Me.lbl_turnoActual)
         Me.XtraTabPage11.Controls.Add(Me.GroupControl10)
@@ -2206,12 +2208,23 @@ Partial Class aaids_monitor_im
         Me.XtraTabPage11.Size = New System.Drawing.Size(1341, 721)
         Me.XtraTabPage11.Text = "Escaneo gafete Dynalistener"
         '
+        'lbl_fechaTurno
+        '
+        Me.lbl_fechaTurno.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.lbl_fechaTurno.Appearance.Font = New System.Drawing.Font("Tahoma", 20.25!, System.Drawing.FontStyle.Bold)
+        Me.lbl_fechaTurno.Appearance.Options.UseFont = True
+        Me.lbl_fechaTurno.Location = New System.Drawing.Point(274, 28)
+        Me.lbl_fechaTurno.Name = "lbl_fechaTurno"
+        Me.lbl_fechaTurno.Size = New System.Drawing.Size(17, 33)
+        Me.lbl_fechaTurno.TabIndex = 12
+        Me.lbl_fechaTurno.Text = "1"
+        '
         'lbl_turnAct
         '
         Me.lbl_turnAct.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.lbl_turnAct.Appearance.Font = New System.Drawing.Font("Tahoma", 20.25!, System.Drawing.FontStyle.Bold)
         Me.lbl_turnAct.Appearance.Options.UseFont = True
-        Me.lbl_turnAct.Location = New System.Drawing.Point(1035, 17)
+        Me.lbl_turnAct.Location = New System.Drawing.Point(1035, 30)
         Me.lbl_turnAct.Name = "lbl_turnAct"
         Me.lbl_turnAct.Size = New System.Drawing.Size(17, 33)
         Me.lbl_turnAct.TabIndex = 11
@@ -2222,7 +2235,7 @@ Partial Class aaids_monitor_im
         Me.lbl_turnoActual.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.lbl_turnoActual.Appearance.Font = New System.Drawing.Font("Tahoma", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lbl_turnoActual.Appearance.Options.UseFont = True
-        Me.lbl_turnoActual.Location = New System.Drawing.Point(880, 27)
+        Me.lbl_turnoActual.Location = New System.Drawing.Point(880, 38)
         Me.lbl_turnoActual.Name = "lbl_turnoActual"
         Me.lbl_turnoActual.Size = New System.Drawing.Size(127, 23)
         Me.lbl_turnoActual.TabIndex = 10
@@ -2402,6 +2415,7 @@ Partial Class aaids_monitor_im
         Me.lu_dEstacion.Properties.Appearance.Options.UseFont = True
         Me.lu_dEstacion.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup
         Me.lu_dEstacion.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.lu_dEstacion.Properties.DropDownRows = 12
         Me.lu_dEstacion.Properties.NullText = ""
         Me.lu_dEstacion.Size = New System.Drawing.Size(172, 29)
         Me.lu_dEstacion.TabIndex = 3
@@ -2767,4 +2781,5 @@ Partial Class aaids_monitor_im
     Friend WithEvents te_clave_admin As DevExpress.XtraEditors.TextEdit
     Friend WithEvents lbl_turnAct As DevExpress.XtraEditors.LabelControl
     Friend WithEvents lbl_turnoActual As DevExpress.XtraEditors.LabelControl
+    Friend WithEvents lbl_fechaTurno As DevExpress.XtraEditors.LabelControl
 End Class
