@@ -20,16 +20,16 @@ Partial Class aaids_qa_circuits_defects
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container
+        Dim ConditionValidationRule5 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Dim ConditionValidationRule1 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Dim ConditionValidationRule2 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Dim ConditionValidationRule3 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
-        Dim ConditionValidationRule4 As DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule = New DevExpress.XtraEditors.DXErrorProvider.ConditionValidationRule
         Me.GroupControl6 = New DevExpress.XtraEditors.GroupControl
-        Me.LabelControl3 = New DevExpress.XtraEditors.LabelControl
-        Me.te_cant = New DevExpress.XtraEditors.TextEdit
         Me.Panel1 = New System.Windows.Forms.Panel
         Me.LabelControl2 = New DevExpress.XtraEditors.LabelControl
-        Me.TextEdit1 = New DevExpress.XtraEditors.TextEdit
+        Me.te_constrasena = New DevExpress.XtraEditors.TextEdit
+        Me.LabelControl3 = New DevExpress.XtraEditors.LabelControl
+        Me.te_cant = New DevExpress.XtraEditors.TextEdit
         Me.LabelControl1 = New DevExpress.XtraEditors.LabelControl
         Me.te_linea = New DevExpress.XtraEditors.TextEdit
         Me.te_estacion = New DevExpress.XtraEditors.TextEdit
@@ -49,9 +49,9 @@ Partial Class aaids_qa_circuits_defects
         Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
         CType(Me.GroupControl6, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.GroupControl6.SuspendLayout()
-        CType(Me.te_cant.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.Panel1.SuspendLayout()
-        CType(Me.TextEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.te_constrasena.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.te_cant.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.te_linea.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.te_estacion.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.te_tadif.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -88,6 +88,35 @@ Partial Class aaids_qa_circuits_defects
         Me.GroupControl6.TabIndex = 8
         Me.GroupControl6.Text = "Registro de Circuitos defectuosos"
         '
+        'Panel1
+        '
+        Me.Panel1.Controls.Add(Me.LabelControl2)
+        Me.Panel1.Controls.Add(Me.te_constrasena)
+        Me.Panel1.Location = New System.Drawing.Point(2, 20)
+        Me.Panel1.Name = "Panel1"
+        Me.Panel1.Size = New System.Drawing.Size(522, 480)
+        Me.Panel1.TabIndex = 47
+        '
+        'LabelControl2
+        '
+        Me.LabelControl2.Appearance.Font = New System.Drawing.Font("Tahoma", 28.25!)
+        Me.LabelControl2.Appearance.Options.UseFont = True
+        Me.LabelControl2.Location = New System.Drawing.Point(110, 116)
+        Me.LabelControl2.Name = "LabelControl2"
+        Me.LabelControl2.Size = New System.Drawing.Size(591, 46)
+        Me.LabelControl2.TabIndex = 1
+        Me.LabelControl2.Text = "Favor de escanearse para eliminar "
+        '
+        'te_constrasena
+        '
+        Me.te_constrasena.Location = New System.Drawing.Point(297, 246)
+        Me.te_constrasena.Name = "te_constrasena"
+        Me.te_constrasena.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 18.25!)
+        Me.te_constrasena.Properties.Appearance.Options.UseFont = True
+        Me.te_constrasena.Properties.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
+        Me.te_constrasena.Size = New System.Drawing.Size(193, 36)
+        Me.te_constrasena.TabIndex = 0
+        '
         'LabelControl3
         '
         Me.LabelControl3.Appearance.Font = New System.Drawing.Font("Tahoma", 11.25!)
@@ -109,38 +138,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_cant.Properties.MaxLength = 2
         Me.te_cant.Size = New System.Drawing.Size(48, 25)
         Me.te_cant.TabIndex = 48
-        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule1.ErrorText = "Escanee el tadif"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_cant, ConditionValidationRule1)
-        '
-        'Panel1
-        '
-        Me.Panel1.Controls.Add(Me.LabelControl2)
-        Me.Panel1.Controls.Add(Me.TextEdit1)
-        Me.Panel1.Location = New System.Drawing.Point(2, 20)
-        Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(19, 480)
-        Me.Panel1.TabIndex = 47
-        '
-        'LabelControl2
-        '
-        Me.LabelControl2.Appearance.Font = New System.Drawing.Font("Tahoma", 28.25!)
-        Me.LabelControl2.Appearance.Options.UseFont = True
-        Me.LabelControl2.Location = New System.Drawing.Point(110, 116)
-        Me.LabelControl2.Name = "LabelControl2"
-        Me.LabelControl2.Size = New System.Drawing.Size(591, 46)
-        Me.LabelControl2.TabIndex = 1
-        Me.LabelControl2.Text = "Favor de escanearse para eliminar "
-        '
-        'TextEdit1
-        '
-        Me.TextEdit1.Location = New System.Drawing.Point(297, 246)
-        Me.TextEdit1.Name = "TextEdit1"
-        Me.TextEdit1.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 18.25!)
-        Me.TextEdit1.Properties.Appearance.Options.UseFont = True
-        Me.TextEdit1.Properties.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
-        Me.TextEdit1.Size = New System.Drawing.Size(193, 36)
-        Me.TextEdit1.TabIndex = 0
+        ConditionValidationRule5.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule5.ErrorText = "Escanee el tadif"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_cant, ConditionValidationRule5)
         '
         'LabelControl1
         '
@@ -172,9 +172,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_estacion.Properties.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
         Me.te_estacion.Size = New System.Drawing.Size(238, 25)
         Me.te_estacion.TabIndex = 0
-        ConditionValidationRule2.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule2.ErrorText = "Escanee la tarjeta"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_estacion, ConditionValidationRule2)
+        ConditionValidationRule1.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule1.ErrorText = "Escanee la tarjeta"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_estacion, ConditionValidationRule1)
         '
         'btn_guardar
         '
@@ -195,9 +195,9 @@ Partial Class aaids_qa_circuits_defects
         Me.te_tadif.Properties.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
         Me.te_tadif.Size = New System.Drawing.Size(143, 25)
         Me.te_tadif.TabIndex = 1
-        ConditionValidationRule3.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule3.ErrorText = "Escanee el tadif"
-        Me.DxValidationProvider1.SetValidationRule(Me.te_tadif, ConditionValidationRule3)
+        ConditionValidationRule2.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule2.ErrorText = "Escanee el tadif"
+        Me.DxValidationProvider1.SetValidationRule(Me.te_tadif, ConditionValidationRule2)
         '
         'LabelControl18
         '
@@ -232,9 +232,9 @@ Partial Class aaids_qa_circuits_defects
         Me.lu_clasif.Properties.NullText = ""
         Me.lu_clasif.Size = New System.Drawing.Size(238, 25)
         Me.lu_clasif.TabIndex = 2
-        ConditionValidationRule4.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
-        ConditionValidationRule4.ErrorText = "Seleccione"
-        Me.DxValidationProvider1.SetValidationRule(Me.lu_clasif, ConditionValidationRule4)
+        ConditionValidationRule3.ConditionOperator = DevExpress.XtraEditors.DXErrorProvider.ConditionOperator.IsNotBlank
+        ConditionValidationRule3.ErrorText = "Seleccione"
+        Me.DxValidationProvider1.SetValidationRule(Me.lu_clasif, ConditionValidationRule3)
         '
         'LabelControl20
         '
@@ -324,10 +324,10 @@ Partial Class aaids_qa_circuits_defects
         CType(Me.GroupControl6, System.ComponentModel.ISupportInitialize).EndInit()
         Me.GroupControl6.ResumeLayout(False)
         Me.GroupControl6.PerformLayout()
-        CType(Me.te_cant.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         Me.Panel1.ResumeLayout(False)
         Me.Panel1.PerformLayout()
-        CType(Me.TextEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.te_constrasena.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.te_cant.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.te_linea.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.te_estacion.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.te_tadif.Properties, System.ComponentModel.ISupportInitialize).EndInit()
@@ -362,7 +362,7 @@ Partial Class aaids_qa_circuits_defects
     Friend WithEvents BorrarRegistroToolStripMenuItem As System.Windows.Forms.ToolStripMenuItem
     Friend WithEvents Panel1 As System.Windows.Forms.Panel
     Friend WithEvents LabelControl2 As DevExpress.XtraEditors.LabelControl
-    Friend WithEvents TextEdit1 As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents te_constrasena As DevExpress.XtraEditors.TextEdit
     Friend WithEvents Timer1 As System.Windows.Forms.Timer
     Friend WithEvents te_cant As DevExpress.XtraEditors.TextEdit
     Friend WithEvents LabelControl3 As DevExpress.XtraEditors.LabelControl

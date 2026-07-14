@@ -142,18 +142,18 @@ Public Class aaids_qa_circuits_defects
             kanbanSel = gv_a.GetRowCellValue(gv_a.FocusedRowHandle, "Kanban")
             tadifSel = gv_a.GetRowCellValue(gv_a.FocusedRowHandle, "Tadif_No")
             Panel1.Visible = True
-            TextEdit1.Focus()
+            te_constrasena.Focus()
             Timer1.Enabled = True
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
     End Sub
 
-    Private Sub TextEdit1_KeyPress(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyPressEventArgs) Handles TextEdit1.KeyPress
+    Private Sub TextEdit1_KeyPress(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyPressEventArgs) Handles te_constrasena.KeyPress
         If e.KeyChar = Chr(13) Then
             Try
-                If IsNumeric(TextEdit1.Text.ToUpper.Replace("A", "")) Then
-                    sql = "select * from  ERP_AAIDS_USERS where User_Level =0 and Pass = '" & Convert.ToInt64(TextEdit1.Text.ToUpper.Replace("A", "")) & "'"
+                If IsNumeric(te_constrasena.Text.ToUpper.Replace("A", "")) Then
+                    sql = "select * from  ERP_AAIDS_USERS where User_Level =0 and Pass = '" & Convert.ToInt64(te_constrasena.Text.ToUpper.Replace("A", "")) & "'"
                     If Existe_Dato(sql, conexionERP) Then
                         sql = "DELETE from ERP_AAIDS_QA_CIRCUITS_DEFECT where kanban ='" & kanbanSel & "' and tadif_no ='" & tadifSel & "'  "
 
@@ -171,7 +171,7 @@ Public Class aaids_qa_circuits_defects
                 Panel1.Visible = False
                 kanbanSel = ""
                 tadifSel = ""
-                TextEdit1.Text = ""
+                te_constrasena.Text = ""
             Catch ex As Exception
                 DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
             End Try
@@ -180,7 +180,7 @@ Public Class aaids_qa_circuits_defects
     End Sub
 
     Private Sub Timer1_Tick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Timer1.Tick
-        TextEdit1.Text = ""
+        te_constrasena.Text = ""
     End Sub
 
     Private Sub aaids_qa_circuits_defects_FormClosing(ByVal sender As System.Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles MyBase.FormClosing
