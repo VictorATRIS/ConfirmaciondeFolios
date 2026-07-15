@@ -1,12 +1,10 @@
 ﻿Module aaids_public
     Public sql, conexionERP, conexionGACS, conexionPlanta As String
 
-<<<<<<< HEAD
-    Public _RevisionSISTEMA As String = "26.03" '
-=======
+ 
     Public _RevisionSISTEMA As String = "26.07" '
     Public _RevisionPrueba As Integer = 0
->>>>>>> SB_RPT_SEGUNDO_DTL
+
 
 
     'Variables 3 puntos de control

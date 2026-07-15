@@ -88,7 +88,7 @@ Public Class aaids_monitor_tv
 
             sql = "SP_CONFIG_VALIDA_REVISION_SISTEMA 'AAIDS', '" & _RevisionSISTEMA & "'"
             If Not Existe_Dato(sql, conexionERP) Then
-                DevExpress.XtraEditors.XtraMessageBox.Show("La revision del AAIDS no es la actual, favor de verificar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                DevExpress.XtraEditors.XtraMessageBox.Show("La revision del AAIDS no es la actual, favor de actualizar", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Warning)
 
                 Close()
                 Exit Sub

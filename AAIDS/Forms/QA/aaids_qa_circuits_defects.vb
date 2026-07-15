@@ -180,7 +180,12 @@ Public Class aaids_qa_circuits_defects
     End Sub
 
     Private Sub Timer1_Tick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Timer1.Tick
-        te_constrasena.Text = ""
+        Try
+            te_constrasena.Text = ""
+        Catch ex As Exception
+
+        End Try
+
     End Sub
 
     Private Sub aaids_qa_circuits_defects_FormClosing(ByVal sender As System.Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles MyBase.FormClosing
