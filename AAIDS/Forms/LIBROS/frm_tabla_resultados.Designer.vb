@@ -37,7 +37,8 @@ Partial Class frm_tabla_resultados
         '
         'lbl_grafica
         '
-        Me.lbl_grafica.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.lbl_grafica.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.lbl_grafica.Appearance.BackColor = System.Drawing.Color.MidnightBlue
         Me.lbl_grafica.Appearance.Font = New System.Drawing.Font("Tahoma", 18.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lbl_grafica.Appearance.ForeColor = System.Drawing.Color.White
@@ -49,17 +50,20 @@ Partial Class frm_tabla_resultados
         Me.lbl_grafica.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
         Me.lbl_grafica.Location = New System.Drawing.Point(1, 0)
         Me.lbl_grafica.Name = "lbl_grafica"
-        Me.lbl_grafica.Size = New System.Drawing.Size(798, 29)
+        Me.lbl_grafica.Size = New System.Drawing.Size(1005, 29)
         Me.lbl_grafica.TabIndex = 127
         Me.lbl_grafica.Text = "Grafica"
         '
         'gc_datos
         '
+        Me.gc_datos.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+                    Or System.Windows.Forms.AnchorStyles.Left) _
+                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.gc_datos.ContextMenuStrip = Me.ContextMenuStrip1
         Me.gc_datos.Location = New System.Drawing.Point(1, 28)
         Me.gc_datos.MainView = Me.gv_datos
         Me.gc_datos.Name = "gc_datos"
-        Me.gc_datos.Size = New System.Drawing.Size(798, 399)
+        Me.gc_datos.Size = New System.Drawing.Size(1005, 399)
         Me.gc_datos.TabIndex = 126
         Me.gc_datos.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.gv_datos, Me.GridView2, Me.GridView1})
         '
@@ -96,6 +100,7 @@ Partial Class frm_tabla_resultados
         '
         'LabelControl2
         '
+        Me.LabelControl2.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.LabelControl2.Appearance.BackColor = System.Drawing.Color.MidnightBlue
         Me.LabelControl2.Appearance.Font = New System.Drawing.Font("Tahoma", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelControl2.Appearance.ForeColor = System.Drawing.Color.White
@@ -103,7 +108,7 @@ Partial Class frm_tabla_resultados
         Me.LabelControl2.Appearance.Options.UseFont = True
         Me.LabelControl2.Appearance.Options.UseForeColor = True
         Me.LabelControl2.ImeMode = System.Windows.Forms.ImeMode.NoControl
-        Me.LabelControl2.Location = New System.Drawing.Point(778, 4)
+        Me.LabelControl2.Location = New System.Drawing.Point(985, 4)
         Me.LabelControl2.Name = "LabelControl2"
         Me.LabelControl2.Size = New System.Drawing.Size(10, 18)
         Me.LabelControl2.TabIndex = 143
@@ -113,7 +118,7 @@ Partial Class frm_tabla_resultados
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(799, 428)
+        Me.ClientSize = New System.Drawing.Size(1006, 428)
         Me.Controls.Add(Me.LabelControl2)
         Me.Controls.Add(Me.lbl_grafica)
         Me.Controls.Add(Me.gc_datos)

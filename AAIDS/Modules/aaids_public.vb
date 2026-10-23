@@ -2,7 +2,7 @@
     Public sql, conexionERP, conexionGACS, conexionPlanta As String
 
  
-    Public _RevisionSISTEMA As String = "26.07" '
+    Public _RevisionSISTEMA As String = "26.10" '
     Public _RevisionPrueba As Integer = 0
 
 

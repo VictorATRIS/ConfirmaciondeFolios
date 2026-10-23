@@ -38,12 +38,12 @@ Public Class uc_graficas_defectos
 
                     sql = "select LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) Defecto, count(*) Total from OTHERS_DEFECT_RECORD " & _
                           "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') and line_c  = '" & lu_linea.Text.Trim & "'" & _
-                          "and Operator_no not like 'prov%' and Operator_no not like 'PROCESO%' " & _
+                          "and  isnumeric( Operator_no)=1 " & _
                           "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00') and line_c = '" & lu_linea.Text.Trim & "' group by LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1)"
                 ElseIf cb_turno.Text = "2" Then
                     sql = "select LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) Defecto, count(*) Total from OTHERS_DEFECT_RECORD " & _
                           "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') and line_c  = '" & lu_linea.Text.Trim & "'" & _
-                          "and Operator_no not like 'prov%' and Operator_no not like 'PROCESO%' " & _
+                          "and  isnumeric( Operator_no)=1" & _
                           "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and line_c = '" & lu_linea.Text.Trim & "' group by LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1)"
                 Else
                     sql = "select LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) Defecto, count(*) Total from OTHERS_DEFECT_RECORD " & _
@@ -129,19 +129,19 @@ Public Class uc_graficas_defectos
                     sql = "SELECT ISNULL(B.PRETTYNAME,'Operador Baja') as Operator, COUNT(ISNULL(B.CB_CODIGO,'1'))CantDefects FROM OTHERS_DEFECT_RECORD A " & _
                           "LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                           "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                          "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                          "and   isnumeric(A.Operator_no)=1 " & _
                           "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00') and line_c = '" & lu_linea.Text.Trim & "' group by B.PRETTYNAME"
                 ElseIf cb_turno.Text = "2" Then
                     sql = "SELECT ISNULL(B.PRETTYNAME,'Operador Baja') as Operator, COUNT(ISNULL(B.CB_CODIGO,'1'))CantDefects  FROM OTHERS_DEFECT_RECORD A " & _
                           "LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                           "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                          "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                          "and   isnumeric(A.Operator_no)=1 " & _
                           "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and line_c = '" & lu_linea.Text.Trim & "' group by B.PRETTYNAME"
                 Else
                     sql = "SELECT ISNULL(B.PRETTYNAME,'Operador Baja') as Operator, COUNT(ISNULL(B.CB_CODIGO,'1'))CantDefects  FROM OTHERS_DEFECT_RECORD A " & _
                           "LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                          "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                         "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' and line_c = '" & lu_linea.Text.Trim & "' group by B.PRETTYNAME"
+                         "and isnumeric(A.Operator_no)=1   and line_c = '" & lu_linea.Text.Trim & "' group by B.PRETTYNAME"
                 End If
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
@@ -229,27 +229,28 @@ Public Class uc_graficas_defectos
             If point IsNot Nothing Then
                 If de1.Text <> "" Then
                     If cb_turno.Text = "1" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station,A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station,A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00')and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     ElseIf cb_turno.Text = "2" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and day(Defect_datetime) between '" & point.Argument & "' and '" & point.Argument & "' + 1 and line_c = '" & lu_linea.Text & "'"
                     Else
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
+                              "and  isnumeric(A.Operator_no)=1 and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     End If
                 End If
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
                     forma_detalle.gc_datos.DataSource = ds.Tables(0)
+                    forma_detalle.gv_datos.BestFitColumns()
                     forma_detalle.lbl_grafica.Text = ChartControl2.Titles.Item(1).Text
                     var_tipo_entrd = "Defectos"
                     forma_detalle.ShowDialog()
@@ -270,27 +271,28 @@ Public Class uc_graficas_defectos
             If point IsNot Nothing Then
                 If de1.Text <> "" Then
                     If cb_turno.Text = "1" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00') and ISNULL(B.PRETTYNAME,'Operador Baja') = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "' order by Defect_datetime"
                     ElseIf cb_turno.Text = "2" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1" & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and ISNULL(B.PRETTYNAME,'Operador Baja')  = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "' order by Defect_datetime"
                     Else
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre, Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                              "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                             "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and ISNULL(B.PRETTYNAME,'Operador Baja')  = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "' order by Defect_datetime"
+                             "and  isnumeric(A.Operator_no)=1 and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and ISNULL(B.PRETTYNAME,'Operador Baja')  = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "' order by Defect_datetime"
                     End If
                 End If
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
                     forma_detalle.gc_datos.DataSource = ds.Tables(0)
+                    forma_detalle.gv_datos.BestFitColumns()
                     forma_detalle.lbl_grafica.Text = ChartControl3.Titles.Item(1).Text
                     var_tipo_entrd = "Defectos"
                     forma_detalle.ShowDialog()
@@ -312,28 +314,29 @@ Public Class uc_graficas_defectos
             If point IsNot Nothing Then
                 If de1.Text <> "" Then
                     If cb_turno.Text = "1" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN ERP_AAIDS_OPERATORS B ON A.Operator_no = B.Operator_no AND A.Line_c = B.Line " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00')and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     ElseIf cb_turno.Text = "2" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN ERP_AAIDS_OPERATORS B ON A.Operator_no = B.Operator_no AND A.Line_c = B.Line " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     Else
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, B.Operator_nm , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN ERP_AAIDS_OPERATORS B ON A.Operator_no = B.Operator_no AND A.Line_c = B.Line " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
+                              "and  isnumeric(A.Operator_no)=1 and day(Defect_datetime) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     End If
                 End If
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
                     ' gc_consultaOP.DataSource = ds.Tables(0)
                     forma_detalle.gc_datos.DataSource = ds.Tables(0)
+                    forma_detalle.gv_datos.BestFitColumns()
                     forma_detalle.lbl_grafica.Text = ChartControl1.Titles(1).ToString
                     var_tipo_entrd = "Defectos"
                     forma_detalle.ShowDialog()
@@ -369,28 +372,29 @@ Public Class uc_graficas_defectos
             If point IsNot Nothing Then
                 If de1.Text <> "" Then
                     If cb_turno.Text = "1" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '07:00:00' AND '16:50:00')and LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
 
                     ElseIf cb_turno.Text = "2" Then
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' " & _
+                              "and  isnumeric(A.Operator_no)=1 " & _
                               "and (CONVERT(VARCHAR,Defect_datetime,114) BETWEEN '17:00:00' AND DATEADD(DD,1,Defect_datetime) + ' 02:50:00') and LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     Else
-                        sql = "SELECT Line_c, Defect_no, Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
+                        sql = "SELECT Line_c, Defect_no, rtrim(Defect_nm)Defect_nm, A.Station, A.Operator_no, ISNULL(B.PRETTYNAME,'Operador Baja') Nombre , Repaired_by,Inspector_no,Comments,Defect_datetime " & _
                               "FROM OTHERS_DEFECT_RECORD  A LEFT JOIN erp_aaids_colabora B ON A.Operator_no = B.CB_CODIGO " & _
                               "where month(Defect_datetime)  = month('" & de1.Text.Trim & "') and year(Defect_datetime) = year('" & de1.Text.Trim & "') " & _
-                              "and A.Operator_no not like 'prov%' and A.Operator_no not like 'PROCESO%' and LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
+                              "and  isnumeric(A.Operator_no)=1 and LEFT(Defect_nm,CHARINDEX(':',Defect_nm)-1) = '" & point.Argument & "' and line_c = '" & lu_linea.Text & "'"
                     End If
                 End If
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
                     forma_detalle.gc_datos.DataSource = ds.Tables(0)
+                    forma_detalle.gv_datos.BestFitColumns()
                     forma_detalle.lbl_grafica.Text = ChartControl4.Titles(1).ToString
                     var_tipo_entrd = "Defectos"
                     forma_detalle.ShowDialog()
