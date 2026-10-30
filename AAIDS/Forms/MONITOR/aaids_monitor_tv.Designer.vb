@@ -20,66 +20,66 @@ Partial Class aaids_monitor_tv
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container
-        Dim XyDiagram22 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions22 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series42 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim RangeBarSeriesLabel21 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
-        Dim OverlappingOptions16 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
-        Dim OverlappedRangeBarSeriesView21 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
-        Dim Series43 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim RangeBarSeriesLabel22 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
-        Dim OverlappingOptions17 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
-        Dim RangeBarPointOptions6 As DevExpress.XtraCharts.RangeBarPointOptions = New DevExpress.XtraCharts.RangeBarPointOptions
-        Dim OverlappedRangeBarSeriesView22 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
-        Dim Series44 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim RangeBarSeriesLabel23 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
-        Dim OverlappingOptions18 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
-        Dim OverlappedRangeBarSeriesView23 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
-        Dim RangeBarSeriesLabel24 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
-        Dim OverlappedRangeBarSeriesView24 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
-        Dim ChartTitle22 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram23 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions23 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series45 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim PointSeriesLabel43 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim PointOptions12 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim LineSeriesView43 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim PointSeriesLabel44 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim LineSeriesView44 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim ChartTitle23 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram25 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions25 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series49 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim PointSeriesLabel49 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim PointOptions13 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim LineSeriesView49 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim PointSeriesLabel50 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim LineSeriesView50 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim ChartTitle25 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram24 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions24 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series47 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim PointSeriesLabel46 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim LineSeriesView46 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim Series48 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim PointSeriesLabel47 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim PointOptions10 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim LineSeriesView47 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim PointSeriesLabel48 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim LineSeriesView48 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim ChartTitle24 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram18 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions18 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series34 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim RangeBarSeriesLabel17 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
+        Dim OverlappingOptions13 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
+        Dim OverlappedRangeBarSeriesView17 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
+        Dim Series35 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim RangeBarSeriesLabel18 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
+        Dim OverlappingOptions14 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
+        Dim RangeBarPointOptions5 As DevExpress.XtraCharts.RangeBarPointOptions = New DevExpress.XtraCharts.RangeBarPointOptions
+        Dim OverlappedRangeBarSeriesView18 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
+        Dim Series36 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim RangeBarSeriesLabel19 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
+        Dim OverlappingOptions15 As DevExpress.XtraCharts.OverlappingOptions = New DevExpress.XtraCharts.OverlappingOptions
+        Dim OverlappedRangeBarSeriesView19 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
+        Dim RangeBarSeriesLabel20 As DevExpress.XtraCharts.RangeBarSeriesLabel = New DevExpress.XtraCharts.RangeBarSeriesLabel
+        Dim OverlappedRangeBarSeriesView20 As DevExpress.XtraCharts.OverlappedRangeBarSeriesView = New DevExpress.XtraCharts.OverlappedRangeBarSeriesView
+        Dim ChartTitle18 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
         Dim XyDiagram19 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
         Dim RectangleGradientFillOptions19 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
         Dim Series37 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
         Dim PointSeriesLabel35 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim PointOverlappingOptions6 As DevExpress.XtraCharts.PointOverlappingOptions = New DevExpress.XtraCharts.PointOverlappingOptions
+        Dim PointOptions10 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
         Dim LineSeriesView35 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim Series46 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
         Dim PointSeriesLabel36 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
         Dim LineSeriesView36 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
-        Dim PointSeriesLabel45 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
-        Dim LineSeriesView45 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
         Dim ChartTitle19 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram21 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions21 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series41 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel41 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim PointOptions11 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim LineSeriesView41 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim PointSeriesLabel42 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView42 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim ChartTitle21 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram20 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions20 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series39 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel38 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView38 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim Series40 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel39 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim PointOptions8 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim LineSeriesView39 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim PointSeriesLabel40 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView40 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim ChartTitle20 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram15 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions15 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series29 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel27 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim PointOverlappingOptions5 As DevExpress.XtraCharts.PointOverlappingOptions = New DevExpress.XtraCharts.PointOverlappingOptions
+        Dim LineSeriesView27 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim Series38 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim PointSeriesLabel28 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView28 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim PointSeriesLabel37 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel
+        Dim LineSeriesView37 As DevExpress.XtraCharts.LineSeriesView = New DevExpress.XtraCharts.LineSeriesView
+        Dim ChartTitle15 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(aaids_monitor_tv))
         Me.GridControl1 = New DevExpress.XtraGrid.GridControl
         Me.ToolTipController1 = New DevExpress.Utils.ToolTipController(Me.components)
@@ -175,65 +175,65 @@ Partial Class aaids_monitor_tv
         CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GridView1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram22, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series42, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(RangeBarSeriesLabel21, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappingOptions16, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappedRangeBarSeriesView21, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series43, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(RangeBarSeriesLabel22, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappingOptions17, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappedRangeBarSeriesView22, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series44, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(RangeBarSeriesLabel23, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappingOptions18, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappedRangeBarSeriesView23, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(RangeBarSeriesLabel24, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(OverlappedRangeBarSeriesView24, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series34, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(RangeBarSeriesLabel17, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappingOptions13, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappedRangeBarSeriesView17, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series35, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(RangeBarSeriesLabel18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappingOptions14, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappedRangeBarSeriesView18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series36, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(RangeBarSeriesLabel19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappingOptions15, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappedRangeBarSeriesView19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(RangeBarSeriesLabel20, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(OverlappedRangeBarSeriesView20, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.Chart_tpomuerto, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram23, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series45, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel43, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView43, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel44, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView44, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series37, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel35, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView35, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel36, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView36, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.ContextMenuStrip1.SuspendLayout()
         CType(Me.BarManager2, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureEdit1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.Chart_defectos, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram25, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series49, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel49, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView49, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel50, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView50, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram21, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series41, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel41, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView41, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel42, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView42, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GridControl_plan_noparte, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GridView_plan_noparte, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GroupControl3, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.GroupControl3.SuspendLayout()
         CType(Me.Chart_productividad, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram24, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series47, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel46, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView46, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series48, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel47, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView47, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel48, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView48, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram20, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series39, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel38, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView38, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series40, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel39, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView39, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel40, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView40, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControl1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.LayoutControl1.SuspendLayout()
         CType(Me.Chart_produccion_sem, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram19, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series37, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel35, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointOverlappingOptions6, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView35, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series46, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel36, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView36, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(PointSeriesLabel45, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(LineSeriesView45, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram15, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series29, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel27, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointOverlappingOptions5, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView27, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series38, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel28, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView28, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(PointSeriesLabel37, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(LineSeriesView37, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem4, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -301,102 +301,102 @@ Partial Class aaids_monitor_tv
         '
         Me.ChartControl1.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
                     Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
-        XyDiagram22.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram22.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram22.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram22.AxisX.Visible = False
-        XyDiagram22.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram22.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram22.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram22.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram22.AxisY.Visible = False
-        XyDiagram22.AxisY.VisibleInPanesSerializable = "-1"
-        Me.ChartControl1.Diagram = XyDiagram22
+        XyDiagram18.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram18.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram18.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram18.AxisX.Visible = False
+        XyDiagram18.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram18.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram18.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram18.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram18.AxisY.Visible = False
+        XyDiagram18.AxisY.VisibleInPanesSerializable = "-1"
+        Me.ChartControl1.Diagram = XyDiagram18
         Me.ChartControl1.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions22.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.ChartControl1.FillStyle.Options = RectangleGradientFillOptions22
+        RectangleGradientFillOptions18.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl1.FillStyle.Options = RectangleGradientFillOptions18
         Me.ChartControl1.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.ChartControl1.Legend.Visible = False
         Me.ChartControl1.Location = New System.Drawing.Point(526, 77)
         Me.ChartControl1.Name = "ChartControl1"
         Me.ChartControl1.PaletteName = "Palette 1"
         Me.ChartControl1.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(128, Byte), Integer), CType(CType(0, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(128, Byte), Integer), CType(CType(0, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        RangeBarSeriesLabel21.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
-        OverlappingOptions16.Indent = 5
-        OverlappingOptions16.ResolveOverlapping = True
-        RangeBarSeriesLabel21.OverlappingOptions = OverlappingOptions16
-        RangeBarSeriesLabel21.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series42.Label = RangeBarSeriesLabel21
-        Series42.Name = "MetaTotal"
-        Series42.View = OverlappedRangeBarSeriesView21
-        RangeBarSeriesLabel22.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
-        OverlappingOptions17.Indent = 5
-        RangeBarSeriesLabel22.OverlappingOptions = OverlappingOptions17
-        RangeBarSeriesLabel22.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series43.Label = RangeBarSeriesLabel22
-        Series43.Name = "MetaActual"
-        RangeBarPointOptions6.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
-        RangeBarPointOptions6.ValueNumericOptions.Precision = 0
-        Series43.PointOptions = RangeBarPointOptions6
-        Series43.View = OverlappedRangeBarSeriesView22
-        RangeBarSeriesLabel23.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
-        OverlappingOptions18.Indent = 5
-        RangeBarSeriesLabel23.OverlappingOptions = OverlappingOptions18
-        RangeBarSeriesLabel23.OverlappingOptionsTypeName = "OverlappingOptions"
-        RangeBarSeriesLabel23.Position = DevExpress.XtraCharts.RangeBarLabelPosition.Center
-        Series44.Label = RangeBarSeriesLabel23
-        Series44.Name = "Actual"
-        Series44.View = OverlappedRangeBarSeriesView23
-        Me.ChartControl1.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series42, Series43, Series44}
-        RangeBarSeriesLabel24.OverlappingOptionsTypeName = "OverlappingOptions"
-        Me.ChartControl1.SeriesTemplate.Label = RangeBarSeriesLabel24
-        Me.ChartControl1.SeriesTemplate.View = OverlappedRangeBarSeriesView24
+        RangeBarSeriesLabel17.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
+        OverlappingOptions13.Indent = 5
+        OverlappingOptions13.ResolveOverlapping = True
+        RangeBarSeriesLabel17.OverlappingOptions = OverlappingOptions13
+        RangeBarSeriesLabel17.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series34.Label = RangeBarSeriesLabel17
+        Series34.Name = "MetaTotal"
+        Series34.View = OverlappedRangeBarSeriesView17
+        RangeBarSeriesLabel18.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
+        OverlappingOptions14.Indent = 5
+        RangeBarSeriesLabel18.OverlappingOptions = OverlappingOptions14
+        RangeBarSeriesLabel18.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series35.Label = RangeBarSeriesLabel18
+        Series35.Name = "MetaActual"
+        RangeBarPointOptions5.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
+        RangeBarPointOptions5.ValueNumericOptions.Precision = 0
+        Series35.PointOptions = RangeBarPointOptions5
+        Series35.View = OverlappedRangeBarSeriesView18
+        RangeBarSeriesLabel19.Kind = DevExpress.XtraCharts.RangeBarLabelKind.MaxValueLabel
+        OverlappingOptions15.Indent = 5
+        RangeBarSeriesLabel19.OverlappingOptions = OverlappingOptions15
+        RangeBarSeriesLabel19.OverlappingOptionsTypeName = "OverlappingOptions"
+        RangeBarSeriesLabel19.Position = DevExpress.XtraCharts.RangeBarLabelPosition.Center
+        Series36.Label = RangeBarSeriesLabel19
+        Series36.Name = "Actual"
+        Series36.View = OverlappedRangeBarSeriesView19
+        Me.ChartControl1.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series34, Series35, Series36}
+        RangeBarSeriesLabel20.OverlappingOptionsTypeName = "OverlappingOptions"
+        Me.ChartControl1.SeriesTemplate.Label = RangeBarSeriesLabel20
+        Me.ChartControl1.SeriesTemplate.View = OverlappedRangeBarSeriesView20
         Me.ChartControl1.Size = New System.Drawing.Size(161, 545)
         Me.ChartControl1.TabIndex = 3
-        ChartTitle22.Text = ""
-        Me.ChartControl1.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle22})
+        ChartTitle18.Text = ""
+        Me.ChartControl1.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle18})
         '
         'Chart_tpomuerto
         '
         Me.Chart_tpomuerto.Anchor = CType(((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left) _
                     Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Chart_tpomuerto.ContextMenuStrip = Me.ContextMenuStrip1
-        XyDiagram23.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram23.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram23.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram23.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram23.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram23.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram23.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram23.AxisY.VisibleInPanesSerializable = "-1"
-        Me.Chart_tpomuerto.Diagram = XyDiagram23
+        XyDiagram19.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram19.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram19.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram19.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram19.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram19.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram19.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram19.AxisY.VisibleInPanesSerializable = "-1"
+        Me.Chart_tpomuerto.Diagram = XyDiagram19
         Me.Chart_tpomuerto.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions23.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Chart_tpomuerto.FillStyle.Options = RectangleGradientFillOptions23
+        RectangleGradientFillOptions19.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.Chart_tpomuerto.FillStyle.Options = RectangleGradientFillOptions19
         Me.Chart_tpomuerto.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.Chart_tpomuerto.Legend.Visible = False
         Me.Chart_tpomuerto.Location = New System.Drawing.Point(7, 522)
         Me.Chart_tpomuerto.Name = "Chart_tpomuerto"
         Me.Chart_tpomuerto.PaletteName = "Palette 1"
         Me.Chart_tpomuerto.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Red, System.Drawing.Color.Red)}))
-        PointSeriesLabel43.LineVisible = True
-        PointSeriesLabel43.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series45.Label = PointSeriesLabel43
-        Series45.Name = "TMuerto"
-        PointOptions12.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
-        PointOptions12.ValueNumericOptions.Precision = 1
-        Series45.PointOptions = PointOptions12
-        Series45.View = LineSeriesView43
-        Me.Chart_tpomuerto.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series45}
-        PointSeriesLabel44.LineVisible = True
-        PointSeriesLabel44.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Me.Chart_tpomuerto.SeriesTemplate.Label = PointSeriesLabel44
-        Me.Chart_tpomuerto.SeriesTemplate.View = LineSeriesView44
+        PointSeriesLabel35.LineVisible = True
+        PointSeriesLabel35.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series37.Label = PointSeriesLabel35
+        Series37.Name = "TMuerto"
+        PointOptions10.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
+        PointOptions10.ValueNumericOptions.Precision = 1
+        Series37.PointOptions = PointOptions10
+        Series37.View = LineSeriesView35
+        Me.Chart_tpomuerto.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series37}
+        PointSeriesLabel36.LineVisible = True
+        PointSeriesLabel36.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Me.Chart_tpomuerto.SeriesTemplate.Label = PointSeriesLabel36
+        Me.Chart_tpomuerto.SeriesTemplate.View = LineSeriesView36
         Me.Chart_tpomuerto.Size = New System.Drawing.Size(670, 140)
         Me.Chart_tpomuerto.TabIndex = 4
-        ChartTitle23.Font = New System.Drawing.Font("Tahoma", 14.0!)
-        ChartTitle23.Text = ""
-        Me.Chart_tpomuerto.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle23})
+        ChartTitle19.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        ChartTitle19.Text = ""
+        Me.Chart_tpomuerto.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle19})
         '
         'ContextMenuStrip1
         '
@@ -685,41 +685,41 @@ Partial Class aaids_monitor_tv
         '
         Me.Chart_defectos.Anchor = CType(((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left) _
                     Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        XyDiagram25.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram25.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram25.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram25.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram25.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram25.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram25.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram25.AxisY.VisibleInPanesSerializable = "-1"
-        Me.Chart_defectos.Diagram = XyDiagram25
+        XyDiagram21.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram21.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram21.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram21.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram21.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram21.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram21.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram21.AxisY.VisibleInPanesSerializable = "-1"
+        Me.Chart_defectos.Diagram = XyDiagram21
         Me.Chart_defectos.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions25.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Chart_defectos.FillStyle.Options = RectangleGradientFillOptions25
+        RectangleGradientFillOptions21.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.Chart_defectos.FillStyle.Options = RectangleGradientFillOptions21
         Me.Chart_defectos.Legend.Visible = False
         Me.Chart_defectos.Location = New System.Drawing.Point(7, 354)
         Me.Chart_defectos.Name = "Chart_defectos"
         Me.Chart_defectos.PaletteName = "Palette 1"
         Me.Chart_defectos.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        PointSeriesLabel49.LineVisible = True
-        PointSeriesLabel49.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series49.Label = PointSeriesLabel49
-        Series49.Name = "Defectos"
-        PointOptions13.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
-        PointOptions13.ValueNumericOptions.Precision = 1
-        Series49.PointOptions = PointOptions13
-        Series49.View = LineSeriesView49
-        Me.Chart_defectos.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series49}
-        PointSeriesLabel50.LineVisible = True
-        PointSeriesLabel50.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Me.Chart_defectos.SeriesTemplate.Label = PointSeriesLabel50
-        Me.Chart_defectos.SeriesTemplate.View = LineSeriesView50
+        PointSeriesLabel41.LineVisible = True
+        PointSeriesLabel41.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series41.Label = PointSeriesLabel41
+        Series41.Name = "Defectos"
+        PointOptions11.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
+        PointOptions11.ValueNumericOptions.Precision = 1
+        Series41.PointOptions = PointOptions11
+        Series41.View = LineSeriesView41
+        Me.Chart_defectos.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series41}
+        PointSeriesLabel42.LineVisible = True
+        PointSeriesLabel42.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Me.Chart_defectos.SeriesTemplate.Label = PointSeriesLabel42
+        Me.Chart_defectos.SeriesTemplate.View = LineSeriesView42
         Me.Chart_defectos.Size = New System.Drawing.Size(670, 136)
         Me.Chart_defectos.TabIndex = 9
-        ChartTitle25.Font = New System.Drawing.Font("Tahoma", 14.0!)
-        ChartTitle25.Text = ""
-        Me.Chart_defectos.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle25})
+        ChartTitle21.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        ChartTitle21.Text = ""
+        Me.Chart_defectos.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle21})
         '
         'GridControl_plan_noparte
         '
@@ -800,46 +800,46 @@ Partial Class aaids_monitor_tv
         '
         Me.Chart_productividad.Anchor = CType(((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left) _
                     Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        XyDiagram24.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram24.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram24.AxisX.Tickmarks.Visible = False
-        XyDiagram24.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram24.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram24.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram24.AxisY.Tickmarks.Visible = False
-        XyDiagram24.AxisY.VisibleInPanesSerializable = "-1"
-        Me.Chart_productividad.Diagram = XyDiagram24
+        XyDiagram20.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram20.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram20.AxisX.Tickmarks.Visible = False
+        XyDiagram20.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram20.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram20.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram20.AxisY.Tickmarks.Visible = False
+        XyDiagram20.AxisY.VisibleInPanesSerializable = "-1"
+        Me.Chart_productividad.Diagram = XyDiagram20
         Me.Chart_productividad.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions24.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Chart_productividad.FillStyle.Options = RectangleGradientFillOptions24
+        RectangleGradientFillOptions20.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.Chart_productividad.FillStyle.Options = RectangleGradientFillOptions20
         Me.Chart_productividad.Legend.Visible = False
         Me.Chart_productividad.Location = New System.Drawing.Point(7, 204)
         Me.Chart_productividad.Name = "Chart_productividad"
         Me.Chart_productividad.PaletteName = "Palette 1"
         Me.Chart_productividad.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime)}))
-        PointSeriesLabel46.LineVisible = True
-        PointSeriesLabel46.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series47.Label = PointSeriesLabel46
-        Series47.Name = "MetaProd"
-        Series47.View = LineSeriesView46
-        PointSeriesLabel47.LineVisible = True
-        PointSeriesLabel47.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series48.Label = PointSeriesLabel47
-        Series48.Name = "Productividad"
-        PointOptions10.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
-        PointOptions10.ValueNumericOptions.Precision = 1
-        Series48.PointOptions = PointOptions10
-        Series48.View = LineSeriesView47
-        Me.Chart_productividad.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series47, Series48}
-        PointSeriesLabel48.LineVisible = True
-        PointSeriesLabel48.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Me.Chart_productividad.SeriesTemplate.Label = PointSeriesLabel48
-        Me.Chart_productividad.SeriesTemplate.View = LineSeriesView48
+        PointSeriesLabel38.LineVisible = True
+        PointSeriesLabel38.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series39.Label = PointSeriesLabel38
+        Series39.Name = "MetaProd"
+        Series39.View = LineSeriesView38
+        PointSeriesLabel39.LineVisible = True
+        PointSeriesLabel39.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series40.Label = PointSeriesLabel39
+        Series40.Name = "Productividad"
+        PointOptions8.ValueNumericOptions.Format = DevExpress.XtraCharts.NumericFormat.Number
+        PointOptions8.ValueNumericOptions.Precision = 1
+        Series40.PointOptions = PointOptions8
+        Series40.View = LineSeriesView39
+        Me.Chart_productividad.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series39, Series40}
+        PointSeriesLabel40.LineVisible = True
+        PointSeriesLabel40.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Me.Chart_productividad.SeriesTemplate.Label = PointSeriesLabel40
+        Me.Chart_productividad.SeriesTemplate.View = LineSeriesView40
         Me.Chart_productividad.Size = New System.Drawing.Size(670, 118)
         Me.Chart_productividad.TabIndex = 12
-        ChartTitle24.Font = New System.Drawing.Font("Tahoma", 14.0!)
-        ChartTitle24.Text = ""
-        Me.Chart_productividad.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle24})
+        ChartTitle20.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        ChartTitle20.Text = ""
+        Me.Chart_productividad.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle20})
         '
         'LayoutControl1
         '
@@ -865,46 +865,46 @@ Partial Class aaids_monitor_tv
         '
         Me.Chart_produccion_sem.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
                     Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        XyDiagram19.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram19.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram19.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram19.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram19.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram19.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram19.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram19.AxisY.VisibleInPanesSerializable = "-1"
-        Me.Chart_produccion_sem.Diagram = XyDiagram19
+        XyDiagram15.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram15.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram15.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram15.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram15.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram15.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram15.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram15.AxisY.VisibleInPanesSerializable = "-1"
+        Me.Chart_produccion_sem.Diagram = XyDiagram15
         Me.Chart_produccion_sem.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions19.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Chart_produccion_sem.FillStyle.Options = RectangleGradientFillOptions19
+        RectangleGradientFillOptions15.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.Chart_produccion_sem.FillStyle.Options = RectangleGradientFillOptions15
         Me.Chart_produccion_sem.Legend.Visible = False
         Me.Chart_produccion_sem.Location = New System.Drawing.Point(7, 28)
         Me.Chart_produccion_sem.Name = "Chart_produccion_sem"
         Me.Chart_produccion_sem.PaletteName = "Palette 1"
         Me.Chart_produccion_sem.PaletteRepository.Add("Palette 1", New DevExpress.XtraCharts.Palette("Palette 1", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime)}))
-        PointSeriesLabel35.LineVisible = True
-        PointOverlappingOptions6.Indent = 5
-        PointOverlappingOptions6.ResolveOverlapping = True
-        PointSeriesLabel35.OverlappingOptions = PointOverlappingOptions6
-        PointSeriesLabel35.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series37.Label = PointSeriesLabel35
-        Series37.Name = "Meta"
-        Series37.View = LineSeriesView35
-        PointSeriesLabel36.LineVisible = True
-        PointSeriesLabel36.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Series46.Label = PointSeriesLabel36
-        Series46.Name = "Produccion"
-        Series46.View = LineSeriesView36
-        Me.Chart_produccion_sem.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series37, Series46}
-        PointSeriesLabel45.LineVisible = True
-        PointSeriesLabel45.OverlappingOptionsTypeName = "PointOverlappingOptions"
-        Me.Chart_produccion_sem.SeriesTemplate.Label = PointSeriesLabel45
-        Me.Chart_produccion_sem.SeriesTemplate.View = LineSeriesView45
+        PointSeriesLabel27.LineVisible = True
+        PointOverlappingOptions5.Indent = 5
+        PointOverlappingOptions5.ResolveOverlapping = True
+        PointSeriesLabel27.OverlappingOptions = PointOverlappingOptions5
+        PointSeriesLabel27.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series29.Label = PointSeriesLabel27
+        Series29.Name = "Meta"
+        Series29.View = LineSeriesView27
+        PointSeriesLabel28.LineVisible = True
+        PointSeriesLabel28.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Series38.Label = PointSeriesLabel28
+        Series38.Name = "Produccion"
+        Series38.View = LineSeriesView28
+        Me.Chart_produccion_sem.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series29, Series38}
+        PointSeriesLabel37.LineVisible = True
+        PointSeriesLabel37.OverlappingOptionsTypeName = "PointOverlappingOptions"
+        Me.Chart_produccion_sem.SeriesTemplate.Label = PointSeriesLabel37
+        Me.Chart_produccion_sem.SeriesTemplate.View = LineSeriesView37
         Me.Chart_produccion_sem.Size = New System.Drawing.Size(670, 144)
         Me.Chart_produccion_sem.TabIndex = 8
-        ChartTitle19.Font = New System.Drawing.Font("Tahoma", 14.0!)
-        ChartTitle19.Text = ""
-        Me.Chart_produccion_sem.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle19})
+        ChartTitle15.Font = New System.Drawing.Font("Tahoma", 14.0!)
+        ChartTitle15.Text = ""
+        Me.Chart_produccion_sem.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle15})
         '
         'LayoutControlGroup1
         '
@@ -1240,66 +1240,66 @@ Partial Class aaids_monitor_tv
         Me.WindowState = System.Windows.Forms.FormWindowState.Maximized
         CType(Me.GridControl1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.GridView1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram22, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappingOptions16, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(RangeBarSeriesLabel21, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappedRangeBarSeriesView21, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series42, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappingOptions17, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(RangeBarSeriesLabel22, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappedRangeBarSeriesView22, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series43, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappingOptions18, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(RangeBarSeriesLabel23, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappedRangeBarSeriesView23, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series44, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(RangeBarSeriesLabel24, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(OverlappedRangeBarSeriesView24, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappingOptions13, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(RangeBarSeriesLabel17, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappedRangeBarSeriesView17, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series34, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappingOptions14, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(RangeBarSeriesLabel18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappedRangeBarSeriesView18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series35, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappingOptions15, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(RangeBarSeriesLabel19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappedRangeBarSeriesView19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series36, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(RangeBarSeriesLabel20, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(OverlappedRangeBarSeriesView20, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram23, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel43, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView43, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series45, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel44, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView44, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel35, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView35, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series37, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel36, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView36, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.Chart_tpomuerto, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ContextMenuStrip1.ResumeLayout(False)
         CType(Me.BarManager2, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PictureEdit1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram25, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel49, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView49, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series49, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel50, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView50, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram21, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel41, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView41, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series41, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel42, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView42, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.Chart_defectos, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.GridControl_plan_noparte, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.GridView_plan_noparte, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.GroupControl3, System.ComponentModel.ISupportInitialize).EndInit()
         Me.GroupControl3.ResumeLayout(False)
         Me.GroupControl3.PerformLayout()
-        CType(XyDiagram24, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel46, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView46, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series47, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel47, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView47, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series48, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel48, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView48, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram20, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel38, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView38, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series39, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel39, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView39, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series40, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel40, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView40, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.Chart_productividad, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControl1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.LayoutControl1.ResumeLayout(False)
-        CType(XyDiagram19, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointOverlappingOptions6, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel35, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView35, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series37, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel36, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView36, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series46, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(PointSeriesLabel45, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(LineSeriesView45, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram15, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointOverlappingOptions5, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel27, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView27, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series29, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel28, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView28, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series38, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(PointSeriesLabel37, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(LineSeriesView37, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.Chart_produccion_sem, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).EndInit()
