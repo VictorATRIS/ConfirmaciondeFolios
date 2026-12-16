@@ -97,11 +97,13 @@ Public Class uc_graficas_defectos
                 sql = "SP_OTHERS_IPD_GRAPHIC '" & Format(prod, "0.0") & "', '" & lu_linea.Text.Trim & "', '" & de1.Text.Trim & "', '" & cb_turno.Text.Trim & "'"
                 ds = Consulta_Datos(sql, conexionERP)
                 If ds.Tables(0).Rows.Count > 0 Then
+                    ChartControl1.DataSource = Nothing
                     ChartControl1.Series(0).DataSource = Nothing
                     ChartControl1.DataSource = Nothing
                     ChartControl1.Series(1).ArgumentDataMember = ""
                     ChartControl1.Series(1).DataSource = Nothing
                     ChartControl1.Series(0).ArgumentDataMember = ""
+                    ChartControl1.Series(0).DataSource = Nothing
                     ChartControl1.DataSource = ds.Tables(0)
 
                     ChartControl1.Series(0).ArgumentDataMember = "Dia"

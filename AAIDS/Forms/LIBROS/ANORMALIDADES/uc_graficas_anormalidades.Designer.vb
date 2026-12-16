@@ -22,81 +22,81 @@ Partial Class uc_graficas_anormalidades
     'No lo modifique con el editor de código.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim XyDiagram33 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions33 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series129 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel145 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView145 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series130 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel146 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView146 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series131 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel147 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView147 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series132 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel148 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView148 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series133 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel149 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView149 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series134 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel150 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView150 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim StackedBarSeriesLabel151 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView151 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim ChartTitle65 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim ChartTitle66 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram34 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions34 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series135 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel152 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView152 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series136 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel153 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView153 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series137 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel154 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView154 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series138 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel155 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView155 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series139 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel156 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView156 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series140 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel157 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView157 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim StackedBarSeriesLabel158 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView158 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim ChartTitle67 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim ChartTitle68 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram35 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions35 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series141 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel159 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim PointOptions33 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim StackedBarSeriesView159 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series142 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel160 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim PointOptions34 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim StackedBarSeriesView160 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim Series143 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim StackedBarSeriesLabel161 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim PointOptions35 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim StackedBarSeriesView161 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim StackedBarSeriesLabel162 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
-        Dim StackedBarSeriesView162 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
-        Dim ChartTitle69 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim ChartTitle70 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim XyDiagram36 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
-        Dim RectangleGradientFillOptions36 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
-        Dim Series144 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
-        Dim SideBySideBarSeriesLabel17 As DevExpress.XtraCharts.SideBySideBarSeriesLabel = New DevExpress.XtraCharts.SideBySideBarSeriesLabel
-        Dim PointOptions36 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
-        Dim SideBySideBarSeriesView9 As DevExpress.XtraCharts.SideBySideBarSeriesView = New DevExpress.XtraCharts.SideBySideBarSeriesView
-        Dim SideBySideBarSeriesLabel18 As DevExpress.XtraCharts.SideBySideBarSeriesLabel = New DevExpress.XtraCharts.SideBySideBarSeriesLabel
-        Dim ChartTitle71 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
-        Dim ChartTitle72 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram5 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions5 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series17 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel19 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView19 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series18 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel20 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView20 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series19 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel21 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView21 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series20 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel22 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView22 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series21 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel23 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView23 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series22 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel24 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView24 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim StackedBarSeriesLabel25 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView25 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim ChartTitle9 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim ChartTitle10 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram6 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions6 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series23 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel26 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView26 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series24 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel27 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView27 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series25 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel28 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView28 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series26 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel29 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView29 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series27 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel30 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView30 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series28 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel31 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView31 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim StackedBarSeriesLabel32 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView32 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim ChartTitle11 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim ChartTitle12 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram7 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions7 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series29 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel33 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim PointOptions5 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim StackedBarSeriesView33 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series30 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel34 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim PointOptions6 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim StackedBarSeriesView34 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim Series31 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim StackedBarSeriesLabel35 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim PointOptions7 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim StackedBarSeriesView35 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim StackedBarSeriesLabel36 As DevExpress.XtraCharts.StackedBarSeriesLabel = New DevExpress.XtraCharts.StackedBarSeriesLabel
+        Dim StackedBarSeriesView36 As DevExpress.XtraCharts.StackedBarSeriesView = New DevExpress.XtraCharts.StackedBarSeriesView
+        Dim ChartTitle13 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim ChartTitle14 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim XyDiagram8 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram
+        Dim RectangleGradientFillOptions8 As DevExpress.XtraCharts.RectangleGradientFillOptions = New DevExpress.XtraCharts.RectangleGradientFillOptions
+        Dim Series32 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series
+        Dim SideBySideBarSeriesLabel3 As DevExpress.XtraCharts.SideBySideBarSeriesLabel = New DevExpress.XtraCharts.SideBySideBarSeriesLabel
+        Dim PointOptions8 As DevExpress.XtraCharts.PointOptions = New DevExpress.XtraCharts.PointOptions
+        Dim SideBySideBarSeriesView2 As DevExpress.XtraCharts.SideBySideBarSeriesView = New DevExpress.XtraCharts.SideBySideBarSeriesView
+        Dim SideBySideBarSeriesLabel4 As DevExpress.XtraCharts.SideBySideBarSeriesLabel = New DevExpress.XtraCharts.SideBySideBarSeriesLabel
+        Dim ChartTitle15 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
+        Dim ChartTitle16 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle
         Me.lbl_linea = New DevExpress.XtraEditors.LabelControl
         Me.CB_turno = New DevExpress.XtraEditors.ComboBoxEdit
         Me.LabelControl2 = New DevExpress.XtraEditors.LabelControl
@@ -110,27 +110,27 @@ Partial Class uc_graficas_anormalidades
         Me.ChartControl3 = New DevExpress.XtraCharts.ChartControl
         CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.ChartControl2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram33, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series129, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel145, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView145, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series130, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel146, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView146, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series131, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel147, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView147, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series132, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel148, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView148, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series133, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel149, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView149, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series134, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel150, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView150, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel151, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView151, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram5, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series17, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel20, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView20, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series19, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel21, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView21, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series20, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel22, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView22, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series21, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel23, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView23, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series22, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel24, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView24, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel25, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView25, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SplitContainer1.Panel1.SuspendLayout()
         Me.SplitContainer1.Panel2.SuspendLayout()
         Me.SplitContainer1.SuspendLayout()
@@ -138,46 +138,46 @@ Partial Class uc_graficas_anormalidades
         CType(Me.de1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.de1.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram34, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series135, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel152, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView152, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series136, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel153, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView153, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series137, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel154, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView154, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series138, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel155, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView155, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series139, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel156, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView156, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series140, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel157, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView157, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel158, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView158, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram6, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series23, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel26, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView26, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series24, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel27, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView27, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series25, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel28, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView28, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series26, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel29, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView29, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series27, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel30, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView30, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series28, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel31, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView31, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel32, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView32, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.ChartControl4, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram35, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series141, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel159, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView159, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series142, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel160, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView160, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series143, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel161, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView161, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesLabel162, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(StackedBarSeriesView162, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram7, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series29, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel33, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView33, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series30, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel34, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView34, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series31, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel35, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView35, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesLabel36, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(StackedBarSeriesView36, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.ChartControl3, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(XyDiagram36, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Series144, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(SideBySideBarSeriesLabel17, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(SideBySideBarSeriesView9, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(SideBySideBarSeriesLabel18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(XyDiagram8, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Series32, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(SideBySideBarSeriesLabel3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(SideBySideBarSeriesView2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(SideBySideBarSeriesLabel4, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'lbl_linea
@@ -220,22 +220,22 @@ Partial Class uc_graficas_anormalidades
         '
         Me.ChartControl2.AppearanceName = "Light"
         Me.ChartControl2.BackColor = System.Drawing.Color.Transparent
-        XyDiagram33.AxisX.Interlaced = True
-        XyDiagram33.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        XyDiagram33.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram33.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram33.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram33.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram33.AxisY.GridSpacingAuto = False
-        XyDiagram33.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram33.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram33.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram33.AxisY.VisibleInPanesSerializable = "-1"
-        Me.ChartControl2.Diagram = XyDiagram33
+        XyDiagram5.AxisX.Interlaced = True
+        XyDiagram5.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        XyDiagram5.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram5.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram5.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram5.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram5.AxisY.GridSpacingAuto = False
+        XyDiagram5.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram5.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram5.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram5.AxisY.VisibleInPanesSerializable = "-1"
+        Me.ChartControl2.Diagram = XyDiagram5
         Me.ChartControl2.Dock = System.Windows.Forms.DockStyle.Top
         Me.ChartControl2.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions33.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.ChartControl2.FillStyle.Options = RectangleGradientFillOptions33
+        RectangleGradientFillOptions5.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl2.FillStyle.Options = RectangleGradientFillOptions5
         Me.ChartControl2.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.ChartControl2.Legend.SpacingHorizontal = 1
         Me.ChartControl2.Legend.SpacingVertical = 1
@@ -246,57 +246,57 @@ Partial Class uc_graficas_anormalidades
         Me.ChartControl2.PaletteRepository.Add("Palette 2", New DevExpress.XtraCharts.Palette("Palette 2", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Silver, System.Drawing.Color.Silver)}))
         Me.ChartControl2.PaletteRepository.Add("Palette 3", New DevExpress.XtraCharts.Palette("Palette 3", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(78, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(239, Byte), Integer), CType(CType(130, Byte), Integer), CType(CType(111, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(190, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(67, Byte), Integer), CType(CType(160, Byte), Integer), CType(CType(220, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(58, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(217, Byte), Integer), CType(CType(105, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(133, Byte), Integer), CType(CType(206, Byte), Integer), CType(CType(89, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(162, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(121, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(143, Byte), Integer), CType(CType(204, Byte), Integer), CType(CType(244, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(234, Byte), Integer), CType(CType(255, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(234, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(65, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(163, Byte), Integer), CType(CType(104, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(145, Byte), Integer), CType(CType(113, Byte), Integer), CType(CType(184, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(170, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(209, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(219, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(112, Byte), Integer), CType(CType(221, Byte), Integer), CType(CType(238, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(47, Byte), Integer), CType(CType(215, Byte), Integer), CType(CType(161, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(65, Byte), Integer), CType(CType(238, Byte), Integer), CType(CType(160, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(198, Byte), Integer), CType(CType(170, Byte), Integer), CType(CType(126, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(228, Byte), Integer), CType(CType(196, Byte), Integer), CType(CType(145, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(205, Byte), Integer), CType(CType(131, Byte), Integer), CType(CType(198, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(219, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(224, Byte), Integer)))}))
         Me.ChartControl2.PaletteRepository.Add("Palette 4", New DevExpress.XtraCharts.Palette("Palette 4", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Red, System.Drawing.Color.Red), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        StackedBarSeriesLabel145.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series129.Label = StackedBarSeriesLabel145
-        Series129.LegendText = "Anorm.Abiert(RangoA)"
-        Series129.Name = "Anorm.Abiert(RangoA)"
-        StackedBarSeriesView145.Border.Color = System.Drawing.Color.Red
-        StackedBarSeriesView145.Color = System.Drawing.Color.White
-        StackedBarSeriesView145.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        StackedBarSeriesView145.Transparency = CType(1, Byte)
-        Series129.View = StackedBarSeriesView145
-        StackedBarSeriesLabel146.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series130.Label = StackedBarSeriesLabel146
-        Series130.Name = "Anorm.Cerrd(RangoA)"
-        StackedBarSeriesView146.Color = System.Drawing.Color.Red
-        StackedBarSeriesView146.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series130.View = StackedBarSeriesView146
-        StackedBarSeriesLabel147.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series131.Label = StackedBarSeriesLabel147
-        Series131.LegendText = "Anorm.Abiert(RangoB)"
-        Series131.Name = "Anorm.Abiert(RangoB)"
-        StackedBarSeriesView147.Border.Color = System.Drawing.Color.Lime
-        StackedBarSeriesView147.Color = System.Drawing.Color.White
-        StackedBarSeriesView147.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series131.View = StackedBarSeriesView147
-        StackedBarSeriesLabel148.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series132.Label = StackedBarSeriesLabel148
-        Series132.Name = "Anorm.Cerrd(RangoB)"
-        StackedBarSeriesView148.Color = System.Drawing.Color.Lime
-        StackedBarSeriesView148.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series132.View = StackedBarSeriesView148
-        StackedBarSeriesLabel149.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series133.Label = StackedBarSeriesLabel149
-        Series133.LegendText = "Anorm.Abiert(RangoC)"
-        Series133.Name = "Anorm.Abiert(RangoC)"
-        StackedBarSeriesView149.Border.Color = System.Drawing.Color.Blue
-        StackedBarSeriesView149.Color = System.Drawing.Color.White
-        StackedBarSeriesView149.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series133.View = StackedBarSeriesView149
-        StackedBarSeriesLabel150.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series134.Label = StackedBarSeriesLabel150
-        Series134.Name = "Anorm.Cerrd(RangoC)"
-        Series134.View = StackedBarSeriesView150
-        Me.ChartControl2.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series129, Series130, Series131, Series132, Series133, Series134}
-        StackedBarSeriesLabel151.OverlappingOptionsTypeName = "OverlappingOptions"
-        Me.ChartControl2.SeriesTemplate.Label = StackedBarSeriesLabel151
-        Me.ChartControl2.SeriesTemplate.View = StackedBarSeriesView151
+        StackedBarSeriesLabel19.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series17.Label = StackedBarSeriesLabel19
+        Series17.LegendText = "Anorm.Abiert(RangoA)"
+        Series17.Name = "Anorm.Abiert(RangoA)"
+        StackedBarSeriesView19.Border.Color = System.Drawing.Color.Red
+        StackedBarSeriesView19.Color = System.Drawing.Color.White
+        StackedBarSeriesView19.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        StackedBarSeriesView19.Transparency = CType(1, Byte)
+        Series17.View = StackedBarSeriesView19
+        StackedBarSeriesLabel20.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series18.Label = StackedBarSeriesLabel20
+        Series18.Name = "Anorm.Cerrd(RangoA)"
+        StackedBarSeriesView20.Color = System.Drawing.Color.Red
+        StackedBarSeriesView20.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series18.View = StackedBarSeriesView20
+        StackedBarSeriesLabel21.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series19.Label = StackedBarSeriesLabel21
+        Series19.LegendText = "Anorm.Abiert(RangoB)"
+        Series19.Name = "Anorm.Abiert(RangoB)"
+        StackedBarSeriesView21.Border.Color = System.Drawing.Color.Lime
+        StackedBarSeriesView21.Color = System.Drawing.Color.White
+        StackedBarSeriesView21.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series19.View = StackedBarSeriesView21
+        StackedBarSeriesLabel22.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series20.Label = StackedBarSeriesLabel22
+        Series20.Name = "Anorm.Cerrd(RangoB)"
+        StackedBarSeriesView22.Color = System.Drawing.Color.Lime
+        StackedBarSeriesView22.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series20.View = StackedBarSeriesView22
+        StackedBarSeriesLabel23.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series21.Label = StackedBarSeriesLabel23
+        Series21.LegendText = "Anorm.Abiert(RangoC)"
+        Series21.Name = "Anorm.Abiert(RangoC)"
+        StackedBarSeriesView23.Border.Color = System.Drawing.Color.Blue
+        StackedBarSeriesView23.Color = System.Drawing.Color.White
+        StackedBarSeriesView23.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series21.View = StackedBarSeriesView23
+        StackedBarSeriesLabel24.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series22.Label = StackedBarSeriesLabel24
+        Series22.Name = "Anorm.Cerrd(RangoC)"
+        Series22.View = StackedBarSeriesView24
+        Me.ChartControl2.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series17, Series18, Series19, Series20, Series21, Series22}
+        StackedBarSeriesLabel25.OverlappingOptionsTypeName = "OverlappingOptions"
+        Me.ChartControl2.SeriesTemplate.Label = StackedBarSeriesLabel25
+        Me.ChartControl2.SeriesTemplate.View = StackedBarSeriesView25
         Me.ChartControl2.Size = New System.Drawing.Size(895, 373)
         Me.ChartControl2.TabIndex = 141
-        ChartTitle65.Text = ""
-        ChartTitle66.Alignment = System.Drawing.StringAlignment.Far
-        ChartTitle66.Text = "Total Anormalidades Mes"
-        Me.ChartControl2.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle65, ChartTitle66})
+        ChartTitle9.Text = ""
+        ChartTitle10.Alignment = System.Drawing.StringAlignment.Far
+        ChartTitle10.Text = "Total Anormalidades Mes"
+        Me.ChartControl2.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle9, ChartTitle10})
         '
         'SplitContainer1
         '
@@ -362,22 +362,22 @@ Partial Class uc_graficas_anormalidades
         '
         Me.ChartControl1.AppearanceName = "Light"
         Me.ChartControl1.BackColor = System.Drawing.Color.Transparent
-        XyDiagram34.AxisX.Interlaced = True
-        XyDiagram34.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        XyDiagram34.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram34.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram34.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram34.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram34.AxisY.GridSpacingAuto = False
-        XyDiagram34.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram34.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram34.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram34.AxisY.VisibleInPanesSerializable = "-1"
-        Me.ChartControl1.Diagram = XyDiagram34
+        XyDiagram6.AxisX.Interlaced = True
+        XyDiagram6.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        XyDiagram6.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram6.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram6.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram6.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram6.AxisY.GridSpacingAuto = False
+        XyDiagram6.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram6.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram6.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram6.AxisY.VisibleInPanesSerializable = "-1"
+        Me.ChartControl1.Diagram = XyDiagram6
         Me.ChartControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.ChartControl1.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions34.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.ChartControl1.FillStyle.Options = RectangleGradientFillOptions34
+        RectangleGradientFillOptions6.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl1.FillStyle.Options = RectangleGradientFillOptions6
         Me.ChartControl1.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.ChartControl1.Legend.SpacingHorizontal = 1
         Me.ChartControl1.Legend.SpacingVertical = 1
@@ -388,79 +388,79 @@ Partial Class uc_graficas_anormalidades
         Me.ChartControl1.PaletteRepository.Add("Palette 2", New DevExpress.XtraCharts.Palette("Palette 2", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Silver, System.Drawing.Color.Silver)}))
         Me.ChartControl1.PaletteRepository.Add("Palette 3", New DevExpress.XtraCharts.Palette("Palette 3", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(78, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(239, Byte), Integer), CType(CType(130, Byte), Integer), CType(CType(111, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(190, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(67, Byte), Integer), CType(CType(160, Byte), Integer), CType(CType(220, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(58, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(217, Byte), Integer), CType(CType(105, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(133, Byte), Integer), CType(CType(206, Byte), Integer), CType(CType(89, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(162, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(121, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(143, Byte), Integer), CType(CType(204, Byte), Integer), CType(CType(244, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(234, Byte), Integer), CType(CType(255, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(234, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(65, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(163, Byte), Integer), CType(CType(104, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(145, Byte), Integer), CType(CType(113, Byte), Integer), CType(CType(184, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(170, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(209, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(219, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(112, Byte), Integer), CType(CType(221, Byte), Integer), CType(CType(238, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(47, Byte), Integer), CType(CType(215, Byte), Integer), CType(CType(161, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(65, Byte), Integer), CType(CType(238, Byte), Integer), CType(CType(160, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(198, Byte), Integer), CType(CType(170, Byte), Integer), CType(CType(126, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(228, Byte), Integer), CType(CType(196, Byte), Integer), CType(CType(145, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(205, Byte), Integer), CType(CType(131, Byte), Integer), CType(CType(198, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(219, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(224, Byte), Integer)))}))
         Me.ChartControl1.PaletteRepository.Add("Palette 4", New DevExpress.XtraCharts.Palette("Palette 4", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Red, System.Drawing.Color.Red), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        StackedBarSeriesLabel152.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series135.Label = StackedBarSeriesLabel152
-        Series135.LegendText = "Anorm.Abiert(RangoA)"
-        Series135.Name = "Anorm.Abiert(RangoA)"
-        StackedBarSeriesView152.Border.Color = System.Drawing.Color.Red
-        StackedBarSeriesView152.Color = System.Drawing.Color.White
-        StackedBarSeriesView152.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        StackedBarSeriesView152.Transparency = CType(1, Byte)
-        Series135.View = StackedBarSeriesView152
-        StackedBarSeriesLabel153.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series136.Label = StackedBarSeriesLabel153
-        Series136.Name = "Anorm.Cerrd(RangoA)"
-        StackedBarSeriesView153.Color = System.Drawing.Color.Red
-        StackedBarSeriesView153.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series136.View = StackedBarSeriesView153
-        StackedBarSeriesLabel154.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series137.Label = StackedBarSeriesLabel154
-        Series137.LegendText = "Anorm.Abiert(RangoB)"
-        Series137.Name = "Anorm.Abiert(RangoB)"
-        StackedBarSeriesView154.Border.Color = System.Drawing.Color.Lime
-        StackedBarSeriesView154.Color = System.Drawing.Color.White
-        StackedBarSeriesView154.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series137.View = StackedBarSeriesView154
-        StackedBarSeriesLabel155.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series138.Label = StackedBarSeriesLabel155
-        Series138.Name = "Anorm.Cerrd(RangoB)"
-        StackedBarSeriesView155.Color = System.Drawing.Color.Lime
-        StackedBarSeriesView155.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series138.View = StackedBarSeriesView155
-        StackedBarSeriesLabel156.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series139.Label = StackedBarSeriesLabel156
-        Series139.LegendText = "Anorm.Abiert(RangoC)"
-        Series139.Name = "Anorm.Abiert(RangoC)"
-        StackedBarSeriesView156.Border.Color = System.Drawing.Color.Blue
-        StackedBarSeriesView156.Color = System.Drawing.Color.White
-        StackedBarSeriesView156.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        Series139.View = StackedBarSeriesView156
-        StackedBarSeriesLabel157.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series140.Label = StackedBarSeriesLabel157
-        Series140.Name = "Anorm.Cerrd(RangoC)"
-        Series140.View = StackedBarSeriesView157
-        Me.ChartControl1.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series135, Series136, Series137, Series138, Series139, Series140}
-        StackedBarSeriesLabel158.OverlappingOptionsTypeName = "OverlappingOptions"
-        Me.ChartControl1.SeriesTemplate.Label = StackedBarSeriesLabel158
-        Me.ChartControl1.SeriesTemplate.View = StackedBarSeriesView158
+        StackedBarSeriesLabel26.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series23.Label = StackedBarSeriesLabel26
+        Series23.LegendText = "Anorm.Abiert(RangoA)"
+        Series23.Name = "Anorm.Abiert(RangoA)"
+        StackedBarSeriesView26.Border.Color = System.Drawing.Color.Red
+        StackedBarSeriesView26.Color = System.Drawing.Color.White
+        StackedBarSeriesView26.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        StackedBarSeriesView26.Transparency = CType(1, Byte)
+        Series23.View = StackedBarSeriesView26
+        StackedBarSeriesLabel27.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series24.Label = StackedBarSeriesLabel27
+        Series24.Name = "Anorm.Cerrd(RangoA)"
+        StackedBarSeriesView27.Color = System.Drawing.Color.Red
+        StackedBarSeriesView27.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series24.View = StackedBarSeriesView27
+        StackedBarSeriesLabel28.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series25.Label = StackedBarSeriesLabel28
+        Series25.LegendText = "Anorm.Abiert(RangoB)"
+        Series25.Name = "Anorm.Abiert(RangoB)"
+        StackedBarSeriesView28.Border.Color = System.Drawing.Color.Lime
+        StackedBarSeriesView28.Color = System.Drawing.Color.White
+        StackedBarSeriesView28.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series25.View = StackedBarSeriesView28
+        StackedBarSeriesLabel29.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series26.Label = StackedBarSeriesLabel29
+        Series26.Name = "Anorm.Cerrd(RangoB)"
+        StackedBarSeriesView29.Color = System.Drawing.Color.Lime
+        StackedBarSeriesView29.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series26.View = StackedBarSeriesView29
+        StackedBarSeriesLabel30.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series27.Label = StackedBarSeriesLabel30
+        Series27.LegendText = "Anorm.Abiert(RangoC)"
+        Series27.Name = "Anorm.Abiert(RangoC)"
+        StackedBarSeriesView30.Border.Color = System.Drawing.Color.Blue
+        StackedBarSeriesView30.Color = System.Drawing.Color.White
+        StackedBarSeriesView30.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        Series27.View = StackedBarSeriesView30
+        StackedBarSeriesLabel31.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series28.Label = StackedBarSeriesLabel31
+        Series28.Name = "Anorm.Cerrd(RangoC)"
+        Series28.View = StackedBarSeriesView31
+        Me.ChartControl1.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series23, Series24, Series25, Series26, Series27, Series28}
+        StackedBarSeriesLabel32.OverlappingOptionsTypeName = "OverlappingOptions"
+        Me.ChartControl1.SeriesTemplate.Label = StackedBarSeriesLabel32
+        Me.ChartControl1.SeriesTemplate.View = StackedBarSeriesView32
         Me.ChartControl1.Size = New System.Drawing.Size(895, 378)
         Me.ChartControl1.TabIndex = 142
-        ChartTitle67.Text = ""
-        ChartTitle68.Alignment = System.Drawing.StringAlignment.Far
-        ChartTitle68.Text = "Total Anormalidades Linea"
-        Me.ChartControl1.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle67, ChartTitle68})
+        ChartTitle11.Text = ""
+        ChartTitle12.Alignment = System.Drawing.StringAlignment.Far
+        ChartTitle12.Text = "Total Anormalidades Linea"
+        Me.ChartControl1.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle11, ChartTitle12})
         '
         'ChartControl4
         '
         Me.ChartControl4.AppearanceName = "Light"
         Me.ChartControl4.BackColor = System.Drawing.Color.Transparent
-        XyDiagram35.AxisX.Interlaced = True
-        XyDiagram35.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        XyDiagram35.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram35.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram35.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram35.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram35.AxisY.GridSpacingAuto = False
-        XyDiagram35.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram35.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram35.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram35.AxisY.VisibleInPanesSerializable = "-1"
-        XyDiagram35.Rotated = True
-        Me.ChartControl4.Diagram = XyDiagram35
+        XyDiagram7.AxisX.Interlaced = True
+        XyDiagram7.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        XyDiagram7.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram7.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram7.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram7.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram7.AxisY.GridSpacingAuto = False
+        XyDiagram7.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram7.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram7.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram7.AxisY.VisibleInPanesSerializable = "-1"
+        XyDiagram7.Rotated = True
+        Me.ChartControl4.Diagram = XyDiagram7
         Me.ChartControl4.Dock = System.Windows.Forms.DockStyle.Fill
         Me.ChartControl4.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions35.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.ChartControl4.FillStyle.Options = RectangleGradientFillOptions35
+        RectangleGradientFillOptions7.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl4.FillStyle.Options = RectangleGradientFillOptions7
         Me.ChartControl4.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.ChartControl4.Legend.SpacingHorizontal = 1
         Me.ChartControl4.Legend.SpacingVertical = 1
@@ -472,63 +472,63 @@ Partial Class uc_graficas_anormalidades
         Me.ChartControl4.PaletteRepository.Add("Palette 2", New DevExpress.XtraCharts.Palette("Palette 2", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Silver, System.Drawing.Color.Silver)}))
         Me.ChartControl4.PaletteRepository.Add("Palette 3", New DevExpress.XtraCharts.Palette("Palette 3", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(78, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(239, Byte), Integer), CType(CType(130, Byte), Integer), CType(CType(111, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(190, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(67, Byte), Integer), CType(CType(160, Byte), Integer), CType(CType(220, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(58, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(217, Byte), Integer), CType(CType(105, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(133, Byte), Integer), CType(CType(206, Byte), Integer), CType(CType(89, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(162, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(121, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(143, Byte), Integer), CType(CType(204, Byte), Integer), CType(CType(244, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(234, Byte), Integer), CType(CType(255, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(234, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(65, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(163, Byte), Integer), CType(CType(104, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(145, Byte), Integer), CType(CType(113, Byte), Integer), CType(CType(184, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(170, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(209, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(219, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(112, Byte), Integer), CType(CType(221, Byte), Integer), CType(CType(238, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(47, Byte), Integer), CType(CType(215, Byte), Integer), CType(CType(161, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(65, Byte), Integer), CType(CType(238, Byte), Integer), CType(CType(160, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(198, Byte), Integer), CType(CType(170, Byte), Integer), CType(CType(126, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(228, Byte), Integer), CType(CType(196, Byte), Integer), CType(CType(145, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(205, Byte), Integer), CType(CType(131, Byte), Integer), CType(CType(198, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(219, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(224, Byte), Integer)))}))
         Me.ChartControl4.PaletteRepository.Add("Palette 4", New DevExpress.XtraCharts.Palette("Palette 4", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Red, System.Drawing.Color.Red), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        StackedBarSeriesLabel159.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series141.Label = StackedBarSeriesLabel159
-        Series141.Name = "RangoA"
-        PointOptions33.ValueNumericOptions.Precision = 1
-        Series141.PointOptions = PointOptions33
-        StackedBarSeriesView159.BarWidth = 0.8
-        StackedBarSeriesView159.Border.Color = System.Drawing.Color.Red
-        StackedBarSeriesView159.Color = System.Drawing.Color.Red
-        StackedBarSeriesView159.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        StackedBarSeriesView159.Transparency = CType(1, Byte)
-        Series141.View = StackedBarSeriesView159
-        StackedBarSeriesLabel160.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series142.Label = StackedBarSeriesLabel160
-        Series142.Name = "RangoB"
-        PointOptions34.ValueNumericOptions.Precision = 1
-        Series142.PointOptions = PointOptions34
-        StackedBarSeriesView160.BarWidth = 0.8
-        Series142.View = StackedBarSeriesView160
-        StackedBarSeriesLabel161.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series143.Label = StackedBarSeriesLabel161
-        Series143.Name = "RangoC"
-        PointOptions35.ValueNumericOptions.Precision = 1
-        Series143.PointOptions = PointOptions35
-        StackedBarSeriesView161.BarWidth = 0.8
-        Series143.View = StackedBarSeriesView161
-        Me.ChartControl4.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series141, Series142, Series143}
-        StackedBarSeriesLabel162.OverlappingOptionsTypeName = "OverlappingOptions"
-        Me.ChartControl4.SeriesTemplate.Label = StackedBarSeriesLabel162
-        Me.ChartControl4.SeriesTemplate.View = StackedBarSeriesView162
+        StackedBarSeriesLabel33.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series29.Label = StackedBarSeriesLabel33
+        Series29.Name = "RangoA"
+        PointOptions5.ValueNumericOptions.Precision = 1
+        Series29.PointOptions = PointOptions5
+        StackedBarSeriesView33.BarWidth = 0.8
+        StackedBarSeriesView33.Border.Color = System.Drawing.Color.Red
+        StackedBarSeriesView33.Color = System.Drawing.Color.Red
+        StackedBarSeriesView33.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        StackedBarSeriesView33.Transparency = CType(1, Byte)
+        Series29.View = StackedBarSeriesView33
+        StackedBarSeriesLabel34.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series30.Label = StackedBarSeriesLabel34
+        Series30.Name = "RangoB"
+        PointOptions6.ValueNumericOptions.Precision = 1
+        Series30.PointOptions = PointOptions6
+        StackedBarSeriesView34.BarWidth = 0.8
+        Series30.View = StackedBarSeriesView34
+        StackedBarSeriesLabel35.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series31.Label = StackedBarSeriesLabel35
+        Series31.Name = "RangoC"
+        PointOptions7.ValueNumericOptions.Precision = 1
+        Series31.PointOptions = PointOptions7
+        StackedBarSeriesView35.BarWidth = 0.8
+        Series31.View = StackedBarSeriesView35
+        Me.ChartControl4.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series29, Series30, Series31}
+        StackedBarSeriesLabel36.OverlappingOptionsTypeName = "OverlappingOptions"
+        Me.ChartControl4.SeriesTemplate.Label = StackedBarSeriesLabel36
+        Me.ChartControl4.SeriesTemplate.View = StackedBarSeriesView36
         Me.ChartControl4.Size = New System.Drawing.Size(409, 378)
         Me.ChartControl4.TabIndex = 143
-        ChartTitle69.Text = ""
-        ChartTitle70.Alignment = System.Drawing.StringAlignment.Far
-        ChartTitle70.Text = "Anormalidades Por Rango"
-        Me.ChartControl4.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle69, ChartTitle70})
+        ChartTitle13.Text = ""
+        ChartTitle14.Alignment = System.Drawing.StringAlignment.Far
+        ChartTitle14.Text = "Anormalidades Por Rango"
+        Me.ChartControl4.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle13, ChartTitle14})
         '
         'ChartControl3
         '
         Me.ChartControl3.AppearanceName = "Light"
         Me.ChartControl3.BackColor = System.Drawing.Color.Transparent
-        XyDiagram36.AxisX.Interlaced = True
-        XyDiagram36.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        XyDiagram36.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram36.AxisX.Range.SideMarginsEnabled = True
-        XyDiagram36.AxisX.Tickmarks.MinorVisible = False
-        XyDiagram36.AxisX.VisibleInPanesSerializable = "-1"
-        XyDiagram36.AxisY.GridSpacingAuto = False
-        XyDiagram36.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
-        XyDiagram36.AxisY.Range.SideMarginsEnabled = True
-        XyDiagram36.AxisY.Tickmarks.MinorVisible = False
-        XyDiagram36.AxisY.VisibleInPanesSerializable = "-1"
-        XyDiagram36.Rotated = True
-        Me.ChartControl3.Diagram = XyDiagram36
+        XyDiagram8.AxisX.Interlaced = True
+        XyDiagram8.AxisX.Label.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        XyDiagram8.AxisX.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram8.AxisX.Range.SideMarginsEnabled = True
+        XyDiagram8.AxisX.Tickmarks.MinorVisible = False
+        XyDiagram8.AxisX.VisibleInPanesSerializable = "-1"
+        XyDiagram8.AxisY.GridSpacingAuto = False
+        XyDiagram8.AxisY.Range.ScrollingRange.SideMarginsEnabled = True
+        XyDiagram8.AxisY.Range.SideMarginsEnabled = True
+        XyDiagram8.AxisY.Tickmarks.MinorVisible = False
+        XyDiagram8.AxisY.VisibleInPanesSerializable = "-1"
+        XyDiagram8.Rotated = True
+        Me.ChartControl3.Diagram = XyDiagram8
         Me.ChartControl3.Dock = System.Windows.Forms.DockStyle.Top
         Me.ChartControl3.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Gradient
-        RectangleGradientFillOptions36.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.ChartControl3.FillStyle.Options = RectangleGradientFillOptions36
+        RectangleGradientFillOptions8.Color2 = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ChartControl3.FillStyle.Options = RectangleGradientFillOptions8
         Me.ChartControl3.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Right
         Me.ChartControl3.Legend.SpacingHorizontal = 1
         Me.ChartControl3.Legend.SpacingVertical = 1
@@ -539,28 +539,28 @@ Partial Class uc_graficas_anormalidades
         Me.ChartControl3.PaletteRepository.Add("Palette 2", New DevExpress.XtraCharts.Palette("Palette 2", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Silver, System.Drawing.Color.Silver)}))
         Me.ChartControl3.PaletteRepository.Add("Palette 3", New DevExpress.XtraCharts.Palette("Palette 3", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(78, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(239, Byte), Integer), CType(CType(130, Byte), Integer), CType(CType(111, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(190, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(67, Byte), Integer), CType(CType(160, Byte), Integer), CType(CType(220, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(58, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(217, Byte), Integer), CType(CType(105, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(133, Byte), Integer), CType(CType(206, Byte), Integer), CType(CType(89, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(162, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(121, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(143, Byte), Integer), CType(CType(204, Byte), Integer), CType(CType(244, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(234, Byte), Integer), CType(CType(255, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(234, Byte), Integer), CType(CType(132, Byte), Integer), CType(CType(65, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(163, Byte), Integer), CType(CType(104, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(145, Byte), Integer), CType(CType(113, Byte), Integer), CType(CType(184, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(170, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(209, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(172, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer), CType(CType(227, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(219, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(112, Byte), Integer), CType(CType(221, Byte), Integer), CType(CType(238, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(47, Byte), Integer), CType(CType(215, Byte), Integer), CType(CType(161, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(65, Byte), Integer), CType(CType(238, Byte), Integer), CType(CType(160, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(198, Byte), Integer), CType(CType(170, Byte), Integer), CType(CType(126, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(228, Byte), Integer), CType(CType(196, Byte), Integer), CType(CType(145, Byte), Integer))), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.FromArgb(CType(CType(205, Byte), Integer), CType(CType(131, Byte), Integer), CType(CType(198, Byte), Integer)), System.Drawing.Color.FromArgb(CType(CType(219, Byte), Integer), CType(CType(172, Byte), Integer), CType(CType(224, Byte), Integer)))}))
         Me.ChartControl3.PaletteRepository.Add("Palette 4", New DevExpress.XtraCharts.Palette("Palette 4", DevExpress.XtraCharts.PaletteScaleMode.Repeat, New DevExpress.XtraCharts.PaletteEntry() {New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Red, System.Drawing.Color.Red), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Lime, System.Drawing.Color.Lime), New DevExpress.XtraCharts.PaletteEntry(System.Drawing.Color.Blue, System.Drawing.Color.Blue)}))
-        SideBySideBarSeriesLabel17.LineVisible = True
-        SideBySideBarSeriesLabel17.OverlappingOptionsTypeName = "OverlappingOptions"
-        Series144.Label = SideBySideBarSeriesLabel17
-        Series144.LegendText = "Linea"
-        Series144.Name = "Linea"
-        PointOptions36.ValueNumericOptions.Precision = 1
-        Series144.PointOptions = PointOptions36
-        SideBySideBarSeriesView9.Border.Color = System.Drawing.Color.Red
-        SideBySideBarSeriesView9.Color = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer))
-        SideBySideBarSeriesView9.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
-        SideBySideBarSeriesView9.Transparency = CType(1, Byte)
-        Series144.View = SideBySideBarSeriesView9
-        Me.ChartControl3.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series144}
-        SideBySideBarSeriesLabel18.LineVisible = True
-        SideBySideBarSeriesLabel18.OverlappingOptionsTypeName = "OverlappingOptions"
-        Me.ChartControl3.SeriesTemplate.Label = SideBySideBarSeriesLabel18
+        SideBySideBarSeriesLabel3.LineVisible = True
+        SideBySideBarSeriesLabel3.OverlappingOptionsTypeName = "OverlappingOptions"
+        Series32.Label = SideBySideBarSeriesLabel3
+        Series32.LegendText = "Linea"
+        Series32.Name = "Linea"
+        PointOptions8.ValueNumericOptions.Precision = 1
+        Series32.PointOptions = PointOptions8
+        SideBySideBarSeriesView2.Border.Color = System.Drawing.Color.Red
+        SideBySideBarSeriesView2.Color = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer))
+        SideBySideBarSeriesView2.FillStyle.FillMode = DevExpress.XtraCharts.FillMode.Solid
+        SideBySideBarSeriesView2.Transparency = CType(1, Byte)
+        Series32.View = SideBySideBarSeriesView2
+        Me.ChartControl3.SeriesSerializable = New DevExpress.XtraCharts.Series() {Series32}
+        SideBySideBarSeriesLabel4.LineVisible = True
+        SideBySideBarSeriesLabel4.OverlappingOptionsTypeName = "OverlappingOptions"
+        Me.ChartControl3.SeriesTemplate.Label = SideBySideBarSeriesLabel4
         Me.ChartControl3.Size = New System.Drawing.Size(409, 373)
         Me.ChartControl3.TabIndex = 142
-        ChartTitle71.Text = ""
-        ChartTitle72.Alignment = System.Drawing.StringAlignment.Far
-        ChartTitle72.Text = "Top 10 Por Linea"
-        Me.ChartControl3.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle71, ChartTitle72})
+        ChartTitle15.Text = ""
+        ChartTitle16.Alignment = System.Drawing.StringAlignment.Far
+        ChartTitle16.Text = "Top 10 Por Linea"
+        Me.ChartControl3.Titles.AddRange(New DevExpress.XtraCharts.ChartTitle() {ChartTitle15, ChartTitle16})
         '
         'uc_graficas_anormalidades
         '
@@ -571,27 +571,27 @@ Partial Class uc_graficas_anormalidades
         Me.Name = "uc_graficas_anormalidades"
         Me.Size = New System.Drawing.Size(1305, 751)
         CType(Me.CB_turno.Properties, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram33, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel145, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView145, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series129, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel146, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView146, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series130, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel147, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView147, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series131, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel148, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView148, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series132, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel149, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView149, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series133, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel150, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView150, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series134, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel151, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView151, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram5, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series17, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel20, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView20, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel21, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView21, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series19, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel22, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView22, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series20, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel23, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView23, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series21, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel24, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView24, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series22, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel25, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView25, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.ChartControl2, System.ComponentModel.ISupportInitialize).EndInit()
         Me.SplitContainer1.Panel1.ResumeLayout(False)
         Me.SplitContainer1.Panel1.PerformLayout()
@@ -600,46 +600,46 @@ Partial Class uc_graficas_anormalidades
         CType(Me.lu_lineas.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.de1.Properties.VistaTimeProperties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.de1.Properties, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram34, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel152, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView152, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series135, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel153, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView153, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series136, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel154, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView154, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series137, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel155, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView155, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series138, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel156, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView156, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series139, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel157, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView157, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series140, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel158, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView158, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram6, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel26, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView26, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series23, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel27, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView27, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series24, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel28, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView28, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series25, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel29, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView29, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series26, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel30, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView30, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series27, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel31, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView31, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series28, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel32, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView32, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.ChartControl1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram35, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel159, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView159, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series141, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel160, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView160, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series142, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel161, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView161, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series143, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesLabel162, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(StackedBarSeriesView162, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram7, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel33, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView33, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series29, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel34, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView34, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series30, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel35, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView35, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series31, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesLabel36, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(StackedBarSeriesView36, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.ChartControl4, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(XyDiagram36, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(SideBySideBarSeriesLabel17, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(SideBySideBarSeriesView9, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Series144, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(SideBySideBarSeriesLabel18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(XyDiagram8, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(SideBySideBarSeriesLabel3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(SideBySideBarSeriesView2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Series32, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(SideBySideBarSeriesLabel4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.ChartControl3, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 

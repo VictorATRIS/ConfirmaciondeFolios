@@ -1216,7 +1216,7 @@ Partial Class aaids_monitor_im
         Me.gct_LiderInsercion.Controls.Add(Me.LabelControl29)
         Me.gct_LiderInsercion.Location = New System.Drawing.Point(9, 8)
         Me.gct_LiderInsercion.Name = "gct_LiderInsercion"
-        Me.gct_LiderInsercion.Size = New System.Drawing.Size(205, 692)
+        Me.gct_LiderInsercion.Size = New System.Drawing.Size(680, 692)
         Me.gct_LiderInsercion.TabIndex = 31
         Me.gct_LiderInsercion.Text = "Iniciar metodo de insercion"
         '
@@ -1225,7 +1225,7 @@ Partial Class aaids_monitor_im
         Me.LabelControl30.Anchor = System.Windows.Forms.AnchorStyles.Top
         Me.LabelControl30.Appearance.Font = New System.Drawing.Font("Tahoma", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelControl30.Appearance.Options.UseFont = True
-        Me.LabelControl30.Location = New System.Drawing.Point(-92, 328)
+        Me.LabelControl30.Location = New System.Drawing.Point(146, 328)
         Me.LabelControl30.Name = "LabelControl30"
         Me.LabelControl30.Size = New System.Drawing.Size(381, 39)
         Me.LabelControl30.TabIndex = 20
@@ -1237,7 +1237,7 @@ Partial Class aaids_monitor_im
         Me.te_iLider.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.te_iLider.Cursor = System.Windows.Forms.Cursors.Default
         Me.te_iLider.Font = New System.Drawing.Font("Tahoma", 18.0!)
-        Me.te_iLider.Location = New System.Drawing.Point(-83, 403)
+        Me.te_iLider.Location = New System.Drawing.Point(155, 403)
         Me.te_iLider.MaxLength = 8
         Me.te_iLider.Name = "te_iLider"
         Me.te_iLider.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
@@ -1250,7 +1250,7 @@ Partial Class aaids_monitor_im
         Me.LabelControl29.Anchor = System.Windows.Forms.AnchorStyles.Top
         Me.LabelControl29.Appearance.Font = New System.Drawing.Font("Tahoma", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelControl29.Appearance.Options.UseFont = True
-        Me.LabelControl29.Location = New System.Drawing.Point(-167, 273)
+        Me.LabelControl29.Location = New System.Drawing.Point(71, 273)
         Me.LabelControl29.Name = "LabelControl29"
         Me.LabelControl29.Size = New System.Drawing.Size(533, 39)
         Me.LabelControl29.TabIndex = 18
