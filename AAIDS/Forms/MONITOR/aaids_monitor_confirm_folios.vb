@@ -20,8 +20,12 @@ Public Class aaids_monitor_confirm_folios
             sql = "SELECT PRETTYNAME FROM ERP_AAIDS_COLABORA WHERE CB_CODIGO = '" & txt_Nreloj.Text & "'"
             If Existe_Dato(sql, conexionERP) Then
                 lbl_nombre.Text = Consulta_Dato(sql, conexionERP)
+                txt_folio.Enabled = True
+                txt_folio.Focus()
             Else
                 DevExpress.XtraEditors.XtraMessageBox.Show("Usuario no existe", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
+                txt_Nreloj.Focus()
+                txt_Nreloj.Text = ""
             End If
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
@@ -50,6 +54,7 @@ Public Class aaids_monitor_confirm_folios
             llenalookup()
             Timer1.Start()
             ConsultaPendientes()
+            txt_Nreloj.Focus()
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
@@ -173,5 +178,10 @@ Public Class aaids_monitor_confirm_folios
         Catch ex As Exception
             DevExpress.XtraEditors.XtraMessageBox.Show(ex.Message, "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
+    End Sub
+
+    Private Sub txt_Nreloj_EditValueChanged(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles txt_Nreloj.EditValueChanged
+        txt_folio.Enabled = False
+        lbl_nombre.Text = ""
     End Sub
 End Class

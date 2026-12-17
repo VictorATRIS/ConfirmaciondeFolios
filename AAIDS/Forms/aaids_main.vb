@@ -74,6 +74,12 @@ Public Class aaids_main
                     Dim forma_startup As New aaids_monitor_prod_hour
                     forma_startup.Show()
 
+
+                Case "100"
+                    Dim forma As New aaids_monitor_layout_admin_pass(2, _var_monitor_line)
+                    _var_flag_form = True
+                    forma.ShowDialog()
+
                 Case "104"
                     NoMonitor = Configuration.ConfigurationManager.AppSettings("monitor")
                     NoMonitor = NoMonitor - 1

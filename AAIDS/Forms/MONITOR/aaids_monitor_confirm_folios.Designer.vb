@@ -152,6 +152,7 @@ Partial Class aaids_monitor_confirm_folios
         'txt_folio
         '
         Me.txt_folio.Anchor = System.Windows.Forms.AnchorStyles.Top
+        Me.txt_folio.Enabled = False
         Me.txt_folio.Location = New System.Drawing.Point(77, 43)
         Me.txt_folio.Name = "txt_folio"
         Me.txt_folio.Properties.Appearance.Font = New System.Drawing.Font("Tahoma", 12.25!)

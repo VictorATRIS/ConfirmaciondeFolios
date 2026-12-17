@@ -46,6 +46,7 @@ Public Class aaids_monitor_layout_admin_pass
                     If _var_flag_form = True Then
                         Dim form2 As New aaids_monitor_confirm_folios()
                         form2.ShowDialog()
+                        Close()
                     Else
                         Dim form2 As New aaids_monitor_change_point_confirm(usuario, _Cod_Linea_Sel)
                         form2.EstacionSeleccionada = _EstacionSel
@@ -82,6 +83,7 @@ Public Class aaids_monitor_layout_admin_pass
                     forma.ShowDialog()
 
                 End If
+
             Else
                 DevExpress.XtraEditors.XtraMessageBox.Show("Usuario incorrecto", "AAIDS", MessageBoxButtons.OK, MessageBoxIcon.Error)
                 _var_monitor_admin_usr = False
@@ -89,7 +91,7 @@ Public Class aaids_monitor_layout_admin_pass
             End If
             Timer1.Enabled = False
             te_Pass.Text = ""
-            Close()
+
         Catch ex As Exception
             Throw New Exception(ex.Message)
         End Try
